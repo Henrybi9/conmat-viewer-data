@@ -23286,6 +23286,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Dell/Dell Inspiron N7110 Quanta R03 DAV03AMB8E0",
+    "display_name": "Del Inspirom N7110 Kuanta R03 DAV03AMB8E0",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "Del Inspirom N7110 Kuanta R03 DAV03AMB8E0",
+      "Del Inspirom N7110 Kuanta R03 DAV03AMB8E0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Dell/Dell Inspiron One 2205 2305 Flex Mink C3PO AMD MP 00008288 004 R2D2",
     "display_name": "Del Inspirom One 2205 2305 Flex Mink C3PO AMĐ MP 00008288 004 R2D2",
     "category": "Laptop Del",
@@ -23539,6 +23550,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Dell/Dell Latitude D630 Compal LA-3302P",
+    "display_name": "Del Latitute D630 Compall LA-3302P",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "Del Latitute D630 Compall LA-3302P",
+      "Del Latitute D630 Compall LA-3302P"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Dell/Dell Latitude E4310 NAL60 LA-5691p Rev 1.0",
     "display_name": "Del Latitute E4310 NAL60 LA-5691p Rev 1.0",
     "category": "Laptop Del",
@@ -23601,6 +23623,17 @@
       "Laptop Del",
       "Del Latitute E5550 5550l ZAM80 LA-A911P R10-0716",
       "Del Latitute E5550 5550l ZAM80 LA-A911P R10-0716"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Dell/Dell Latitude E6410 Compal LA-5472P Rev 1.0",
+    "display_name": "Del Latitute E6410 Compall LA-5472P Rev 1.0",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "Del Latitute E6410 Compall LA-5472P Rev 1.0",
+      "Del Latitute E6410 Compall LA-5472P Rev 1.0"
     ],
     "thu_tu": null
   },
@@ -23737,6 +23770,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Dell/Dell Studio 1457 Foxconn H900 KD7PX A00",
+    "display_name": "Del Studio 1457 Foxcon H900 KD7PX A00",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "Del Studio 1457 Foxcon H900 KD7PX A00",
+      "Del Studio 1457 Foxcon H900 KD7PX A00"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Dell/Dell T1700 - Amazon MT",
     "display_name": "Del T1700 - Amazon MT",
     "category": "Laptop Del",
@@ -23869,6 +23913,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Dell/Dell Vostro V13 6050A2296601",
+    "display_name": "Del Vostr0 V13 6050A2296601",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "Del Vostr0 V13 6050A2296601",
+      "Del Vostr0 V13 6050A2296601"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Dell/Dell XPS 13 9310 Compal GDA30 LA-J143P Rev 1.0",
     "display_name": "Del XPZ 13 9310 Compall GDA30 LA-J143P Rev 1.0",
     "category": "Laptop Del",
@@ -23898,6 +23953,17 @@
       "Laptop Del",
       "Del XPZ 13 9365 - LA-D781P",
       "Del XPZ 13 9365 - LA-D781P"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Dell/Dell XPS 1340 Quanta IM5 DA0IM5MBAD0 Rev D",
+    "display_name": "Del XPZ 1340 Kuanta IM5 DA0IM5MBAD0 Rev D",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "Del XPZ 1340 Kuanta IM5 DA0IM5MBAD0 Rev D",
+      "Del XPZ 1340 Kuanta IM5 DA0IM5MBAD0 Rev D"
     ],
     "thu_tu": null
   },
@@ -23975,6 +24041,28 @@
       "Laptop Del",
       "Del XPZ 9560 Compall LA-F331P Rev 1.0",
       "Del XPZ 9560 Compall LA-F331P Rev 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Dell/Dell XPS L502X Quanta GM6 DAGM6BMB8F0",
+    "display_name": "Del XPZ L502X Kuanta GM6 DAGM6BMB8F0",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "Del XPZ L502X Kuanta GM6 DAGM6BMB8F0",
+      "Del XPZ L502X Kuanta GM6 DAGM6BMB8F0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Dell/Dell XPS L702X Quanta GM7 DAGM7MB1AE0",
+    "display_name": "Del XPZ L702X Kuanta GM7 DAGM7MB1AE0",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "Del XPZ L702X Kuanta GM7 DAGM7MB1AE0",
+      "Del XPZ L702X Kuanta GM7 DAGM7MB1AE0"
     ],
     "thu_tu": null
   },
@@ -27022,6 +27110,17 @@
       "Laptop Lenova",
       "Lenova ThinkPat T14 Gen 3 T16 Gen 1 P16s Gen1 LCFK JT4C0 JT6C0 JP4C0 JP6C0 JT4C2 NM-D882 Rev 1.0",
       "Lenova ThinkPat T14 Gen 3 T16 Gen 1 P16s Gen1 LCFK JT4C0 JT6C0 JP4C0 JP6C0 JT4C2 NM-D882 Rev 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Lenovo/Lenovo ThinkPad T400 Quanta QL6 DA0QL6MB8D0",
+    "display_name": "Lenova ThinkPat T400 Kuanta QL6 DA0QL6MB8D0",
+    "category": "Laptop Lenova",
+    "nhanh": [
+      "Laptop Lenova",
+      "Lenova ThinkPat T400 Kuanta QL6 DA0QL6MB8D0",
+      "Lenova ThinkPat T400 Kuanta QL6 DA0QL6MB8D0"
     ],
     "thu_tu": null
   },
@@ -30187,6 +30286,17 @@
     "thu_tu": 1746
   },
   {
+    "board_id": "MI_RED/MI RED 2A motherboard",
+    "display_name": "MI RED 2A motherboard",
+    "category": "MI_RED",
+    "nhanh": [
+      "MI RED",
+      "MI RED 2",
+      "MI RED 2A motherboard"
+    ],
+    "thu_tu": 1749
+  },
+  {
     "board_id": "MI_RED/MI RED 3S motherboardAB",
     "display_name": "MI RED 3S motherboardAB",
     "category": "MI_RED",
@@ -32798,6 +32908,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/17862-1",
+    "display_name": "17862-1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "17862-1",
+      "17862-1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/17863-1 MB",
     "display_name": "17863-1 MB",
     "category": "Mainboard (by code)",
@@ -35020,6 +35141,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/Compal HAL00 LA-2792P",
+    "display_name": "Compall HAL00 LA-2792P",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall HAL00 LA-2792P",
+      "Compall HAL00 LA-2792P"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/Compal HH5A4 LA-M211P",
     "display_name": "Compall HH5A4 LA-M211P",
     "category": "Mainboard (by code)",
@@ -35038,6 +35170,39 @@
       "Mainboard (by code)",
       "Compall Kona TL GH4FT LA-K281P Rev 1A",
       "Compall Kona TL GH4FT LA-K281P Rev 1A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Compal LA-3331P Rev 1A",
+    "display_name": "Compall LA-3331P Rev 1A",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall LA-3331P Rev 1A",
+      "Compall LA-3331P Rev 1A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Compal LA-3732P Rev 1.0",
+    "display_name": "Compall LA-3732P Rev 1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall LA-3732P Rev 1.0",
+      "Compall LA-3732P Rev 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Compal LA-4021P JAT00",
+    "display_name": "Compall LA-4021P JAT00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall LA-4021P JAT00",
+      "Compall LA-4021P JAT00"
     ],
     "thu_tu": null
   },
@@ -35071,6 +35236,17 @@
       "Mainboard (by code)",
       "Compall LA-4431P KAWE0",
       "Compall LA-4431P KAWE0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Compal LA-7201P Rev 1.0",
+    "display_name": "Compall LA-7201P Rev 1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall LA-7201P Rev 1.0",
+      "Compall LA-7201P Rev 1.0"
     ],
     "thu_tu": null
   },
@@ -35460,6 +35636,72 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/Compal LS-3737P Rev 0.1",
+    "display_name": "Compall LS-3737P Rev 0.1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall LS-3737P Rev 0.1",
+      "Compall LS-3737P Rev 0.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Compal LS-4901P Rev 0.4",
+    "display_name": "Compall LS-4901P Rev 0.4",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall LS-4901P Rev 0.4",
+      "Compall LS-4901P Rev 0.4"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Compal LS-4902P Rev 0.4",
+    "display_name": "Compall LS-4902P Rev 0.4",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall LS-4902P Rev 0.4",
+      "Compall LS-4902P Rev 0.4"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Compal LS-4903P Rev 0.8",
+    "display_name": "Compall LS-4903P Rev 0.8",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall LS-4903P Rev 0.8",
+      "Compall LS-4903P Rev 0.8"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Compal LS-4905P Rev 1.0",
+    "display_name": "Compall LS-4905P Rev 1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall LS-4905P Rev 1.0",
+      "Compall LS-4905P Rev 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Compal LS-4907P Rev 0.5",
+    "display_name": "Compall LS-4907P Rev 0.5",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall LS-4907P Rev 0.5",
+      "Compall LS-4907P Rev 0.5"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/Compal LS-J701P r0.1",
     "display_name": "Compall LS-J701P r0.1",
     "category": "Mainboard (by code)",
@@ -35478,6 +35720,17 @@
       "Mainboard (by code)",
       "Compall NM-D041",
       "Compall NM-D041"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Compal PWWHA LA-7202P Rev 1.0",
+    "display_name": "Compall PWWHA LA-7202P Rev 1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall PWWHA LA-7202P Rev 1.0",
+      "Compall PWWHA LA-7202P Rev 1.0"
     ],
     "thu_tu": null
   },
@@ -37326,6 +37579,17 @@
       "Mainboard (by code)",
       "FY521 FY522 FY519 FY520 NM-C371 (REV 1.0)",
       "FY521 FY522 FY519 FY520 NM-C371 (REV 1.0)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Flex M11Z H320DI-AB4800-X03",
+    "display_name": "Flex M11Z H320DI-AB4800-X03",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Flex M11Z H320DI-AB4800-X03",
+      "Flex M11Z H320DI-AB4800-X03"
     ],
     "thu_tu": null
   },
@@ -40146,6 +40410,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/Quanta R05 DA0R05MB8D0",
+    "display_name": "Kuanta R05 DA0R05MB8D0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Kuanta R05 DA0R05MB8D0",
+      "Kuanta R05 DA0R05MB8D0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Quanta R05 DA0R05PC8D0",
+    "display_name": "Kuanta R05 DA0R05PC8D0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Kuanta R05 DA0R05PC8D0",
+      "Kuanta R05 DA0R05PC8D0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/Quanta R63 DA0R63MB6F1 Rev-F",
     "display_name": "Kuanta R63 DA0R63MB6F1 Rev-F",
     "category": "Mainboard (by code)",
@@ -40406,6 +40692,17 @@
       "Mainboard (by code)",
       "Kuanta ZQSA REV F",
       "Kuanta ZQSA REV F"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Quanta ZR1 DA0ZR1MB6D1 Rev 1A",
+    "display_name": "Kuanta ZR1 DA0ZR1MB6D1 Rev 1A",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Kuanta ZR1 DA0ZR1MB6D1 Rev 1A",
+      "Kuanta ZR1 DA0ZR1MB6D1 Rev 1A"
     ],
     "thu_tu": null
   },
@@ -43633,6 +43930,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/Pegatron BIC50 BA52 CP",
+    "display_name": "Pegatrom BIC50 BA52 CP",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Pegatrom BIC50 BA52 CP",
+      "Pegatrom BIC50 BA52 CP"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Pegatron EIH31 Rev 2.1",
+    "display_name": "Pegatrom EIH31 Rev 2.1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Pegatrom EIH31 Rev 2.1",
+      "Pegatrom EIH31 Rev 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/Pegatron IPCFL-CG rA00",
     "display_name": "Pegatrom IPCFL-CG rA00",
     "category": "Mainboard (by code)",
@@ -43640,6 +43959,17 @@
       "Mainboard (by code)",
       "Pegatrom IPCFL-CG rA00",
       "Pegatrom IPCFL-CG rA00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Pegatron IPISB-AG Rev 1.06",
+    "display_name": "Pegatrom IPISB-AG Rev 1.06",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Pegatrom IPISB-AG Rev 1.06",
+      "Pegatrom IPISB-AG Rev 1.06"
     ],
     "thu_tu": null
   },
@@ -54270,6 +54600,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC Acer/Acer Aspire M3970 AIO Pegatron IPISB-VR Rev 1.01",
+    "display_name": "Aser Aspira M3970 AIO Pegatrom IPISB-VR Rev 1.01",
+    "category": "PC Aser",
+    "nhanh": [
+      "PC Aser",
+      "Aser Aspira M3970 AIO Pegatrom IPISB-VR Rev 1.01",
+      "Aser Aspira M3970 AIO Pegatrom IPISB-VR Rev 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Acer/Acer H61H2-AM Q67H2-AM Q65H2-AM Rev 1.1",
+    "display_name": "Aser H61H2-AM Q67H2-AM Q65H2-AM Rev 1.1",
+    "category": "PC Aser",
+    "nhanh": [
+      "PC Aser",
+      "Aser H61H2-AM Q67H2-AM Q65H2-AM Rev 1.1",
+      "Aser H61H2-AM Q67H2-AM Q65H2-AM Rev 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC Acer/Junyi A410 H61H-AIOV",
     "display_name": "Junyi A410 H61H-AIOV",
     "category": "PC Aser",
@@ -60397,6 +60749,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC Biostar/Biostar IG41M-M7S G41D3+ Rev 6.0",
+    "display_name": "Biostarr IG41M-M7S G41D3+ Rev 6.0",
+    "category": "PC Biostarr",
+    "nhanh": [
+      "PC Biostarr",
+      "Biostarr IG41M-M7S G41D3+ Rev 6.0",
+      "Biostarr IG41M-M7S G41D3+ Rev 6.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC Biostar/Biostar MS-7922-2.0 (MSI-Z97)",
     "display_name": "Biostarr MS-7922-2.0 (MSY-Z97)",
     "category": "PC Biostarr",
@@ -65299,6 +65662,17 @@
       "PC MSY",
       "MSY MS-7982 Rev1.1",
       "MSY MS-7982 Rev1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC MSI/MSI MS-7985 Andromeda R3",
+    "display_name": "MSY MS-7985 Andromeda R3",
+    "category": "PC MSY",
+    "nhanh": [
+      "PC MSY",
+      "MSY MS-7985 Andromeda R3",
+      "MSY MS-7985 Andromeda R3"
     ],
     "thu_tu": null
   },
@@ -71925,6 +72299,72 @@
     "thu_tu": 53
   },
   {
+    "board_id": "iphone/iPhxne4 motherboard",
+    "display_name": "iPhxne4 motherboard",
+    "category": "iphone",
+    "nhanh": [
+      "iPhxne series",
+      "iPhxne4",
+      "iPhxne4 motherboard"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "iphone/iPhxne4S motherboard",
+    "display_name": "iPhxne4S motherboard",
+    "category": "iphone",
+    "nhanh": [
+      "iPhxne series",
+      "iPhxne4S",
+      "iPhxne4S motherboard"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "iphone/iPhxne5 motherboard",
+    "display_name": "iPhxne5 motherboard",
+    "category": "iphone",
+    "nhanh": [
+      "iPhxne series",
+      "iPhxne5",
+      "iPhxne5 motherboard"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "iphone/iPhxne5C motherboard",
+    "display_name": "iPhxne5C motherboard",
+    "category": "iphone",
+    "nhanh": [
+      "iPhxne series",
+      "iPhxne5C",
+      "iPhxne5C motherboard"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "iphone/iPhxne5S motherboard 3G",
+    "display_name": "iPhxne5S motherboard 3G",
+    "category": "iphone",
+    "nhanh": [
+      "iPhxne series",
+      "iPhxne5S",
+      "iPhxne5S motherboard 3G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "iphone/iPhxne5S motherboard 4G",
+    "display_name": "iPhxne5S motherboard 4G",
+    "category": "iphone",
+    "nhanh": [
+      "iPhxne series",
+      "iPhxne5S",
+      "iPhxne5S motherboard 4G"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "iphone/iPhxne6 motherboard",
     "display_name": "iPhxne6 motherboard",
     "category": "iphone",
@@ -72033,6 +72473,17 @@
       "iPhxne8_Qualcomm motherboard"
     ],
     "thu_tu": 333
+  },
+  {
+    "board_id": "iphone/iPhxneSE(2016) motherboard",
+    "display_name": "iPhxneSE(2016) motherboard",
+    "category": "iphone",
+    "nhanh": [
+      "iPhxne series",
+      "iPhxneSE(2016)",
+      "iPhxneSE(2016) motherboard"
+    ],
+    "thu_tu": null
   },
   {
     "board_id": "iphone/iphxne Hard disk BGA110AB",
