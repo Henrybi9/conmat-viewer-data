@@ -4356,6 +4356,18 @@
     "thu_tu": 759
   },
   {
+    "board_id": "HONORY/HONORY Magic6 motherboard copperAB",
+    "display_name": "HONORY Magic6 motherboard copperAB",
+    "category": "HONORY",
+    "nhanh": [
+      "HONORY series",
+      "HONORY Magic",
+      "HONORY Magic6",
+      "HONORY Magic6 motherboard copperAB"
+    ],
+    "thu_tu": 760
+  },
+  {
     "board_id": "HONORY/HONORY Magic6Pro motherboard copperAB",
     "display_name": "HONORY Magic6Pro motherboard copperAB",
     "category": "HONORY",
@@ -6072,6 +6084,18 @@
     "thu_tu": 505
   },
   {
+    "board_id": "HW/HW Mate80Pro motherboard copperAB",
+    "display_name": "HW Mate80Pro motherboard copperAB",
+    "category": "HW",
+    "nhanh": [
+      "HW series",
+      "HW Mate",
+      "HW Mate80Pro",
+      "HW Mate80Pro motherboard copperAB"
+    ],
+    "thu_tu": 504
+  },
+  {
     "board_id": "HW/HW Mate9 motherboardAB",
     "display_name": "HW Mate9 motherboardAB",
     "category": "HW",
@@ -6298,6 +6322,18 @@
       "HW Nova10Ver2 motherboardAB"
     ],
     "thu_tu": 528
+  },
+  {
+    "board_id": "HW/HW Nova10Z motherboardAB",
+    "display_name": "HW Nova10Z motherboardAB",
+    "category": "HW",
+    "nhanh": [
+      "HW series",
+      "HW Nova",
+      "HW Nova10Z",
+      "HW Nova10Z motherboardAB"
+    ],
+    "thu_tu": 527
   },
   {
     "board_id": "HW/HW Nova11 motherboardAB",
@@ -6874,6 +6910,30 @@
       "HW P10Plus motherboardAB"
     ],
     "thu_tu": 580
+  },
+  {
+    "board_id": "HW/HW P20 motherboardAB",
+    "display_name": "HW P20 motherboardAB",
+    "category": "HW",
+    "nhanh": [
+      "HW series",
+      "HW P",
+      "HW P20",
+      "HW P20 motherboardAB"
+    ],
+    "thu_tu": 581
+  },
+  {
+    "board_id": "HW/HW P20Pro motherboardAB",
+    "display_name": "HW P20Pro motherboardAB",
+    "category": "HW",
+    "nhanh": [
+      "HW series",
+      "HW P",
+      "HW P20Pro",
+      "HW P20Pro motherboardAB"
+    ],
+    "thu_tu": 582
   },
   {
     "board_id": "HW/HW P30 motherboardAB",
@@ -29381,6 +29441,30 @@
     "thu_tu": 1470
   },
   {
+    "board_id": "MI/XIAO MI 10Pro motherboardAB",
+    "display_name": "XIAO MI 10Pro motherboardAB",
+    "category": "MI",
+    "nhanh": [
+      "MI series",
+      "XIAO MI 10",
+      "XIAO MI 10Pro",
+      "XIAO MI 10Pro motherboardAB"
+    ],
+    "thu_tu": 1475
+  },
+  {
+    "board_id": "MI/XIAO MI 10S motherboardAB",
+    "display_name": "XIAO MI 10S motherboardAB",
+    "category": "MI",
+    "nhanh": [
+      "MI series",
+      "XIAO MI 10",
+      "XIAO MI 10S",
+      "XIAO MI 10S motherboardAB"
+    ],
+    "thu_tu": 1477
+  },
+  {
     "board_id": "MI/XIAO MI 10T motherboardAB",
     "display_name": "XIAO MI 10T motherboardAB",
     "category": "MI",
@@ -29391,6 +29475,18 @@
       "XIAO MI 10T motherboardAB"
     ],
     "thu_tu": 1480
+  },
+  {
+    "board_id": "MI/XIAO MI 10Ultra motherboardAB",
+    "display_name": "XIAO MI 10Ultra motherboardAB",
+    "category": "MI",
+    "nhanh": [
+      "MI series",
+      "XIAO MI 10",
+      "XIAO MI 10Ultra",
+      "XIAO MI 10Ultra motherboardAB"
+    ],
+    "thu_tu": 1481
   },
   {
     "board_id": "MI/XIAO MI 10Youth motherboardAB",
@@ -29439,6 +29535,18 @@
       "XIAO MI 11Pro motherboardAB"
     ],
     "thu_tu": 1492
+  },
+  {
+    "board_id": "MI/XIAO MI 11T motherboardAB",
+    "display_name": "XIAO MI 11T motherboardAB",
+    "category": "MI",
+    "nhanh": [
+      "MI series",
+      "XIAO MI 11",
+      "XIAO MI 11T",
+      "XIAO MI 11T motherboardAB"
+    ],
+    "thu_tu": 1496
   },
   {
     "board_id": "MI/XIAO MI 11TPro motherboardAB",
@@ -29645,6 +29753,18 @@
     "thu_tu": 1548
   },
   {
+    "board_id": "MI/XIAO MI 17 motherboard copperAB",
+    "display_name": "XIAO MI 17 motherboard copperAB",
+    "category": "MI",
+    "nhanh": [
+      "MI series",
+      "XIAO MI 17",
+      "XIAO MI 17",
+      "XIAO MI 17 motherboard copperAB"
+    ],
+    "thu_tu": 1549
+  },
+  {
     "board_id": "MI/XIAO MI 17Pro Max motherboard copperAB",
     "display_name": "XIAO MI 17Pro Max motherboard copperAB",
     "category": "MI",
@@ -29753,6 +29873,18 @@
     "thu_tu": 1564
   },
   {
+    "board_id": "MI/XIAO MI 8Exploration motherboardAB",
+    "display_name": "XIAO MI 8Exploration motherboardAB",
+    "category": "MI",
+    "nhanh": [
+      "MI series",
+      "XIAO MI 8",
+      "XIAO MI 8Exploration",
+      "XIAO MI 8Exploration motherboardAB"
+    ],
+    "thu_tu": 1569
+  },
+  {
     "board_id": "MI/XIAO MI 8Screen fingerprint motherboardAB",
     "display_name": "XIAO MI 8Screen fingerprint motherboardAB",
     "category": "MI",
@@ -29787,6 +29919,18 @@
       "XIAO MI 9 motherboardAB"
     ],
     "thu_tu": 1573
+  },
+  {
+    "board_id": "MI/XIAO MI 9Pro motherboardAB",
+    "display_name": "XIAO MI 9Pro motherboardAB",
+    "category": "MI",
+    "nhanh": [
+      "MI series",
+      "XIAO MI 9",
+      "XIAO MI 9Pro",
+      "XIAO MI 9Pro motherboardAB"
+    ],
+    "thu_tu": 1577
   },
   {
     "board_id": "MI/XIAO MI 9SE motherboardAB",
@@ -46606,6 +46750,30 @@
     "thu_tu": 892
   },
   {
+    "board_id": "OPP/OPP A6 motherboard copperAB",
+    "display_name": "OPP A6 motherboard copperAB",
+    "category": "OPP",
+    "nhanh": [
+      "OPP series",
+      "OPP A",
+      "OPP A6",
+      "OPP A6 motherboard copperAB"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "OPP/OPP A6Pro motherboard copperAB",
+    "display_name": "OPP A6Pro motherboard copperAB",
+    "category": "OPP",
+    "nhanh": [
+      "OPP series",
+      "OPP A",
+      "OPP A6Pro",
+      "OPP A6Pro motherboard copperAB"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "OPP/OPP A7 motherboardAB",
     "display_name": "OPP A7 motherboardAB",
     "category": "OPP",
@@ -47182,6 +47350,18 @@
     "thu_tu": 978
   },
   {
+    "board_id": "OPP/OPP K11 motherboardAB",
+    "display_name": "OPP K11 motherboardAB",
+    "category": "OPP",
+    "nhanh": [
+      "OPP series",
+      "OPP K",
+      "OPP K11",
+      "OPP K11 motherboardAB"
+    ],
+    "thu_tu": 981
+  },
+  {
     "board_id": "OPP/OPP K11X motherboardAB",
     "display_name": "OPP K11X motherboardAB",
     "category": "OPP",
@@ -47588,6 +47768,18 @@
       "OPP Realme 13Pro motherboard copperAB"
     ],
     "thu_tu": 1026
+  },
+  {
+    "board_id": "OPP/OPP Realme 14Pro motherboard copperAB",
+    "display_name": "OPP Realme 14Pro motherboard copperAB",
+    "category": "OPP",
+    "nhanh": [
+      "OPP series",
+      "Realme",
+      "OPP Realme 14Pro",
+      "OPP Realme 14Pro motherboard copperAB"
+    ],
+    "thu_tu": null
   },
   {
     "board_id": "OPP/OPP Realme C21y motherboard copperAB",
@@ -48800,6 +48992,18 @@
       "OPP Reno9Pro motherboardAB"
     ],
     "thu_tu": 1164
+  },
+  {
+    "board_id": "OPP/OPP Reno9Pro+ motherboardAB",
+    "display_name": "OPP Reno9Pro+ motherboardAB",
+    "category": "OPP",
+    "nhanh": [
+      "OPP series",
+      "Reno",
+      "OPP Reno9Pro+",
+      "OPP Reno9Pro+ motherboardAB"
+    ],
+    "thu_tu": 1165
   },
   {
     "board_id": "OPP/OPP RenoZ motherboardAB",
@@ -67577,6 +67781,18 @@
     "thu_tu": null
   },
   {
+    "board_id": "VIV/VIV V27_5G motherboardAB",
+    "display_name": "VIV V27_5G motherboardAB",
+    "category": "VIV",
+    "nhanh": [
+      "VIV series",
+      "VIV V",
+      "VIV V27_5G",
+      "VIV V27_5G motherboardAB"
+    ],
+    "thu_tu": 1230
+  },
+  {
     "board_id": "VIV/VIV V29 motherboardAB",
     "display_name": "VIV V29 motherboardAB",
     "category": "VIV",
@@ -68955,6 +69171,18 @@
       "VIV Y78M motherboardAB"
     ],
     "thu_tu": 1369
+  },
+  {
+    "board_id": "VIV/VIV Y79A motherboardAB",
+    "display_name": "VIV Y79A motherboardAB",
+    "category": "VIV",
+    "nhanh": [
+      "VIV series",
+      "VIV Y",
+      "VIV Y79A",
+      "VIV Y79A motherboardAB"
+    ],
+    "thu_tu": 1370
   },
   {
     "board_id": "VIV/VIV Y7S motherboardAB",
@@ -71569,6 +71797,18 @@
     "thu_tu": 364
   },
   {
+    "board_id": "ipad/iPxd7(2019 10.2in)_820-01685_A2198 A2199 A2200(4G) motherboard copperAB",
+    "display_name": "iPxd7(2019 10.2in)_820-01685_A2198 A2199 A2200(4G) motherboard copperAB",
+    "category": "ipad",
+    "nhanh": [
+      "iPxd series",
+      "iPxd",
+      "iPxd7(2019 10.2in)_820-01685_A2198 A2199 A2200(4G)",
+      "iPxd7(2019 10.2in)_820-01685_A2198 A2199 A2200(4G) motherboard copperAB"
+    ],
+    "thu_tu": 365
+  },
+  {
     "board_id": "ipad/iPxd8(2020 10.2in)_820-01930_A2270(WIFI) motherboard copperAB",
     "display_name": "iPxd8(2020 10.2in)_820-01930_A2270(WIFI) motherboard copperAB",
     "category": "ipad",
@@ -73443,6 +73683,17 @@
     "thu_tu": 93
   },
   {
+    "board_id": "iphone/iphxne15Pro Max USA Front camera FPCAB",
+    "display_name": "iphxne15Pro Max USA Front camera FPCAB",
+    "category": "iphone",
+    "nhanh": [
+      "iPhxne series",
+      "iphxne15Pro Max USA",
+      "iphxne15Pro Max USA Front camera FPCAB"
+    ],
+    "thu_tu": 103
+  },
+  {
     "board_id": "iphone/iphxne15Pro Max USA Tail dockAB",
     "display_name": "iphxne15Pro Max USA Tail dockAB",
     "category": "iphone",
@@ -73641,6 +73892,17 @@
     "thu_tu": 62
   },
   {
+    "board_id": "iphone/iphxne16Plus IR camera lattice FPCAB",
+    "display_name": "iphxne16Plus IR camera lattice FPCAB",
+    "category": "iphone",
+    "nhanh": [
+      "iPhxne series",
+      "iphxne16Plus",
+      "iphxne16Plus IR camera lattice FPCAB"
+    ],
+    "thu_tu": 78
+  },
+  {
     "board_id": "iphone/iphxne16Plus motherboard copperAB",
     "display_name": "iphxne16Plus motherboard copperAB",
     "category": "iphone",
@@ -73694,6 +73956,17 @@
       "iphxne16Pro Max Front camera FPCAB"
     ],
     "thu_tu": 67
+  },
+  {
+    "board_id": "iphone/iphxne16Pro Max IR camera lattice FPCAB",
+    "display_name": "iphxne16Pro Max IR camera lattice FPCAB",
+    "category": "iphone",
+    "nhanh": [
+      "iPhxne series",
+      "iphxne16Pro Max",
+      "iphxne16Pro Max IR camera lattice FPCAB"
+    ],
+    "thu_tu": 66
   },
   {
     "board_id": "iphone/iphxne16Pro Max Tail dockAB",
@@ -73925,6 +74198,17 @@
       "iphxne17Pro Max motherboard copperAB"
     ],
     "thu_tu": 42
+  },
+  {
+    "board_id": "iphone/iphxne17Pro back camera FPCAB",
+    "display_name": "iphxne17Pro back camera FPCAB",
+    "category": "iphone",
+    "nhanh": [
+      "iPhxne series",
+      "iphxne17Pro",
+      "iphxne17Pro back camera FPCAB"
+    ],
+    "thu_tu": 49
   },
   {
     "board_id": "iphone/iphxne17Pro motherboard copperAB",
@@ -75746,6 +76030,18 @@
     "thu_tu": 2161
   },
   {
+    "board_id": "samsung/SX A3 A320F motherboardAB",
+    "display_name": "SX A3 A320F motherboardAB",
+    "category": "samsung",
+    "nhanh": [
+      "SX series",
+      "SX A",
+      "SX A3 A320F",
+      "SX A3 A320F motherboardAB"
+    ],
+    "thu_tu": 2166
+  },
+  {
     "board_id": "samsung/SX A30 A305N motherboardAB",
     "display_name": "SX A30 A305N motherboardAB",
     "category": "samsung",
@@ -76262,6 +76558,18 @@
     "thu_tu": 2255
   },
   {
+    "board_id": "samsung/SX A50 A505F motherboardAB",
+    "display_name": "SX A50 A505F motherboardAB",
+    "category": "samsung",
+    "nhanh": [
+      "SX series",
+      "SX A",
+      "SX A50 A505F",
+      "SX A50 A505F motherboardAB"
+    ],
+    "thu_tu": 2256
+  },
+  {
     "board_id": "samsung/SX A50 A505FM motherboardAB",
     "display_name": "SX A50 A505FM motherboardAB",
     "category": "samsung",
@@ -76392,6 +76700,18 @@
       "SX A51 A515F motherboardAB"
     ],
     "thu_tu": 2278
+  },
+  {
+    "board_id": "samsung/SX A51 A515FM motherboardAB",
+    "display_name": "SX A51 A515FM motherboardAB",
+    "category": "samsung",
+    "nhanh": [
+      "SX series",
+      "SX A",
+      "SX A51 A515FM",
+      "SX A51 A515FM motherboardAB"
+    ],
+    "thu_tu": 2280
   },
   {
     "board_id": "samsung/SX A51 A515FN motherboardAB",
@@ -76776,6 +77096,18 @@
       "SX A80 A8050 motherboardAB"
     ],
     "thu_tu": 2367
+  },
+  {
+    "board_id": "samsung/SX A80 A805F motherboardAB",
+    "display_name": "SX A80 A805F motherboardAB",
+    "category": "samsung",
+    "nhanh": [
+      "SX series",
+      "SX A",
+      "SX A80 A805F",
+      "SX A80 A805F motherboardAB"
+    ],
+    "thu_tu": 2369
   },
   {
     "board_id": "samsung/SX A80 A805FM motherboardAB",
@@ -77294,6 +77626,18 @@
     "thu_tu": 2458
   },
   {
+    "board_id": "samsung/SX M53 M536B motherboardAB",
+    "display_name": "SX M53 M536B motherboardAB",
+    "category": "samsung",
+    "nhanh": [
+      "SX series",
+      "SX M",
+      "SX M53 M536B",
+      "SX M53 M536B motherboardAB"
+    ],
+    "thu_tu": 2459
+  },
+  {
     "board_id": "samsung/SX Note10 N970F motherboardAB",
     "display_name": "SX Note10 N970F motherboardAB",
     "category": "samsung",
@@ -77508,6 +77852,18 @@
       "SX Note5 N920C motherboardAB"
     ],
     "thu_tu": 2490
+  },
+  {
+    "board_id": "samsung/SX Note8 N950D motherboardAB",
+    "display_name": "SX Note8 N950D motherboardAB",
+    "category": "samsung",
+    "nhanh": [
+      "SX series",
+      "SX Note",
+      "SX Note8 N950D",
+      "SX Note8 N950D motherboardAB"
+    ],
+    "thu_tu": 2491
   },
   {
     "board_id": "samsung/SX Note8 N950F motherboardAB",
@@ -78206,6 +78562,18 @@
     "thu_tu": 2621
   },
   {
+    "board_id": "samsung/SX S22 S901B motherboardAB",
+    "display_name": "SX S22 S901B motherboardAB",
+    "category": "samsung",
+    "nhanh": [
+      "SX series",
+      "SX S",
+      "SX S22 S901B",
+      "SX S22 S901B motherboardAB"
+    ],
+    "thu_tu": 2624
+  },
+  {
     "board_id": "samsung/SX S22 S901E motherboardAB",
     "display_name": "SX S22 S901E motherboardAB",
     "category": "samsung",
@@ -78360,6 +78728,18 @@
       "SX S22Ultra S908W motherboardAB"
     ],
     "thu_tu": 2655
+  },
+  {
+    "board_id": "samsung/SX S23 S911B motherboardAB",
+    "display_name": "SX S23 S911B motherboardAB",
+    "category": "samsung",
+    "nhanh": [
+      "SX series",
+      "SX S",
+      "SX S23 S911B",
+      "SX S23 S911B motherboardAB"
+    ],
+    "thu_tu": 2658
   },
   {
     "board_id": "samsung/SX S23 S911BE motherboardAB",
@@ -78684,6 +79064,18 @@
       "SX S8 G950F motherboardAB"
     ],
     "thu_tu": 2758
+  },
+  {
+    "board_id": "samsung/SX S8 G950U motherboardAB",
+    "display_name": "SX S8 G950U motherboardAB",
+    "category": "samsung",
+    "nhanh": [
+      "SX series",
+      "SX S",
+      "SX S8 G950U",
+      "SX S8 G950U motherboardAB"
+    ],
+    "thu_tu": 2759
   },
   {
     "board_id": "samsung/SX S8 G955U motherboardAB",
