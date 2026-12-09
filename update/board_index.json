@@ -9563,6 +9563,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/ASUS A8AE-LE - pins (2)",
+    "display_name": "ASUZ A8AE-LE - pins (2)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ A8AE-LE - pins",
+      "ASUZ A8AE-LE - pins (2)"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/ASUS A8M2N-LA - pins",
     "display_name": "ASUZ A8M2N-LA - pins",
     "category": "Laptop Asuz",
@@ -9570,6 +9581,39 @@
       "Laptop Asuz",
       "ASUZ A8M2N-LA - pins",
       "ASUZ A8M2N-LA - pins"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS A8M2N-LA - pins (2)",
+    "display_name": "ASUZ A8M2N-LA - pins (2)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ A8M2N-LA - pins",
+      "ASUZ A8M2N-LA - pins (2)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS A8M2N-LA - pins (3)",
+    "display_name": "ASUZ A8M2N-LA - pins (3)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ A8M2N-LA - pins",
+      "ASUZ A8M2N-LA - pins (3)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS A8M2N-LA - pins (4)",
+    "display_name": "ASUZ A8M2N-LA - pins (4)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ A8M2N-LA - pins",
+      "ASUZ A8M2N-LA - pins (4)"
     ],
     "thu_tu": null
   },
@@ -18055,6 +18099,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/ASUS UX425QA",
+    "display_name": "ASUZ UX425QA",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ UX425QA",
+      "ASUZ UX425QA"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/ASUS UX430UN 2.0",
     "display_name": "ASUZ UX430UN 2.0",
     "category": "Laptop Asuz",
@@ -18117,6 +18172,17 @@
       "Laptop Asuz",
       "ASUZ UX533FD REV 2.2",
       "ASUZ UX533FD REV 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS UX535LH UX535LI r2.1",
+    "display_name": "ASUZ UX535LH UX535LI r2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ UX535LH UX535LI r2.1",
+      "ASUZ UX535LH UX535LI r2.1"
     ],
     "thu_tu": null
   },
@@ -23797,6 +23863,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Dell/Dell Precision 5680 7670 7680 7780 IDE60 LA-L887P",
+    "display_name": "Del Precisiom 5680 7670 7680 7780 IDE60 LA-L887P",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "Del Precisiom 5680 7670 7680 7780 IDE60 LA-L887P",
+      "Del Precisiom 5680 7670 7680 7780 IDE60 LA-L887P"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Dell/Dell Precision 7710 Compal LA-C551P Rev 1.0",
     "display_name": "Del Precisiom 7710 Compall LA-C551P Rev 1.0",
     "category": "Laptop Del",
@@ -24761,6 +24838,17 @@
       "Laptop H-P",
       "H-P Omem 17-W000 Kuanta G38D DAG38DMBCC0",
       "H-P Omem 17-W000 Kuanta G38D DAG38DMBCC0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop HP/HP Omen 17t ck100 Quanta G3LB DAG3LBMBCD0 Rev D",
+    "display_name": "H-P Omem 17t ck100 Kuanta G3LB DAG3LBMBCD0 Rev D",
+    "category": "Laptop H-P",
+    "nhanh": [
+      "Laptop H-P",
+      "H-P Omem 17t ck100 Kuanta G3LB DAG3LBMBCD0 Rev D",
+      "H-P Omem 17t ck100 Kuanta G3LB DAG3LBMBCD0 Rev D"
     ],
     "thu_tu": null
   },
@@ -26184,6 +26272,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Lenovo/LENOVO NM-G531 REV 1.0",
+    "display_name": "LENOVA NM-G531 REV 1.0",
+    "category": "Laptop Lenova",
+    "nhanh": [
+      "Laptop Lenova",
+      "LENOVA NM-G531 REV 1.0",
+      "LENOVA NM-G531 REV 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Lenovo/LENOVO T410I NZ0MI-1 nzm41-8",
     "display_name": "LENOVA T410I NZ0MI-1 nzm41-8",
     "category": "Laptop Lenova",
@@ -26910,6 +27009,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Lenovo/Lenovo Legion 7i 16ITHG6 NM-D721",
+    "display_name": "Lenova Legiun 7i 16ITHG6 NM-D721",
+    "category": "Laptop Lenova",
+    "nhanh": [
+      "Laptop Lenova",
+      "Lenova Legiun 7i 16ITHG6 NM-D721",
+      "Lenova Legiun 7i 16ITHG6 NM-D721"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Lenovo/Lenovo Legion Pro 5 16IRX9 LCFC LY590 LY591 LY592 NM F701 Rev 1",
     "display_name": "Lenova Legiun Pro 5 16IRX9 LCFK LY590 LY591 LY592 NM F701 Rev 1",
     "category": "Laptop Lenova",
@@ -27214,6 +27324,17 @@
       "Laptop Lenova",
       "Lenova ThinkPat T550 W550S Wistrom LSZ-1 13251-1",
       "Lenova ThinkPat T550 W550S Wistrom LSZ-1 13251-1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Lenovo/Lenovo ThinkPad X1 Nano Gen 2 213023-1",
+    "display_name": "Lenova ThinkPat X1 Nano Gen 2 213023-1",
+    "category": "Laptop Lenova",
+    "nhanh": [
+      "Laptop Lenova",
+      "Lenova ThinkPat X1 Nano Gen 2 213023-1",
+      "Lenova ThinkPat X1 Nano Gen 2 213023-1"
     ],
     "thu_tu": null
   },
@@ -33173,6 +33294,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/19749-1 STRADALE CMLH MB",
+    "display_name": "19749-1 STRADALE CMLH MB",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "19749-1 STRADALE CMLH MB",
+      "19749-1 STRADALE CMLH MB"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/19775-1",
     "display_name": "19775-1",
     "category": "Mainboard (by code)",
@@ -36073,6 +36205,17 @@
       "Mainboard (by code)",
       "DA0P5JMB6B0 Kuanta 0P5J",
       "DA0P5JMB6B0 Kuanta 0P5J"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/DA0PDIMB8G0 non-GPU",
+    "display_name": "DA0PDIMB8G0 non-GPU",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "DA0PDIMB8G0 non-GPU",
+      "DA0PDIMB8G0 non-GPU"
     ],
     "thu_tu": null
   },
@@ -40924,6 +41067,17 @@
       "Mainboard (by code)",
       "LA-3732P",
       "LA-3732P"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/LA-5912P R10",
+    "display_name": "LA-5912P R10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LA-5912P R10",
+      "LA-5912P R10"
     ],
     "thu_tu": null
   },
@@ -75483,6 +75637,17 @@
       "macbuk",
       "MacBuk Air 13 A1932 820-01124 820-01124",
       "MacBuk Air 13 A1932 820-01124 820-01124"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/MacBook Air 13 A3240 820-03597",
+    "display_name": "MacBuk Air 13 A3240 820-03597",
+    "category": "macbook",
+    "nhanh": [
+      "macbuk",
+      "MacBuk Air 13 A3240 820-03597",
+      "MacBuk Air 13 A3240 820-03597"
     ],
     "thu_tu": null
   },
