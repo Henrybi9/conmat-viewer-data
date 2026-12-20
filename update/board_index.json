@@ -8353,6 +8353,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Acer/Acer Aspire E5-472G - DA0Z8BMB6C0 - Z8B",
+    "display_name": "Aser Aspira E5-472G - DA0Z8BMB6C0 - Z8B",
+    "category": "Laptop Aser",
+    "nhanh": [
+      "Laptop Aser",
+      "Aser Aspira E5-472G - DA0Z8BMB6C0 - Z8B",
+      "Aser Aspira E5-472G - DA0Z8BMB6C0 - Z8B"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Acer/Acer Aspire E5-575 - DAZAAMB16E0 - ZAA",
     "display_name": "Aser Aspira E5-575 - DAZAAMB16E0 - ZAA",
     "category": "Laptop Aser",
@@ -8448,6 +8459,17 @@
       "Laptop Aser",
       "Aser Aspira VN7-793G Wistrom 16834-1M",
       "Aser Aspira VN7-793G Wistrom 16834-1M"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Acer/Acer Aspire Z1 601 18 5 AiO Lengda UM1B Lion185 PCB V1 01 final",
+    "display_name": "Aser Aspira Z1 601 18 5 AiO Lengda UM1B Lion185 PCB V1 01 final",
+    "category": "Laptop Aser",
+    "nhanh": [
+      "Laptop Aser",
+      "Aser Aspira Z1 601 18 5 AiO Lengda UM1B Lion185 PCB V1 01 final",
+      "Aser Aspira Z1 601 18 5 AiO Lengda UM1B Lion185 PCB V1 01 final"
     ],
     "thu_tu": null
   },
@@ -8892,6 +8914,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Acer/LA-B702P Acer Aspire E5-572",
+    "display_name": "LA-B702P Aser Aspira E5-572",
+    "category": "Laptop Aser",
+    "nhanh": [
+      "Laptop Aser",
+      "LA-B702P Aser Aspira E5-572",
+      "LA-B702P Aser Aspira E5-572"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Acer/MI10-6050A2121801-IOB-A01 ACER TM 6492",
     "display_name": "MI10-6050A2121801-IOB-A01 ASER TM 6492",
     "category": "Laptop Aser",
@@ -8899,6 +8932,17 @@
       "Laptop Aser",
       "MI10-6050A2121801-IOB-A01 ASER TM 6492",
       "MI10-6050A2121801-IOB-A01 ASER TM 6492"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Acer/MSI MS-7607 ACER",
+    "display_name": "MSY MS-7607 ASER",
+    "category": "Laptop Aser",
+    "nhanh": [
+      "Laptop Aser",
+      "MSY MS-7607 ASER",
+      "MSY MS-7607 ASER"
     ],
     "thu_tu": null
   },
@@ -8987,6 +9031,17 @@
       "Laptop Aser",
       "Z5W1M LA-B511P (REV 1.0) Aser ES1-511",
       "Z5W1M LA-B511P (REV 1.0) Aser ES1-511"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/1001PX-ASUS BIOS",
+    "display_name": "1001PX-ASUZ BIOS",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "1001PX-ASUZ BIOS",
+      "1001PX-ASUZ BIOS"
     ],
     "thu_tu": null
   },
@@ -14183,6 +14238,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/ASUS N56VZ-69N0",
+    "display_name": "ASUZ N56VZ-69N0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ N56VZ-69N0",
+      "ASUZ N56VZ-69N0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/ASUS N60DP - pins",
     "display_name": "ASUZ N60DP - pins",
     "category": "Laptop Asuz",
@@ -15019,6 +15085,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/ASUS P5LD2-X GBL REV 2.05G",
+    "display_name": "ASUZ P5LD2-X GBL REV 2.05G",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ P5LD2-X GBL REV 2.05G",
+      "ASUZ P5LD2-X GBL REV 2.05G"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/ASUS P5LD2-X GBL REV 2.05G - pins",
     "display_name": "ASUZ P5LD2-X GBL REV 2.05G - pins",
     "category": "Laptop Asuz",
@@ -15345,6 +15422,17 @@
       "Laptop Asuz",
       "ASUZ P7F-X REV 1.01",
       "ASUZ P7F-X REV 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS P7H55 60-MIBCR0-A02 REV 1 00G",
+    "display_name": "ASUZ P7H55 60-MIBCR0-A02 REV 1 00G",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ P7H55 60-MIBCR0-A02 REV 1 00G",
+      "ASUZ P7H55 60-MIBCR0-A02 REV 1 00G"
     ],
     "thu_tu": null
   },
@@ -16416,6 +16504,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/ASUS P8H77-M LE REV 1 04",
+    "display_name": "ASUZ P8H77-M LE REV 1 04",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ P8H77-M LE REV 1 04",
+      "ASUZ P8H77-M LE REV 1 04"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/ASUS P8H77-M LE REV 1.0X - Asus P8H77-M LE Rev 1.00",
     "display_name": "ASUZ P8H77-M LE REV 1.0X - Asuz P8H77-M LE Rev 1.00",
     "category": "Laptop Asuz",
@@ -17439,6 +17538,61 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/ASUS ROG-STRIX-RTX3080TI-O12G-GAMING-2I3S R1.0",
+    "display_name": "ASUZ R0G-STRIXX-RTX3080TI-O12G-GAMING-2I3S R1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ R0G-STRIXX-RTX3080TI-O12G-GAMING-2I3S R1.0",
+      "ASUZ R0G-STRIXX-RTX3080TI-O12G-GAMING-2I3S R1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS ROG-STRIX-RTX3090-24G-GAMING-2I3S-PD",
+    "display_name": "ASUZ R0G-STRIXX-RTX3090-24G-GAMING-2I3S-PD",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ R0G-STRIXX-RTX3090-24G-GAMING-2I3S-PD",
+      "ASUZ R0G-STRIXX-RTX3090-24G-GAMING-2I3S-PD"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS ROG-STRIX-RTX3090-O24G-GAMING-2I3S",
+    "display_name": "ASUZ R0G-STRIXX-RTX3090-O24G-GAMING-2I3S",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ R0G-STRIXX-RTX3090-O24G-GAMING-2I3S",
+      "ASUZ R0G-STRIXX-RTX3090-O24G-GAMING-2I3S"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS ROG-STRIX-RTX3090-O24G-GUNDAM-2I3S",
+    "display_name": "ASUZ R0G-STRIXX-RTX3090-O24G-GUNDAM-2I3S",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ R0G-STRIXX-RTX3090-O24G-GUNDAM-2I3S",
+      "ASUZ R0G-STRIXX-RTX3090-O24G-GUNDAM-2I3S"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS ROG-STRIX-RTX3090-O24G-WHITE-2I3S",
+    "display_name": "ASUZ R0G-STRIXX-RTX3090-O24G-WHITE-2I3S",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ R0G-STRIXX-RTX3090-O24G-WHITE-2I3S",
+      "ASUZ R0G-STRIXX-RTX3090-O24G-WHITE-2I3S"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/ASUS RAIDR EXPRESS 60MB0G60-MB0A01 REV 1.02D",
     "display_name": "ASUZ RAIDR EXPRESS 60MB0G60-MB0A01 REV 1.02D",
     "category": "Laptop Asuz",
@@ -17512,6 +17666,17 @@
       "Laptop Asuz",
       "ASUZ STRIKER II FORMULA 60-MBB890-B01 REV 1.02G",
       "ASUZ STRIKER II FORMULA 60-MBB890-B01 REV 1.02G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS Strix RX6700XT",
+    "display_name": "ASUZ Strixx RX6700XT",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ Strixx RX6700XT",
+      "ASUZ Strixx RX6700XT"
     ],
     "thu_tu": null
   },
@@ -17659,6 +17824,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/ASUS TUF-RTX3090-24G-2I3S R1.01X",
+    "display_name": "ASUZ TUFF-RTX3090-24G-2I3S R1.01X",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ TUFF-RTX3090-24G-2I3S R1.01X",
+      "ASUZ TUFF-RTX3090-24G-2I3S R1.01X"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/ASUS TUF2022 FX507ZM",
     "display_name": "ASUZ TUFF2022 FX507ZM",
     "category": "Laptop Asuz",
@@ -17677,6 +17853,28 @@
       "Laptop Asuz",
       "ASUZ TUFF2024 REFRESH FA507U SERIES 2 0 60NR0I20 MB6000 FA507UV DA0NJSMBAF0",
       "ASUZ TUFF2024 REFRESH FA507U SERIES 2 0 60NR0I20 MB6000 FA507UV DA0NJSMBAF0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS TURBO-GTX1080-8G-D2I2S 60YV09S1-VG0A14",
+    "display_name": "ASUZ TURBO-GTX1080-8G-D2I2S 60YV09S1-VG0A14",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ TURBO-GTX1080-8G-D2I2S 60YV09S1-VG0A14",
+      "ASUZ TURBO-GTX1080-8G-D2I2S 60YV09S1-VG0A14"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS TURBO-RTX3090-24G-I3S",
+    "display_name": "ASUZ TURBO-RTX3090-24G-I3S",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ TURBO-RTX3090-24G-I3S",
+      "ASUZ TURBO-RTX3090-24G-I3S"
     ],
     "thu_tu": null
   },
@@ -18187,6 +18385,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/ASUS UX560UAK Q504UAK",
+    "display_name": "ASUZ UX560UAK Q504UAK",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ UX560UAK Q504UAK",
+      "ASUZ UX560UAK Q504UAK"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/ASUS UX561UAR 2.0 60NB0G40-MB3000",
     "display_name": "ASUZ UX561UAR 2.0 60NB0G40-MB3000",
     "category": "Laptop Asuz",
@@ -18326,6 +18535,17 @@
       "Laptop Asuz",
       "ASUZ Vivobuk 14 15 16",
       "ASUZ Vivobuk 14 15 16"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS Vivobook Go 15 OLED E1504G E1504GA E1504GAB E1404GA 60NB0ZT0",
+    "display_name": "ASUZ Vivobuk Go 15 OLED E1504G E1504GA E1504GAB E1404GA 60NB0ZT0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ Vivobuk Go 15 OLED E1504G E1504GA E1504GAB E1404GA 60NB0ZT0",
+      "ASUZ Vivobuk Go 15 OLED E1504G E1504GA E1504GAB E1404GA 60NB0ZT0"
     ],
     "thu_tu": null
   },
@@ -19826,6 +20046,402 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/Asus - F1A55-M LK - F1A55-M LK R2.0 1.00W",
+    "display_name": "Asuz - F1A55-M LK - F1A55-M LK R2.0 1.00W",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A55-M LK - F1A55-M LK R2.0 1.00W",
+      "Asuz - F1A55-M LK - F1A55-M LK R2.0 1.00W"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A55-M LX PLUS - F1A55-M LX PLUS R2.0 1.00W",
+    "display_name": "Asuz - F1A55-M LX PLUS - F1A55-M LX PLUS R2.0 1.00W",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A55-M LX PLUS - F1A55-M LX PLUS R2.0 1.00W",
+      "Asuz - F1A55-M LX PLUS - F1A55-M LX PLUS R2.0 1.00W"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A55-V PLUS - F1A55-V PLUS 1.01",
+    "display_name": "Asuz - F1A55-V PLUS - F1A55-V PLUS 1.01",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A55-V PLUS - F1A55-V PLUS 1.01",
+      "Asuz - F1A55-V PLUS - F1A55-V PLUS 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-M - F1A75-M 1.03",
+    "display_name": "Asuz - F1A75-M - F1A75-M 1.03",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-M - F1A75-M 1.03",
+      "Asuz - F1A75-M - F1A75-M 1.03"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-M - F1A75-M 1.03A",
+    "display_name": "Asuz - F1A75-M - F1A75-M 1.03A",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-M - F1A75-M 1.03A",
+      "Asuz - F1A75-M - F1A75-M 1.03A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-M - F1A75-M 1.03W",
+    "display_name": "Asuz - F1A75-M - F1A75-M 1.03W",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-M - F1A75-M 1.03W",
+      "Asuz - F1A75-M - F1A75-M 1.03W"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-M LE - F1A75-M LE 1.01",
+    "display_name": "Asuz - F1A75-M LE - F1A75-M LE 1.01",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-M LE - F1A75-M LE 1.01",
+      "Asuz - F1A75-M LE - F1A75-M LE 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-M LE - F1A75-M LE 1.01W",
+    "display_name": "Asuz - F1A75-M LE - F1A75-M LE 1.01W",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-M LE - F1A75-M LE 1.01W",
+      "Asuz - F1A75-M LE - F1A75-M LE 1.01W"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-M PRO - F1A75-M PRO 1.01",
+    "display_name": "Asuz - F1A75-M PRO - F1A75-M PRO 1.01",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-M PRO - F1A75-M PRO 1.01",
+      "Asuz - F1A75-M PRO - F1A75-M PRO 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-M PRO - F1A75-M PRO 1.01A",
+    "display_name": "Asuz - F1A75-M PRO - F1A75-M PRO 1.01A",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-M PRO - F1A75-M PRO 1.01A",
+      "Asuz - F1A75-M PRO - F1A75-M PRO 1.01A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-M PRO - F1A75-M PRO 1.02",
+    "display_name": "Asuz - F1A75-M PRO - F1A75-M PRO 1.02",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-M PRO - F1A75-M PRO 1.02",
+      "Asuz - F1A75-M PRO - F1A75-M PRO 1.02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-M PRO - F1A75-M PRO 1.03",
+    "display_name": "Asuz - F1A75-M PRO - F1A75-M PRO 1.03",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-M PRO - F1A75-M PRO 1.03",
+      "Asuz - F1A75-M PRO - F1A75-M PRO 1.03"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-V EVO - F1A75-V EVO 1.01",
+    "display_name": "Asuz - F1A75-V EVO - F1A75-V EVO 1.01",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-V EVO - F1A75-V EVO 1.01",
+      "Asuz - F1A75-V EVO - F1A75-V EVO 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-V EVO - F1A75-V EVO 1.01W",
+    "display_name": "Asuz - F1A75-V EVO - F1A75-V EVO 1.01W",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-V EVO - F1A75-V EVO 1.01W",
+      "Asuz - F1A75-V EVO - F1A75-V EVO 1.01W"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-V PRO - F1A75-V PRO 1.02",
+    "display_name": "Asuz - F1A75-V PRO - F1A75-V PRO 1.02",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-V PRO - F1A75-V PRO 1.02",
+      "Asuz - F1A75-V PRO - F1A75-V PRO 1.02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-V PRO - F1A75-V PRO 1.03",
+    "display_name": "Asuz - F1A75-V PRO - F1A75-V PRO 1.03",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-V PRO - F1A75-V PRO 1.03",
+      "Asuz - F1A75-V PRO - F1A75-V PRO 1.03"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F1A75-V PRO - F1A75-V PRO 1.03W",
+    "display_name": "Asuz - F1A75-V PRO - F1A75-V PRO 1.03W",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F1A75-V PRO - F1A75-V PRO 1.03W",
+      "Asuz - F1A75-V PRO - F1A75-V PRO 1.03W"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F2A55-M - F2A55-M 1.02A",
+    "display_name": "Asuz - F2A55-M - F2A55-M 1.02A",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F2A55-M - F2A55-M 1.02A",
+      "Asuz - F2A55-M - F2A55-M 1.02A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F2A55-M - F2A55-M 1.02B",
+    "display_name": "Asuz - F2A55-M - F2A55-M 1.02B",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F2A55-M - F2A55-M 1.02B",
+      "Asuz - F2A55-M - F2A55-M 1.02B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F2A55-M - F2A55-M 1.03",
+    "display_name": "Asuz - F2A55-M - F2A55-M 1.03",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F2A55-M - F2A55-M 1.03",
+      "Asuz - F2A55-M - F2A55-M 1.03"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F2A55-M LE - F2A55-M LE 1.02C",
+    "display_name": "Asuz - F2A55-M LE - F2A55-M LE 1.02C",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F2A55-M LE - F2A55-M LE 1.02C",
+      "Asuz - F2A55-M LE - F2A55-M LE 1.02C"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F2A55-M LK2 PLUS - F2A55-M LK2 PLUS 1.00A",
+    "display_name": "Asuz - F2A55-M LK2 PLUS - F2A55-M LK2 PLUS 1.00A",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F2A55-M LK2 PLUS - F2A55-M LK2 PLUS 1.00A",
+      "Asuz - F2A55-M LK2 PLUS - F2A55-M LK2 PLUS 1.00A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F2A55-M LK2 PLUS - F2A55-M LK2 PLUS 1.01B",
+    "display_name": "Asuz - F2A55-M LK2 PLUS - F2A55-M LK2 PLUS 1.01B",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F2A55-M LK2 PLUS - F2A55-M LK2 PLUS 1.01B",
+      "Asuz - F2A55-M LK2 PLUS - F2A55-M LK2 PLUS 1.01B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus - F2A55-M LK2 PLUS - F2A55-M LK2 PLUS 1.02",
+    "display_name": "Asuz - F2A55-M LK2 PLUS - F2A55-M LK2 PLUS 1.02",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz - F2A55-M LK2 PLUS - F2A55-M LK2 PLUS 1.02",
+      "Asuz - F2A55-M LK2 PLUS - F2A55-M LK2 PLUS 1.02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus -F2A85-M - F2A85-M 1.01",
+    "display_name": "Asuz -F2A85-M - F2A85-M 1.01",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz -F2A85-M - F2A85-M 1.01",
+      "Asuz -F2A85-M - F2A85-M 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus -F2A85-M - F2A85-M 1.02A",
+    "display_name": "Asuz -F2A85-M - F2A85-M 1.02A",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz -F2A85-M - F2A85-M 1.02A",
+      "Asuz -F2A85-M - F2A85-M 1.02A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus -F2A85-M - F2A85-M 1.03",
+    "display_name": "Asuz -F2A85-M - F2A85-M 1.03",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz -F2A85-M - F2A85-M 1.03",
+      "Asuz -F2A85-M - F2A85-M 1.03"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus -F2A85-M LE - F2A85-M LE 1.02B",
+    "display_name": "Asuz -F2A85-M LE - F2A85-M LE 1.02B",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz -F2A85-M LE - F2A85-M LE 1.02B",
+      "Asuz -F2A85-M LE - F2A85-M LE 1.02B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus -F2A85-M LE - F2A85-M LE 1.02C",
+    "display_name": "Asuz -F2A85-M LE - F2A85-M LE 1.02C",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz -F2A85-M LE - F2A85-M LE 1.02C",
+      "Asuz -F2A85-M LE - F2A85-M LE 1.02C"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus -F2A85-M PRO - F2A85-M PRO 1.02",
+    "display_name": "Asuz -F2A85-M PRO - F2A85-M PRO 1.02",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz -F2A85-M PRO - F2A85-M PRO 1.02",
+      "Asuz -F2A85-M PRO - F2A85-M PRO 1.02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus -F2A85-M PRO - F2A85-M PRO 1.03",
+    "display_name": "Asuz -F2A85-M PRO - F2A85-M PRO 1.03",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz -F2A85-M PRO - F2A85-M PRO 1.03",
+      "Asuz -F2A85-M PRO - F2A85-M PRO 1.03"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus -F2A85-M PRO - F2A85-M PRO 1.03A",
+    "display_name": "Asuz -F2A85-M PRO - F2A85-M PRO 1.03A",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz -F2A85-M PRO - F2A85-M PRO 1.03A",
+      "Asuz -F2A85-M PRO - F2A85-M PRO 1.03A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus -F2A85-M PRO - F2A85-M PRO 1.03B",
+    "display_name": "Asuz -F2A85-M PRO - F2A85-M PRO 1.03B",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz -F2A85-M PRO - F2A85-M PRO 1.03B",
+      "Asuz -F2A85-M PRO - F2A85-M PRO 1.03B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus -F2A85-V - F2A85-V 1.02W",
+    "display_name": "Asuz -F2A85-V - F2A85-V 1.02W",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz -F2A85-V - F2A85-V 1.02W",
+      "Asuz -F2A85-V - F2A85-V 1.02W"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus -F2A85-V PRO - F2A85-V PRO 1.03",
+    "display_name": "Asuz -F2A85-V PRO - F2A85-V PRO 1.03",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz -F2A85-V PRO - F2A85-V PRO 1.03",
+      "Asuz -F2A85-V PRO - F2A85-V PRO 1.03"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus -F2A85-V PRO - F2A85-V PRO 1.03A",
+    "display_name": "Asuz -F2A85-V PRO - F2A85-V PRO 1.03A",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz -F2A85-V PRO - F2A85-V PRO 1.03A",
+      "Asuz -F2A85-V PRO - F2A85-V PRO 1.03A"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/Asus 1001PX Rev 1.2",
     "display_name": "Asuz 1001PX Rev 1.2",
     "category": "Laptop Asuz",
@@ -19870,6 +20486,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/Asus A3F rev 2.0",
+    "display_name": "Asuz A3F rev 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz A3F rev 2.0",
+      "Asuz A3F rev 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus A3F rev 2.0 (2)",
+    "display_name": "Asuz A3F rev 2.0 (2)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz A3F rev 2.0",
+      "Asuz A3F rev 2.0 (2)"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/Asus A6R",
     "display_name": "Asuz A6R",
     "category": "Laptop Asuz",
@@ -19877,6 +20515,17 @@
       "Laptop Asuz",
       "Asuz A6R",
       "Asuz A6R"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus CG1396PBI R1.00X TUF-RTX4080-O16G-GAMING",
+    "display_name": "Asuz CG1396PBI R1.00X TUFF-RTX4080-O16G-GAMING",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz CG1396PBI R1.00X TUFF-RTX4080-O16G-GAMING",
+      "Asuz CG1396PBI R1.00X TUFF-RTX4080-O16G-GAMING"
     ],
     "thu_tu": null
   },
@@ -19910,6 +20559,28 @@
       "Laptop Asuz",
       "Asuz E502NA VER2.0",
       "Asuz E502NA VER2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus ENGT545 - ENGT545 1.01",
+    "display_name": "Asuz ENGT545 - ENGT545 1.01",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz ENGT545 - ENGT545 1.01",
+      "Asuz ENGT545 - ENGT545 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus ENGT545 - ENGT545 1.01A",
+    "display_name": "Asuz ENGT545 - ENGT545 1.01A",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz ENGT545 - ENGT545 1.01A",
+      "Asuz ENGT545 - ENGT545 1.01A"
     ],
     "thu_tu": null
   },
@@ -20123,6 +20794,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/Asus G751JL Rev 2.0 60NB0890-MB1500",
+    "display_name": "Asuz G751JL Rev 2.0 60NB0890-MB1500",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz G751JL Rev 2.0 60NB0890-MB1500",
+      "Asuz G751JL Rev 2.0 60NB0890-MB1500"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/Asus GL502VM REV2 .0",
     "display_name": "Asuz GL502VM REV2 .0",
     "category": "Laptop Asuz",
@@ -20163,6 +20845,17 @@
       "Laptop Asuz",
       "Asuz GL552VW r20",
       "Asuz GL552VW r20"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus GTX1070-8GD5 R2(60PD01Y0-VG0B07)",
+    "display_name": "Asuz GTX1070-8GD5 R2(60PD01Y0-VG0B07)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz GTX1070-8GD5 R2(60PD01Y0-VG0B07)",
+      "Asuz GTX1070-8GD5 R2(60PD01Y0-VG0B07)"
     ],
     "thu_tu": null
   },
@@ -20970,6 +21663,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/Asus RTX 4060 Dual OC Edition 8GB DUAL RTX4060 O8G CG1737P Rev 1",
+    "display_name": "Asuz RTX 4060 Dual OC Edition 8GB DUAL RTX4060 O8G CG1737P Rev 1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz RTX 4060 Dual OC Edition 8GB DUAL RTX4060 O8G CG1737P Rev 1",
+      "Asuz RTX 4060 Dual OC Edition 8GB DUAL RTX4060 O8G CG1737P Rev 1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/Asus S300CA MB Rev2 .0",
     "display_name": "Asuz S300CA MB Rev2 .0",
     "category": "Laptop Asuz",
@@ -21087,6 +21791,28 @@
       "Laptop Asuz",
       "Asuz TP500LN r 2.0 Disable RAM",
       "Asuz TP500LN r 2.0 Disable RAM"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus TUF RTX3070TI O8G GAMING 2I3S CG141BP MIC r1 00X60YV0GY0 VG0A01",
+    "display_name": "Asuz TUFF RTX3070TI O8G GAMING 2I3S CG141BP MIC r1 00X60YV0GY0 VG0A01",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz TUFF RTX3070TI O8G GAMING 2I3S CG141BP MIC r1 00X60YV0GY0 VG0A01",
+      "Asuz TUFF RTX3070TI O8G GAMING 2I3S CG141BP MIC r1 00X60YV0GY0 VG0A01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus TURBO RTX3070 8G 1I3S CG142PL SAM HC14 r1 01X60YV0FP0 VG0AA02",
+    "display_name": "Asuz TURBO RTX3070 8G 1I3S CG142PL SAM HC14 r1 01X60YV0FP0 VG0AA02",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz TURBO RTX3070 8G 1I3S CG142PL SAM HC14 r1 01X60YV0FP0 VG0AA02",
+      "Asuz TURBO RTX3070 8G 1I3S CG142PL SAM HC14 r1 01X60YV0FP0 VG0AA02"
     ],
     "thu_tu": null
   },
@@ -21274,6 +22000,28 @@
       "Laptop Asuz",
       "Asuz UX534F UX534FN UX534FT UX534FT Rev 2.1",
       "Asuz UX534F UX534FN UX534FT UX534FT Rev 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus V241EP Rev20 60PT02S0-MB5A12",
+    "display_name": "Asuz V241EP Rev20 60PT02S0-MB5A12",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz V241EP Rev20 60PT02S0-MB5A12",
+      "Asuz V241EP Rev20 60PT02S0-MB5A12"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus VivoBook Flip 14 TP412-TP412U-TP412UA Rev 3.0",
+    "display_name": "Asuz VivoBuk Flip 14 TP412-TP412U-TP412UA Rev 3.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz VivoBuk Flip 14 TP412-TP412U-TP412UA Rev 3.0",
+      "Asuz VivoBuk Flip 14 TP412-TP412U-TP412UA Rev 3.0"
     ],
     "thu_tu": null
   },
@@ -21938,6 +22686,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/CG139PB 1 02X 60YV0IE0 VG0A02 TUF RTX4090 O24G GAMING 2I3S R1 02XCG139PB",
+    "display_name": "CG139PB 1 02X 60YV0IE0 VG0A02 TUFF RTX4090 O24G GAMING 2I3S R1 02XCG139PB",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "CG139PB 1 02X 60YV0IE0 VG0A02 TUFF RTX4090 O24G GAMING 2I3S R1 02XCG139PB",
+      "CG139PB 1 02X 60YV0IE0 VG0A02 TUFF RTX4090 O24G GAMING 2I3S R1 02XCG139PB"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/G713P G713P-MP-VGT 6050A3468901-MB-A01 (ASUS ROG Strix G17 G713PI G713PV)",
     "display_name": "G713P G713P-MP-VGT 6050A3468901-MB-A01 (ASUZ R0G Strixx G17 G713PI G713PV)",
     "category": "Laptop Asuz",
@@ -21945,6 +22704,28 @@
       "Laptop Asuz",
       "G713P G713P-MP-VGT 6050A3468901-MB-A01 (ASUZ R0G Strixx G17 G713PI G713PV)",
       "G713P G713P-MP-VGT 6050A3468901-MB-A01 (ASUZ R0G Strixx G17 G713PI G713PV)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ROG-STRIX-RTX3070-O8G-GAMING-2I3S",
+    "display_name": "R0G-STRIXX-RTX3070-O8G-GAMING-2I3S",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "R0G-STRIXX-RTX3070-O8G-GAMING-2I3S",
+      "R0G-STRIXX-RTX3070-O8G-GAMING-2I3S"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/TUF-RTX3070TI-8G-GAMING",
+    "display_name": "TUFF-RTX3070TI-8G-GAMING",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "TUFF-RTX3070TI-8G-GAMING",
+      "TUFF-RTX3070TI-8G-GAMING"
     ],
     "thu_tu": null
   },
@@ -22099,6 +22880,83 @@
       "Laptop Asuz",
       "r0g g15 G533 6050A3250201 wynHAC",
       "r0g g15 G533 6050A3250201 wynHAC"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Dell/05 DELL - 08207-1",
+    "display_name": "05 DEL - 08207-1",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "05 DEL - 08207-1",
+      "05 DEL - 08207-1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Dell/05 DELL - 5n-nbl n15.a00 Dior ViewOnly",
+    "display_name": "05 DEL - 5n-nbl n15.a00 Dior ViewOnly",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "05 DEL - 5n-nbl n15.a00 Dior ViewOnly",
+      "05 DEL - 5n-nbl n15.a00 Dior ViewOnly"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Dell/05 DELL - DELL M15X",
+    "display_name": "05 DEL - DEL M15X",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "05 DEL - DEL M15X",
+      "05 DEL - DEL M15X"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Dell/05 DELL - DELH-40GAB4800 H320DI-ab4800-A00-0409",
+    "display_name": "05 DEL - DELH-40GAB4800 H320DI-ab4800-A00-0409",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "05 DEL - DELH-40GAB4800 H320DI-ab4800-A00-0409",
+      "05 DEL - DELH-40GAB4800 H320DI-ab4800-A00-0409"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Dell/05 DELL - Quanta UM3B UM6B",
+    "display_name": "05 DEL - Kuanta UM3B UM6B",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "05 DEL - Kuanta UM3B UM6B",
+      "05 DEL - Kuanta UM3B UM6B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Dell/05 DELL - LAD751PR10-0813-B",
+    "display_name": "05 DEL - LAD751PR10-0813-B",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "05 DEL - LAD751PR10-0813-B",
+      "05 DEL - LAD751PR10-0813-B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Dell/05 DELL - UM9B-MB-B",
+    "display_name": "05 DEL - UM9B-MB-B",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "05 DEL - UM9B-MB-B",
+      "05 DEL - UM9B-MB-B"
     ],
     "thu_tu": null
   },
@@ -23676,6 +24534,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Dell/Dell Latitude 7490 DA240 LA-F322",
+    "display_name": "Del Latitute 7490 DA240 LA-F322",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "Del Latitute 7490 DA240 LA-F322",
+      "Del Latitute 7490 DA240 LA-F322"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Dell/Dell Latitude D630 Compal LA-3302P",
     "display_name": "Del Latitute D630 Compall LA-3302P",
     "category": "Laptop Del",
@@ -24600,6 +25469,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop HP/HP Compaq 6530B 6730B DD08-6050A2154101-MB-A01",
+    "display_name": "H-P Compak 6530B 6730B DD08-6050A2154101-MB-A01",
+    "category": "Laptop H-P",
+    "nhanh": [
+      "Laptop H-P",
+      "H-P Compak 6530B 6730B DD08-6050A2154101-MB-A01",
+      "H-P Compak 6530B 6730B DD08-6050A2154101-MB-A01"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop HP/HP DA0ZAWMB8C0 REV 1A",
     "display_name": "H-P DA0ZAWMB8C0 REV 1A",
     "category": "Laptop H-P",
@@ -24798,6 +25678,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop HP/HP Quanta U93 REV",
+    "display_name": "H-P Kuanta U93 REV",
+    "category": "Laptop H-P",
+    "nhanh": [
+      "Laptop H-P",
+      "H-P Kuanta U93 REV",
+      "H-P Kuanta U93 REV"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop HP/HP MINI 5101 6050A2255301-MB-A02",
     "display_name": "H-P MINI 5101 6050A2255301-MB-A02",
     "category": "Laptop H-P",
@@ -24816,6 +25707,17 @@
       "Laptop H-P",
       "H-P OMEM 16 Gaming Kuanta G3KB DAG3KRMBCD0 DAG3KBMBCD0",
       "H-P OMEM 16 Gaming Kuanta G3KB DAG3KRMBCD0 DAG3KBMBCD0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop HP/HP Omen 15-CE Quanta G3AA DAG3AAMBAF0 Rev F",
+    "display_name": "H-P Omem 15-CE Kuanta G3AA DAG3AAMBAF0 Rev F",
+    "category": "Laptop H-P",
+    "nhanh": [
+      "Laptop H-P",
+      "H-P Omem 15-CE Kuanta G3AA DAG3AAMBAF0 Rev F",
+      "H-P Omem 15-CE Kuanta G3AA DAG3AAMBAF0 Rev F"
     ],
     "thu_tu": null
   },
@@ -25223,6 +26125,28 @@
       "Laptop H-P",
       "H-P mini 210 4033TU Kuanta - NM3-SI-MB-B",
       "H-P mini 210 4033TU Kuanta - NM3-SI-MB-B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop HP/hp pavilion dv6 dv7 quanta ut12 - UT1-UMA",
+    "display_name": "H-P pavilium dv6 dv7 kuanta ut12 - UT1-UMA",
+    "category": "Laptop H-P",
+    "nhanh": [
+      "Laptop H-P",
+      "H-P pavilium dv6 dv7 kuanta ut12 - UT1-UMA",
+      "H-P pavilium dv6 dv7 kuanta ut12 - UT1-UMA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop HP/hp pavilion dv6 dv7 quanta ut12 - UT12-DIS",
+    "display_name": "H-P pavilium dv6 dv7 kuanta ut12 - UT12-DIS",
+    "category": "Laptop H-P",
+    "nhanh": [
+      "Laptop H-P",
+      "H-P pavilium dv6 dv7 kuanta ut12 - UT12-DIS",
+      "H-P pavilium dv6 dv7 kuanta ut12 - UT12-DIS"
     ],
     "thu_tu": null
   },
@@ -26404,6 +27328,61 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Lenovo/LENOVO ThinkPad L490 - NM-B931 REV1.0 - NS-465",
+    "display_name": "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-465",
+    "category": "Laptop Lenova",
+    "nhanh": [
+      "Laptop Lenova",
+      "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-465",
+      "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-465"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Lenovo/LENOVO ThinkPad L490 - NM-B931 REV1.0 - NS-B461",
+    "display_name": "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-B461",
+    "category": "Laptop Lenova",
+    "nhanh": [
+      "Laptop Lenova",
+      "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-B461",
+      "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-B461"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Lenovo/LENOVO ThinkPad L490 - NM-B931 REV1.0 - NS-B462",
+    "display_name": "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-B462",
+    "category": "Laptop Lenova",
+    "nhanh": [
+      "Laptop Lenova",
+      "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-B462",
+      "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-B462"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Lenovo/LENOVO ThinkPad L490 - NM-B931 REV1.0 - NS-B463",
+    "display_name": "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-B463",
+    "category": "Laptop Lenova",
+    "nhanh": [
+      "Laptop Lenova",
+      "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-B463",
+      "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-B463"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Lenovo/LENOVO ThinkPad L490 - NM-B931 REV1.0 - NS-B464",
+    "display_name": "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-B464",
+    "category": "Laptop Lenova",
+    "nhanh": [
+      "Laptop Lenova",
+      "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-B464",
+      "LENOVA ThinkPat L490 - NM-B931 REV1.0 - NS-B464"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Lenovo/LENOVO ThinkPad P14s NM-C931",
     "display_name": "LENOVA ThinkPat P14s NM-C931",
     "category": "Laptop Lenova",
@@ -26444,6 +27423,17 @@
       "Laptop Lenova",
       "LENOVA ThinkPat T470s - NM-B081 - NM-B081",
       "LENOVA ThinkPat T470s - NM-B081 - NM-B081"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Lenovo/LENOVO ThinkCentre A70z Wistron 09147-1",
+    "display_name": "LENOVA ThinkSentre A70z Wistrom 09147-1",
+    "category": "Laptop Lenova",
+    "nhanh": [
+      "Laptop Lenova",
+      "LENOVA ThinkSentre A70z Wistrom 09147-1",
+      "LENOVA ThinkSentre A70z Wistrom 09147-1"
     ],
     "thu_tu": null
   },
@@ -26862,6 +27852,17 @@
       "Laptop Lenova",
       "Lenova IdeaPat Slim 5 14IRL8 Compall HLS4I LA-M652P Rev 1A",
       "Lenova IdeaPat Slim 5 14IRL8 Compall HLS4I LA-M652P Rev 1A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Lenovo/Lenovo IdeaPad Y770 G470 G570 G770 DANLAGMBAB0 - g470 la-6758p",
+    "display_name": "Lenova IdeaPat Y770 G470 G570 G770 DANLAGMBAB0 - g470 la-6758p",
+    "category": "Laptop Lenova",
+    "nhanh": [
+      "Laptop Lenova",
+      "Lenova IdeaPat Y770 G470 G570 G770 DANLAGMBAB0 - g470 la-6758p",
+      "Lenova IdeaPat Y770 G470 G570 G770 DANLAGMBAB0 - g470 la-6758p"
     ],
     "thu_tu": null
   },
@@ -27856,6 +28857,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop MSI/MS-16J51",
+    "display_name": "MS-16J51",
+    "category": "Laptop MSY",
+    "nhanh": [
+      "Laptop MSY",
+      "MS-16J51",
+      "MS-16J51"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop MSI/MS-16J61-Rev 1.0",
     "display_name": "MS-16J61-Rev 1.0",
     "category": "Laptop MSY",
@@ -28714,6 +29726,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop MSI/MSI R9 380 Gaming X",
+    "display_name": "MSY R9 380 Gaming X",
+    "category": "Laptop MSY",
+    "nhanh": [
+      "Laptop MSY",
+      "MSY R9 380 Gaming X",
+      "MSY R9 380 Gaming X"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop MSI/MSI X600 MS-1691 MS-16911 r10 MSI 16911",
     "display_name": "MSY X600 MS-1691 MS-16911 r10 MSY 16911",
     "category": "Laptop MSY",
@@ -29385,6 +30408,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Toshiba/TOSHIBA Sattelite P50-A VGST VGSTG",
+    "display_name": "TOSHIVA Sattelite P50-A VGST VGSTG",
+    "category": "Laptop Toshiva",
+    "nhanh": [
+      "Laptop Toshiva",
+      "TOSHIVA Sattelite P50-A VGST VGSTG",
+      "TOSHIVA Sattelite P50-A VGST VGSTG"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Toshiba/TOSHIBA TERESA MB REV 2.0",
     "display_name": "TOSHIVA TERESA MB REV 2.0",
     "category": "Laptop Toshiva",
@@ -29462,6 +30496,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Toshiba/Toshiba L640 L645 DA0TE2MB6F0 (TE2-MB-C)",
+    "display_name": "Toshiva L640 L645 DA0TE2MB6F0 (TE2-MB-C)",
+    "category": "Laptop Toshiva",
+    "nhanh": [
+      "Laptop Toshiva",
+      "Toshiva L640 L645 DA0TE2MB6F0 (TE2-MB-C)",
+      "Toshiva L640 L645 DA0TE2MB6F0 (TE2-MB-C)"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Toshiba/Toshiba Radius E45W-Cxxxx TRKU",
     "display_name": "Toshiva Radius E45W-Cxxxx TRKU",
     "category": "Laptop Toshiva",
@@ -29469,6 +30514,17 @@
       "Laptop Toshiva",
       "Toshiva Radius E45W-Cxxxx TRKU",
       "Toshiva Radius E45W-Cxxxx TRKU"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Toshiba/Toshiba Satelite M305-S4822 DA0TE1MB8F0 REV F",
+    "display_name": "Toshiva Satelite M305-S4822 DA0TE1MB8F0 REV F",
+    "category": "Laptop Toshiva",
+    "nhanh": [
+      "Laptop Toshiva",
+      "Toshiva Satelite M305-S4822 DA0TE1MB8F0 REV F",
+      "Toshiva Satelite M305-S4822 DA0TE1MB8F0 REV F"
     ],
     "thu_tu": null
   },
@@ -32601,6 +33657,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/07224-SD",
+    "display_name": "07224-SD",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "07224-SD",
+      "07224-SD"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/07224-SH",
+    "display_name": "07224-SH",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "07224-SH",
+      "07224-SH"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/07242-1",
     "display_name": "07242-1",
     "category": "Mainboard (by code)",
@@ -32656,6 +33734,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/08245-1",
+    "display_name": "08245-1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "08245-1",
+      "08245-1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/08268-SA",
     "display_name": "08268-SA",
     "category": "Mainboard (by code)",
@@ -32663,6 +33752,17 @@
       "Mainboard (by code)",
       "08268-SA",
       "08268-SA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/08274-1 -MB",
+    "display_name": "08274-1 -MB",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "08274-1 -MB",
+      "08274-1 -MB"
     ],
     "thu_tu": null
   },
@@ -32762,6 +33862,28 @@
       "Mainboard (by code)",
       "08627-SA",
       "08627-SA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/09207-sa",
+    "display_name": "09207-sa",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "09207-sa",
+      "09207-sa"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/09207-sb",
+    "display_name": "09207-sb",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "09207-sb",
+      "09207-sb"
     ],
     "thu_tu": null
   },
@@ -32898,6 +34020,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/11Pro-AP Middle frame",
+    "display_name": "11Pro-AP Middle frame",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "11Pro-AP Middle frame",
+      "11Pro-AP Middle frame"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/11Pro-BB Middle frame",
+    "display_name": "11Pro-BB Middle frame",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "11Pro-BB Middle frame",
+      "11Pro-BB Middle frame"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/12204-1",
     "display_name": "12204-1",
     "category": "Mainboard (by code)",
@@ -32982,6 +34126,28 @@
       "Mainboard (by code)",
       "14259-1M",
       "14259-1M"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/14278-2",
+    "display_name": "14278-2",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "14278-2",
+      "14278-2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/14278-3M",
+    "display_name": "14278-3M",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "14278-3M",
+      "14278-3M"
     ],
     "thu_tu": null
   },
@@ -33085,6 +34251,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/15296-1 STARLORD13-R - da0zm3mb8d0-d-vera-165",
+    "display_name": "15296-1 STARLORD13-R - da0zm3mb8d0-d-vera-165",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "15296-1 STARLORD13-R - da0zm3mb8d0-d-vera-165",
+      "15296-1 STARLORD13-R - da0zm3mb8d0-d-vera-165"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/15299-1 0304WZS0904(BAD)",
     "display_name": "15299-1 0304WZS0904(BAD)",
     "category": "Mainboard (by code)",
@@ -33136,6 +34313,17 @@
       "Mainboard (by code)",
       "17529-1",
       "17529-1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/17809-1",
+    "display_name": "17809-1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "17809-1",
+      "17809-1"
     ],
     "thu_tu": null
   },
@@ -33202,6 +34390,17 @@
       "Mainboard (by code)",
       "17876-1",
       "17876-1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/17A61-1 1109WZS1617",
+    "display_name": "17A61-1 1109WZS1617",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "17A61-1 1109WZS1617",
+      "17A61-1 1109WZS1617"
     ],
     "thu_tu": null
   },
@@ -33503,6 +34702,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/40 P4P800S-X",
+    "display_name": "40 P4P800S-X",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "40 P4P800S-X",
+      "40 P4P800S-X"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/43Y6868 44C4395 L53621 M2INT MALIBU 2 NR 0222 T61 R61 R61I UMA - 43Y6868 m2int NR 0222",
     "display_name": "43Y6868 44C4395 L53621 M2INT MALIBU 2 NR 0222 T61 R61 R61I UMA - 43Y6868 m2int NR 0222",
     "category": "Mainboard (by code)",
@@ -33646,6 +34856,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/965",
+    "display_name": "965",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "965",
+      "965"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/990FXA-UD5 Rev.1.1",
     "display_name": "990FXA-UD5 Rev.1.1",
     "category": "Mainboard (by code)",
@@ -33675,6 +34896,17 @@
       "Mainboard (by code)",
       "A320M-DS2-1.0",
       "A320M-DS2-1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/A320M-DVS R3 r3.01 (70-MXB980-A01)",
+    "display_name": "A320M-DVS R3 r3.01 (70-MXB980-A01)",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "A320M-DVS R3 r3.01 (70-MXB980-A01)",
+      "A320M-DVS R3 r3.01 (70-MXB980-A01)"
     ],
     "thu_tu": null
   },
@@ -33899,6 +35131,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/AM9B",
+    "display_name": "AM9B",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "AM9B",
+      "AM9B"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/APP78-CF (TOUCHSMART 300 AIO) R1.04 (TSIC) - PINS",
     "display_name": "APP78-CF (TOUCHSMAR 300 AIO) R1.04 (TSIC) - PINS",
     "category": "Mainboard (by code)",
@@ -33972,6 +35215,28 @@
       "Mainboard (by code)",
       "AT6-D",
       "AT6-D"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/AX1-MB-E",
+    "display_name": "AX1-MB-E",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "AX1-MB-E",
+      "AX1-MB-E"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Alpine14 LA9832PR10-0823",
+    "display_name": "Alpine14 LA9832PR10-0823",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Alpine14 LA9832PR10-0823",
+      "Alpine14 LA9832PR10-0823"
     ],
     "thu_tu": null
   },
@@ -34108,6 +35373,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/B560M D2VX SI Rev10",
+    "display_name": "B560M D2VX SI Rev10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "B560M D2VX SI Rev10",
+      "B560M D2VX SI Rev10"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/B5W1A B7W1A LA-D641P (REV 1 .A)",
     "display_name": "B5W1A B7W1A LA-D641P (REV 1 .A)",
     "category": "Mainboard (by code)",
@@ -34126,6 +35402,17 @@
       "Mainboard (by code)",
       "B660 GAMING X AX DDR4 r1.0",
       "B660 GAMING X AX DDR4 r1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/B760M PRO RS D4 (70-MXBKL0-A01) Rev 1.01",
+    "display_name": "B760M PRO RS D4 (70-MXBKL0-A01) Rev 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "B760M PRO RS D4 (70-MXBKL0-A01) Rev 1.01",
+      "B760M PRO RS D4 (70-MXBKL0-A01) Rev 1.01"
     ],
     "thu_tu": null
   },
@@ -34258,6 +35545,17 @@
       "Mainboard (by code)",
       "BDW LA-H791P Rev20",
       "BDW LA-H791P Rev20"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/BIOS PT10AP-6050A2172301-MB-A01-NEUTRAL",
+    "display_name": "BIOS PT10AP-6050A2172301-MB-A01-NEUTRAL",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "BIOS PT10AP-6050A2172301-MB-A01-NEUTRAL",
+      "BIOS PT10AP-6050A2172301-MB-A01-NEUTRAL"
     ],
     "thu_tu": null
   },
@@ -35307,6 +36605,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/Chromebook Quanta NL6-MB-D",
+    "display_name": "Chromebuk Kuanta NL6-MB-D",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Chromebuk Kuanta NL6-MB-D",
+      "Chromebuk Kuanta NL6-MB-D"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/Compal AAPA0 LA-C541P Rev 1.0",
     "display_name": "Compall AAPA0 LA-C541P Rev 1.0",
     "category": "Mainboard (by code)",
@@ -35556,6 +36865,17 @@
       "Mainboard (by code)",
       "Compall LA-8223P r1 .0",
       "Compall LA-8223P r1 .0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Compal LA-8943P r1.0",
+    "display_name": "Compall LA-8943P r1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall LA-8943P r1.0",
+      "Compall LA-8943P r1.0"
     ],
     "thu_tu": null
   },
@@ -36990,6 +38310,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/DELL Studio 1435 1535 - QUANTA FM6 UMA",
+    "display_name": "DEL Studio 1435 1535 - KUANTA FM6 UMA",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "DEL Studio 1435 1535 - KUANTA FM6 UMA",
+      "DEL Studio 1435 1535 - KUANTA FM6 UMA"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/DG15 09697-1 - 09697-1",
     "display_name": "DG15 09697-1 - 09697-1",
     "category": "Mainboard (by code)",
@@ -37052,6 +38383,17 @@
       "Mainboard (by code)",
       "DH5JV LA-G021P (REV 1.0)",
       "DH5JV LA-G021P (REV 1.0)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/DIABLO 20-6050A2215501-MB-A02",
+    "display_name": "DIABLO 20-6050A2215501-MB-A02",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "DIABLO 20-6050A2215501-MB-A02",
+      "DIABLO 20-6050A2215501-MB-A02"
     ],
     "thu_tu": null
   },
@@ -37188,6 +38530,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/DUAL-RX6700XT-O12G-I3S",
+    "display_name": "DUAL-RX6700XT-O12G-I3S",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "DUAL-RX6700XT-O12G-I3S",
+      "DUAL-RX6700XT-O12G-I3S"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/Da0c1mbaaf0 Quanta 0C1",
     "display_name": "Da0c1mbaaf0 Kuanta 0C1",
     "category": "Mainboard (by code)",
@@ -37217,6 +38570,17 @@
       "Mainboard (by code)",
       "DigiLite DL-H61M-WW Rev1.02",
       "DigiLite DL-H61M-WW Rev1.02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Dis 09911-1",
+    "display_name": "Dis 09911-1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Dis 09911-1",
+      "Dis 09911-1"
     ],
     "thu_tu": null
   },
@@ -37283,6 +38647,17 @@
       "Mainboard (by code)",
       "E6420-PAL50-LA-6591P",
       "E6420-PAL50-LA-6591P"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/EAH6470M HM1GD3 1.01",
+    "display_name": "EAH6470M HM1GD3 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "EAH6470M HM1GD3 1.01",
+      "EAH6470M HM1GD3 1.01"
     ],
     "thu_tu": null
   },
@@ -37617,6 +38992,50 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/F1A75-M DP 1.04",
+    "display_name": "F1A75-M DP 1.04",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "F1A75-M DP 1.04",
+      "F1A75-M DP 1.04"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/F1A75-V 1.00",
+    "display_name": "F1A75-V 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "F1A75-V 1.00",
+      "F1A75-V 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/F2A55-M M11BB DP MB 1.03",
+    "display_name": "F2A55-M M11BB DP MB 1.03",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "F2A55-M M11BB DP MB 1.03",
+      "F2A55-M M11BB DP MB 1.03"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/F2A85-M2 1.01",
+    "display_name": "F2A85-M2 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "F2A85-M2 1.01",
+      "F2A85-M2 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/F82Q HDMI BOARD",
     "display_name": "F82Q HDMI BOARD",
     "category": "Mainboard (by code)",
@@ -37859,6 +39278,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/FX516PM Rev20",
+    "display_name": "FX516PM Rev20",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "FX516PM Rev20",
+      "FX516PM Rev20"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/FY521 FY522 FY519 FY520 NM-C371 (REV 1.0)",
     "display_name": "FY521 FY522 FY519 FY520 NM-C371 (REV 1.0)",
     "category": "Mainboard (by code)",
@@ -37866,6 +39296,17 @@
       "Mainboard (by code)",
       "FY521 FY522 FY519 FY520 NM-C371 (REV 1.0)",
       "FY521 FY522 FY519 FY520 NM-C371 (REV 1.0)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Firmware Mainboard 715G4609",
+    "display_name": "Firmware Mainboard 715G4609",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Firmware Mainboard 715G4609",
+      "Firmware Mainboard 715G4609"
     ],
     "thu_tu": null
   },
@@ -38244,6 +39685,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/GALLO10-A03",
+    "display_name": "GALLO10-A03",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GALLO10-A03",
+      "GALLO10-A03"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/GC2",
     "display_name": "GC2",
     "category": "Mainboard (by code)",
@@ -38262,6 +39714,28 @@
       "Mainboard (by code)",
       "GC2A-MB-F",
       "GC2A-MB-F"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GE5KN6X MB V10",
+    "display_name": "GE5KN6X MB V10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GE5KN6X MB V10",
+      "GE5KN6X MB V10"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GE5KN6X MB V10RTE",
+    "display_name": "GE5KN6X MB V10RTE",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GE5KN6X MB V10RTE",
+      "GE5KN6X MB V10RTE"
     ],
     "thu_tu": null
   },
@@ -38449,6 +39923,17 @@
       "Mainboard (by code)",
       "GL10FH 6050A2493501-MB-A02",
       "GL10FH 6050A2493501-MB-A02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GL502VS R2.1",
+    "display_name": "GL502VS R2.1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GL502VS R2.1",
+      "GL502VS R2.1"
     ],
     "thu_tu": null
   },
@@ -38651,6 +40136,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/GV-N306TGAMINGOC PRO-8GD-3.0",
+    "display_name": "GV-N306TGAMINGOC PRO-8GD-3.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GV-N306TGAMINGOC PRO-8GD-3.0",
+      "GV-N306TGAMINGOC PRO-8GD-3.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GV-N307TAORUS M-8GD",
+    "display_name": "GV-N307TAORUS M-8GD",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GV-N307TAORUS M-8GD",
+      "GV-N307TAORUS M-8GD"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/GV-N307TGAMING-OC-8GD-0 .1 REV 1.0 - GV-N3070GAMING-OC-8GD-0.1",
     "display_name": "GV-N307TGAMING-OC-8GD-0 .1 REV 1.0 - GV-N3070GAMING-OC-8GD-0.1",
     "category": "Mainboard (by code)",
@@ -38684,6 +40191,39 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/GV-N950XTREME-2GD Rev 1.0",
+    "display_name": "GV-N950XTREME-2GD Rev 1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GV-N950XTREME-2GD Rev 1.0",
+      "GV-N950XTREME-2GD Rev 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GV-N970TTOC-4GD Rev 1.0",
+    "display_name": "GV-N970TTOC-4GD Rev 1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GV-N970TTOC-4GD Rev 1.0",
+      "GV-N970TTOC-4GD Rev 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GV-N98TG1 GAMING-6GD r1.0",
+    "display_name": "GV-N98TG1 GAMING-6GD r1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GV-N98TG1 GAMING-6GD r1.0",
+      "GV-N98TG1 GAMING-6GD r1.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/GV-NP104D5X-4G-10",
     "display_name": "GV-NP104D5X-4G-10",
     "category": "Mainboard (by code)",
@@ -38691,6 +40231,17 @@
       "Mainboard (by code)",
       "GV-NP104D5X-4G-10",
       "GV-NP104D5X-4G-10"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GV-R939XG1 GAMING-8GD 1.0 1.01",
+    "display_name": "GV-R939XG1 GAMING-8GD 1.0 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GV-R939XG1 GAMING-8GD 1.0 1.01",
+      "GV-R939XG1 GAMING-8GD 1.0 1.01"
     ],
     "thu_tu": null
   },
@@ -39025,6 +40576,50 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/H61M-D 1.01",
+    "display_name": "H61M-D 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "H61M-D 1.01",
+      "H61M-D 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/H61M-F 1.00",
+    "display_name": "H61M-F 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "H61M-F 1.00",
+      "H61M-F 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/H81-A R2.0 - H81-A R2.0 1.01",
+    "display_name": "H81-A R2.0 - H81-A R2.0 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "H81-A R2.0 - H81-A R2.0 1.01",
+      "H81-A R2.0 - H81-A R2.0 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/H81M-C R2.0 - H81M-C R2.0 1.00",
+    "display_name": "H81M-C R2.0 - H81M-C R2.0 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "H81M-C R2.0 - H81M-C R2.0 1.00",
+      "H81M-C R2.0 - H81M-C R2.0 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/H81M-D2-1.0",
     "display_name": "H81M-D2-1.0",
     "category": "Mainboard (by code)",
@@ -39080,6 +40675,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/H81M-R - H81M-R 1.00",
+    "display_name": "H81M-R - H81M-R 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "H81M-R - H81M-R 1.00",
+      "H81M-R - H81M-R 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/H81M-S2H-1.0",
     "display_name": "H81M-S2H-1.0",
     "category": "Mainboard (by code)",
@@ -39102,6 +40708,83 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/H81M-V PLUS - H81M-V PLUS 1.01",
+    "display_name": "H81M-V PLUS - H81M-V PLUS 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "H81M-V PLUS - H81M-V PLUS 1.01",
+      "H81M-V PLUS - H81M-V PLUS 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/H81M-V PLUS - H81M-V PLUS 1.03",
+    "display_name": "H81M-V PLUS - H81M-V PLUS 1.03",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "H81M-V PLUS - H81M-V PLUS 1.03",
+      "H81M-V PLUS - H81M-V PLUS 1.03"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/H97-PRO - H97-PRO 1.05",
+    "display_name": "H97-PRO - H97-PRO 1.05",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "H97-PRO - H97-PRO 1.05",
+      "H97-PRO - H97-PRO 1.05"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/H97-PRO - H97-PRO 2.01",
+    "display_name": "H97-PRO - H97-PRO 2.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "H97-PRO - H97-PRO 2.01",
+      "H97-PRO - H97-PRO 2.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/H97M-PLUS - H97M-PLUS 1.04",
+    "display_name": "H97M-PLUS - H97M-PLUS 1.04",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "H97M-PLUS - H97M-PLUS 1.04",
+      "H97M-PLUS - H97M-PLUS 1.04"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/H97M-PLUS - H97M-PLUS 1.04W",
+    "display_name": "H97M-PLUS - H97M-PLUS 1.04W",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "H97M-PLUS - H97M-PLUS 1.04W",
+      "H97M-PLUS - H97M-PLUS 1.04W"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/H97M-PLUS - H97M-PLUS 2.00",
+    "display_name": "H97M-PLUS - H97M-PLUS 2.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "H97M-PLUS - H97M-PLUS 2.00",
+      "H97M-PLUS - H97M-PLUS 2.00"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/H98P DAH98PMBAB0 REV B",
     "display_name": "H98P DAH98PMBAB0 REV B",
     "category": "Mainboard (by code)",
@@ -39120,6 +40803,17 @@
       "Mainboard (by code)",
       "HAGRID-6050A2983601-MB-X01",
       "HAGRID-6050A2983601-MB-X01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/HD8570-2GD3 DP CARD 1.00",
+    "display_name": "HD8570-2GD3 DP CARD 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "HD8570-2GD3 DP CARD 1.00",
+      "HD8570-2GD3 DP CARD 1.00"
     ],
     "thu_tu": null
   },
@@ -39311,6 +41005,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/IMPACT CONTROL II 1.00",
+    "display_name": "IMPACT CONTROL II 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "IMPACT CONTROL II 1.00",
+      "IMPACT CONTROL II 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/INVENTEC PANTANAL RA02 6050A2114801",
     "display_name": "INVENTEK PANTANAL RA02 6050A2114801",
     "category": "Mainboard (by code)",
@@ -39454,6 +41159,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/Inventec TT08 6050A2213601",
+    "display_name": "Inventek TT08 6050A2213601",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Inventek TT08 6050A2213601",
+      "Inventek TT08 6050A2213601"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/J1800-K K30AM-J DP MB 1.01",
+    "display_name": "J1800-K K30AM-J DP MB 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "J1800-K K30AM-J DP MB 1.01",
+      "J1800-K K30AM-J DP MB 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/J1800I-C BR 1.02",
     "display_name": "J1800I-C BR 1.02",
     "category": "Mainboard (by code)",
@@ -39564,6 +41291,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/K16 MLB DVT",
+    "display_name": "K16 MLB DVT",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "K16 MLB DVT",
+      "K16 MLB DVT"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/K401LB MB 2.0 60NB07W0-MB1110",
     "display_name": "K401LB MB 2.0 60NB07W0-MB1110",
     "category": "Mainboard (by code)",
@@ -39571,6 +41309,17 @@
       "Mainboard (by code)",
       "K401LB MB 2.0 60NB07W0-MB1110",
       "K401LB MB 2.0 60NB07W0-MB1110"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/K401UB 2.0 60NB0AD0-MB1201 2.0",
+    "display_name": "K401UB 2.0 60NB0AD0-MB1201 2.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "K401UB 2.0 60NB0AD0-MB1201 2.0",
+      "K401UB 2.0 60NB0AD0-MB1201 2.0"
     ],
     "thu_tu": null
   },
@@ -39681,6 +41430,17 @@
       "Mainboard (by code)",
       "K54 - pins",
       "K54 - pins (2)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/K54L MAIN BOARD 2.0",
+    "display_name": "K54L MAIN BOARD 2.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "K54L MAIN BOARD 2.0",
+      "K54L MAIN BOARD 2.0"
     ],
     "thu_tu": null
   },
@@ -41082,6 +42842,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/LA-6593PR10-1224",
+    "display_name": "LA-6593PR10-1224",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LA-6593PR10-1224",
+      "LA-6593PR10-1224"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/LA-6911P-R10 REV 1.0",
     "display_name": "LA-6911P-R10 REV 1.0",
     "category": "Mainboard (by code)",
@@ -41089,6 +42860,17 @@
       "Mainboard (by code)",
       "LA-6911P-R10 REV 1.0",
       "LA-6911P-R10 REV 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/LA-7092P - REV 1.0",
+    "display_name": "LA-7092P - REV 1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LA-7092P - REV 1.0",
+      "LA-7092P - REV 1.0"
     ],
     "thu_tu": null
   },
@@ -41111,6 +42893,17 @@
       "Mainboard (by code)",
       "LA-7901P",
       "LA-7901P"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/LA-8241PR10-0206H",
+    "display_name": "LA-8241PR10-0206H",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LA-8241PR10-0206H",
+      "LA-8241PR10-0206H"
     ],
     "thu_tu": null
   },
@@ -41269,6 +43062,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/LA-E903P R1A",
+    "display_name": "LA-E903P R1A",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LA-E903P R1A",
+      "LA-E903P R1A"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/LA-E994P R10-0213",
     "display_name": "LA-E994P R10-0213",
     "category": "Mainboard (by code)",
@@ -41276,6 +43080,17 @@
       "Mainboard (by code)",
       "LA-E994P R10-0213",
       "LA-E994P R10-0213"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/LA-F115PR10-0728D Gerber",
+    "display_name": "LA-F115PR10-0728D Gerber",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LA-F115PR10-0728D Gerber",
+      "LA-F115PR10-0728D Gerber"
     ],
     "thu_tu": null
   },
@@ -41533,6 +43348,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/LA-L402P",
+    "display_name": "LA-L402P",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LA-L402P",
+      "LA-L402P"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/LA-L562PR10",
     "display_name": "LA-L562PR10",
     "category": "Mainboard (by code)",
@@ -41665,6 +43491,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/LA4101PR05-JAL UMA",
+    "display_name": "LA4101PR05-JAL UMA",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LA4101PR05-JAL UMA",
+      "LA4101PR05-JAL UMA"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/LA7071P-R10",
     "display_name": "LA7071P-R10",
     "category": "Mainboard (by code)",
@@ -41676,6 +43513,39 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/LA7901PR10-0305",
+    "display_name": "LA7901PR10-0305",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LA7901PR10-0305",
+      "LA7901PR10-0305"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/LAB072PR04-0523",
+    "display_name": "LAB072PR04-0523",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LAB072PR04-0523",
+      "LAB072PR04-0523"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/LAD871PR10-0801",
+    "display_name": "LAD871PR10-0801",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LAD871PR10-0801",
+      "LAD871PR10-0801"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/LAF551PR10-0221",
     "display_name": "LAF551PR10-0221",
     "category": "Mainboard (by code)",
@@ -41683,6 +43553,28 @@
       "Mainboard (by code)",
       "LAF551PR10-0221",
       "LAF551PR10-0221"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/LAG714PR10-1105",
+    "display_name": "LAG714PR10-1105",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LAG714PR10-1105",
+      "LAG714PR10-1105"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/LAH872PR10-0606",
+    "display_name": "LAH872PR10-0606",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LAH872PR10-0606",
+      "LAH872PR10-0606"
     ],
     "thu_tu": null
   },
@@ -41705,6 +43597,17 @@
       "Mainboard (by code)",
       "LAJ102PR10-0504",
       "LAJ102PR10-0504"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/LB# 820 xxxx project Q42",
+    "display_name": "LB# 820 xxxx project Q42",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LB# 820 xxxx project Q42",
+      "LB# 820 xxxx project Q42"
     ],
     "thu_tu": null
   },
@@ -42292,6 +44195,72 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/M2N-MX SE PLUS 2.02G",
+    "display_name": "M2N-MX SE PLUS 2.02G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M2N-MX SE PLUS 2.02G",
+      "M2N-MX SE PLUS 2.02G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M2N-XE 3.00G",
+    "display_name": "M2N-XE 3.00G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M2N-XE 3.00G",
+      "M2N-XE 3.00G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M2N68 2.01G",
+    "display_name": "M2N68 2.01G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M2N68 2.01G",
+      "M2N68 2.01G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M2N68 PLUS 2.01G",
+    "display_name": "M2N68 PLUS 2.01G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M2N68 PLUS 2.01G",
+      "M2N68 PLUS 2.01G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M2N68 SE 1.00G",
+    "display_name": "M2N68 SE 1.00G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M2N68 SE 1.00G",
+      "M2N68 SE 1.00G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M2N68-AM SE 1.01G",
+    "display_name": "M2N68-AM SE 1.01G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M2N68-AM SE 1.01G",
+      "M2N68-AM SE 1.01G"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/M3402QA 2 1 60NB0XV0 MB2120 M3402QA MB 8G R7 5800H R2 1FTPM",
     "display_name": "M3402QA 2 1 60NB0XV0 MB2120 M3402QA MB 8G R7 5800H R2 1FTPM",
     "category": "Mainboard (by code)",
@@ -42299,6 +44268,28 @@
       "Mainboard (by code)",
       "M3402QA 2 1 60NB0XV0 MB2120 M3402QA MB 8G R7 5800H R2 1FTPM",
       "M3402QA 2 1 60NB0XV0 MB2120 M3402QA MB 8G R7 5800H R2 1FTPM"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M3A78-CM 1.01G",
+    "display_name": "M3A78-CM 1.01G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M3A78-CM 1.01G",
+      "M3A78-CM 1.01G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M3N-HD HDMI 1.02G",
+    "display_name": "M3N-HD HDMI 1.02G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M3N-HD HDMI 1.02G",
+      "M3N-HD HDMI 1.02G"
     ],
     "thu_tu": null
   },
@@ -42325,6 +44316,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/M4A785T-M 1.02G",
+    "display_name": "M4A785T-M 1.02G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M4A785T-M 1.02G",
+      "M4A785T-M 1.02G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M4A785TD-V EVO - M4A785TD-V EVO 1.01GX",
+    "display_name": "M4A785TD-V EVO - M4A785TD-V EVO 1.01GX",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M4A785TD-V EVO - M4A785TD-V EVO 1.01GX",
+      "M4A785TD-V EVO - M4A785TD-V EVO 1.01GX"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/M4A785TD-V EVO 1.01GAX",
     "display_name": "M4A785TD-V EVO 1.01GAX",
     "category": "Mainboard (by code)",
@@ -42347,6 +44360,39 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/M4A88T-M 2.00G - M4A88T-M 2.00G",
+    "display_name": "M4A88T-M 2.00G - M4A88T-M 2.00G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M4A88T-M 2.00G - M4A88T-M 2.00G",
+      "M4A88T-M 2.00G - M4A88T-M 2.00G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M4A88T-M 2.00G - M4A88T-M 2.01",
+    "display_name": "M4A88T-M 2.00G - M4A88T-M 2.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M4A88T-M 2.00G - M4A88T-M 2.01",
+      "M4A88T-M 2.00G - M4A88T-M 2.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M4A88T-M LE 1.01",
+    "display_name": "M4A88T-M LE 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M4A88T-M LE 1.01",
+      "M4A88T-M LE 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/M4A89GTD PRO 1.01GAX",
     "display_name": "M4A89GTD PRO 1.01GAX",
     "category": "Mainboard (by code)",
@@ -42365,6 +44411,105 @@
       "Mainboard (by code)",
       "M57-DVT-MLB",
       "M57-DVT-MLB"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M5A78L 1.00",
+    "display_name": "M5A78L 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M5A78L 1.00",
+      "M5A78L 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M5A78L LE - M5A78L LE 1.00",
+    "display_name": "M5A78L LE - M5A78L LE 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M5A78L LE - M5A78L LE 1.00",
+      "M5A78L LE - M5A78L LE 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M5A78L LE - M5A78L LE R2.0 1.00",
+    "display_name": "M5A78L LE - M5A78L LE R2.0 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M5A78L LE - M5A78L LE R2.0 1.00",
+      "M5A78L LE - M5A78L LE R2.0 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M5A78L USB3 - M5A78L USB3 1.00",
+    "display_name": "M5A78L USB3 - M5A78L USB3 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M5A78L USB3 - M5A78L USB3 1.00",
+      "M5A78L USB3 - M5A78L USB3 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M5A78L USB3 - M5A78L USB3 1.01A",
+    "display_name": "M5A78L USB3 - M5A78L USB3 1.01A",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M5A78L USB3 - M5A78L USB3 1.01A",
+      "M5A78L USB3 - M5A78L USB3 1.01A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M5A78L-M LX PLUS - M5A78L-M LX PLUS 1.00",
+    "display_name": "M5A78L-M LX PLUS - M5A78L-M LX PLUS 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M5A78L-M LX PLUS - M5A78L-M LX PLUS 1.00",
+      "M5A78L-M LX PLUS - M5A78L-M LX PLUS 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M5A78L-M LX PLUS - M5A78L-M LX PLUS 3.00B",
+    "display_name": "M5A78L-M LX PLUS - M5A78L-M LX PLUS 3.00B",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M5A78L-M LX PLUS - M5A78L-M LX PLUS 3.00B",
+      "M5A78L-M LX PLUS - M5A78L-M LX PLUS 3.00B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M5A97 EVO - M5A97 EVO R2.0 1.01",
+    "display_name": "M5A97 EVO - M5A97 EVO R2.0 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M5A97 EVO - M5A97 EVO R2.0 1.01",
+      "M5A97 EVO - M5A97 EVO R2.0 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M5A97 EVO DP 1.01",
+    "display_name": "M5A97 EVO DP 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M5A97 EVO DP 1.01",
+      "M5A97 EVO DP 1.01"
     ],
     "thu_tu": null
   },
@@ -42402,6 +44547,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/M5A97-1.02 1.02X - M5A97 1.02X",
+    "display_name": "M5A97-1.02 1.02X - M5A97 1.02X",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M5A97-1.02 1.02X - M5A97 1.02X",
+      "M5A97-1.02 1.02X - M5A97 1.02X"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/M5A99FX PRO R2.0 1.00",
     "display_name": "M5A99FX PRO R2.0 1.00",
     "category": "Mainboard (by code)",
@@ -42420,6 +44576,28 @@
       "Mainboard (by code)",
       "M5A99FX PRO R2.0 1.01",
       "M5A99FX PRO R2.0 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M5A99X EVO - M5A99X EVO 1.01X",
+    "display_name": "M5A99X EVO - M5A99X EVO 1.01X",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M5A99X EVO - M5A99X EVO 1.01X",
+      "M5A99X EVO - M5A99X EVO 1.01X"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/M5A99X EVO - M5A99X EVO R2.0 1.00",
+    "display_name": "M5A99X EVO - M5A99X EVO R2.0 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M5A99X EVO - M5A99X EVO R2.0 1.00",
+      "M5A99X EVO - M5A99X EVO R2.0 1.00"
     ],
     "thu_tu": null
   },
@@ -42468,6 +44646,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/MAXIMUS VI IMPACT - MAXIMUS VI IMPACT 1.02",
+    "display_name": "MAXIMUZ VI IMPACT - MAXIMUZ VI IMPACT 1.02",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "MAXIMUZ VI IMPACT - MAXIMUZ VI IMPACT 1.02",
+      "MAXIMUZ VI IMPACT - MAXIMUZ VI IMPACT 1.02"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/MCLAREN 15 BA41 01898A BA41 01899A BA41 01900A",
     "display_name": "MCLAREN 15 BA41 01898A BA41 01899A BA41 01900A",
     "category": "Mainboard (by code)",
@@ -42497,6 +44686,17 @@
       "Mainboard (by code)",
       "MN10AB 6050A2408901-MB-A02",
       "MN10AB 6050A2408901-MB-A02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/MP-00008285-004",
+    "display_name": "MP-00008285-004",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "MP-00008285-004",
+      "MP-00008285-004"
     ],
     "thu_tu": null
   },
@@ -42534,6 +44734,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/MS-V313 REV 2.0",
+    "display_name": "MS-V313 REV 2.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "MS-V313 REV 2.0",
+      "MS-V313 REV 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/MS-V320 REV 1.1",
+    "display_name": "MS-V320 REV 1.1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "MS-V320 REV 1.1",
+      "MS-V320 REV 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/MS-V324 VER 10",
     "display_name": "MS-V324 VER 10",
     "category": "Mainboard (by code)",
@@ -42556,6 +44778,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/MS-V332 REV 1.0",
+    "display_name": "MS-V332 REV 1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "MS-V332 REV 1.0",
+      "MS-V332 REV 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/MS-V337 r1.0",
     "display_name": "MS-V337 r1.0",
     "category": "Mainboard (by code)",
@@ -42563,6 +44796,28 @@
       "Mainboard (by code)",
       "MS-V337 r1.0",
       "MS-V337 r1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/MS-V340 REV 1.0",
+    "display_name": "MS-V340 REV 1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "MS-V340 REV 1.0",
+      "MS-V340 REV 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/MS-V368 REV 1.1",
+    "display_name": "MS-V368 REV 1.1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "MS-V368 REV 1.1",
+      "MS-V368 REV 1.1"
     ],
     "thu_tu": null
   },
@@ -42651,6 +44906,17 @@
       "Mainboard (by code)",
       "Milwaukee10A MW10A A01 CS-MB-A02",
       "Milwaukee10A MW10A A01 CS-MB-A02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Mnaus 10",
+    "display_name": "Mnaus 10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Mnaus 10",
+      "Mnaus 10"
     ],
     "thu_tu": null
   },
@@ -42750,6 +45016,17 @@
       "Mainboard (by code)",
       "N750JK 3.0 60NB04N0-MB1010",
       "N750JK 3.0 60NB04N0-MB1010"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/N75SF MAIN BOARD 2.2",
+    "display_name": "N75SF MAIN BOARD 2.2",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "N75SF MAIN BOARD 2.2",
+      "N75SF MAIN BOARD 2.2"
     ],
     "thu_tu": null
   },
@@ -43102,6 +45379,17 @@
       "Mainboard (by code)",
       "NM-D082 REV0.5",
       "NM-D082 REV0.5"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/NM-D121 Rev10",
+    "display_name": "NM-D121 Rev10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "NM-D121 Rev10",
+      "NM-D121 Rev10"
     ],
     "thu_tu": null
   },
@@ -43469,6 +45757,39 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/OC PANE - OC KEY 1.01A",
+    "display_name": "OC PANE - OC KEY 1.01A",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "OC PANE - OC KEY 1.01A",
+      "OC PANE - OC KEY 1.01A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/OC PANE - OC PANEL 2.02",
+    "display_name": "OC PANE - OC PANEL 2.02",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "OC PANE - OC PANEL 2.02",
+      "OC PANE - OC PANEL 2.02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/OC PANE - OC PANEL 2.02A",
+    "display_name": "OC PANE - OC PANEL 2.02A",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "OC PANE - OC PANEL 2.02A",
+      "OC PANE - OC PANEL 2.02A"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/OP6-MB-D DA00P6MB6D0",
     "display_name": "OP6-MB-D DA00P6MB6D0",
     "category": "Mainboard (by code)",
@@ -43623,6 +45944,127 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/P5GC3L-BP - P5GC3L-BP 1.03G",
+    "display_name": "P5GC3L-BP - P5GC3L-BP 1.03G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P5GC3L-BP - P5GC3L-BP 1.03G",
+      "P5GC3L-BP - P5GC3L-BP 1.03G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P5GC3L-BP - P5GCDL-BP 1.02GA",
+    "display_name": "P5GC3L-BP - P5GCDL-BP 1.02GA",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P5GC3L-BP - P5GCDL-BP 1.02GA",
+      "P5GC3L-BP - P5GCDL-BP 1.02GA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P5KPL-AM SE - P5KPL-AM SE 2.00G",
+    "display_name": "P5KPL-AM SE - P5KPL-AM SE 2.00G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P5KPL-AM SE - P5KPL-AM SE 2.00G",
+      "P5KPL-AM SE - P5KPL-AM SE 2.00G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P5KPL-AM SE - P5KPL-AM SE 2.01G",
+    "display_name": "P5KPL-AM SE - P5KPL-AM SE 2.01G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P5KPL-AM SE - P5KPL-AM SE 2.01G",
+      "P5KPL-AM SE - P5KPL-AM SE 2.01G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P5KPL-SE - P5KPL SE 2.01G",
+    "display_name": "P5KPL-SE - P5KPL SE 2.01G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P5KPL-SE - P5KPL SE 2.01G",
+      "P5KPL-SE - P5KPL SE 2.01G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P5KPL-VM",
+    "display_name": "P5KPL-VM",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P5KPL-VM",
+      "P5KPL-VM"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P5KPL-VM (2)",
+    "display_name": "P5KPL-VM (2)",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P5KPL-VM",
+      "P5KPL-VM (2)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P5KPL-VM (3)",
+    "display_name": "P5KPL-VM (3)",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P5KPL-VM",
+      "P5KPL-VM (3)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P5P43TD - P5P43TD 1.00GX",
+    "display_name": "P5P43TD - P5P43TD 1.00GX",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P5P43TD - P5P43TD 1.00GX",
+      "P5P43TD - P5P43TD 1.00GX"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P5P43TD - P5P43TD 1.01GX",
+    "display_name": "P5P43TD - P5P43TD 1.01GX",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P5P43TD - P5P43TD 1.01GX",
+      "P5P43TD - P5P43TD 1.01GX"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P5SD2-VM 1.02G",
+    "display_name": "P5SD2-VM 1.02G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P5SD2-VM 1.02G",
+      "P5SD2-VM 1.02G"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/P7G N14F4703 F4712F4703 F4712820 01779 03 PVT",
     "display_name": "P7G N14F4703 F4712F4703 F4712820 01779 03 PVT",
     "category": "Mainboard (by code)",
@@ -43630,6 +46072,127 @@
       "Mainboard (by code)",
       "P7G N14F4703 F4712F4703 F4712820 01779 03 PVT",
       "P7G N14F4703 F4712F4703 F4712820 01779 03 PVT"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P7H55-M LE - P7H55-M LE 1.01G",
+    "display_name": "P7H55-M LE - P7H55-M LE 1.01G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P7H55-M LE - P7H55-M LE 1.01G",
+      "P7H55-M LE - P7H55-M LE 1.01G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P7Q57-M DO - P7Q57-M DO 1.02G",
+    "display_name": "P7Q57-M DO - P7Q57-M DO 1.02G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P7Q57-M DO - P7Q57-M DO 1.02G",
+      "P7Q57-M DO - P7Q57-M DO 1.02G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P7Q57-M DO - P7Q57-M DO 1.03G",
+    "display_name": "P7Q57-M DO - P7Q57-M DO 1.03G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P7Q57-M DO - P7Q57-M DO 1.03G",
+      "P7Q57-M DO - P7Q57-M DO 1.03G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P7Q57-M DO - P7Q57-M DO 1.04G",
+    "display_name": "P7Q57-M DO - P7Q57-M DO 1.04G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P7Q57-M DO - P7Q57-M DO 1.04G",
+      "P7Q57-M DO - P7Q57-M DO 1.04G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8B75-M LE - P8B75-M LE 1.01",
+    "display_name": "P8B75-M LE - P8B75-M LE 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8B75-M LE - P8B75-M LE 1.01",
+      "P8B75-M LE - P8B75-M LE 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8B75-M LE - P8B75-M LE 2.00",
+    "display_name": "P8B75-M LE - P8B75-M LE 2.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8B75-M LE - P8B75-M LE 2.00",
+      "P8B75-M LE - P8B75-M LE 2.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8B75-M LE - P8B75-M LE 2.01",
+    "display_name": "P8B75-M LE - P8B75-M LE 2.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8B75-M LE - P8B75-M LE 2.01",
+      "P8B75-M LE - P8B75-M LE 2.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8B75-M LE - P8B75-M LE 3.01",
+    "display_name": "P8B75-M LE - P8B75-M LE 3.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8B75-M LE - P8B75-M LE 3.01",
+      "P8B75-M LE - P8B75-M LE 3.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8B75-M LX - P8B75-M LX 1.01",
+    "display_name": "P8B75-M LX - P8B75-M LX 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8B75-M LX - P8B75-M LX 1.01",
+      "P8B75-M LX - P8B75-M LX 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8B75-M LX - P8B75-M LX 1.02",
+    "display_name": "P8B75-M LX - P8B75-M LX 1.02",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8B75-M LX - P8B75-M LX 1.02",
+      "P8B75-M LX - P8B75-M LX 1.02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8B75-M LX PLUS - P8B75-M LX PLUS 1.00A",
+    "display_name": "P8B75-M LX PLUS - P8B75-M LX PLUS 1.00A",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8B75-M LX PLUS - P8B75-M LX PLUS 1.00A",
+      "P8B75-M LX PLUS - P8B75-M LX PLUS 1.00A"
     ],
     "thu_tu": null
   },
@@ -43689,6 +46252,127 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/P8H61-M LX3 PLUS R2.1 - P8H61-M LX3 PLUS R2.1 2.00",
+    "display_name": "P8H61-M LX3 PLUS R2.1 - P8H61-M LX3 PLUS R2.1 2.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8H61-M LX3 PLUS R2.1 - P8H61-M LX3 PLUS R2.1 2.00",
+      "P8H61-M LX3 PLUS R2.1 - P8H61-M LX3 PLUS R2.1 2.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8H67-I - P8H67-I 1.01",
+    "display_name": "P8H67-I - P8H67-I 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8H67-I - P8H67-I 1.01",
+      "P8H67-I - P8H67-I 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8H67-I - P8H67-I DELUXE 2.00X",
+    "display_name": "P8H67-I - P8H67-I DELUXE 2.00X",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8H67-I - P8H67-I DELUXE 2.00X",
+      "P8H67-I - P8H67-I DELUXE 2.00X"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8H67-I - P8H67-I DELUXE 3.00X",
+    "display_name": "P8H67-I - P8H67-I DELUXE 3.00X",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8H67-I - P8H67-I DELUXE 3.00X",
+      "P8H67-I - P8H67-I DELUXE 3.00X"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8H67-M - P8H67-M 1.04",
+    "display_name": "P8H67-M - P8H67-M 1.04",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8H67-M - P8H67-M 1.04",
+      "P8H67-M - P8H67-M 1.04"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8H67-M - P8H67-M 3.00",
+    "display_name": "P8H67-M - P8H67-M 3.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8H67-M - P8H67-M 3.00",
+      "P8H67-M - P8H67-M 3.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8H67-M EVO - P8H67-M EVO 1.04",
+    "display_name": "P8H67-M EVO - P8H67-M EVO 1.04",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8H67-M EVO - P8H67-M EVO 1.04",
+      "P8H67-M EVO - P8H67-M EVO 1.04"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8H67-M LE - P8H67-M LE 2.01",
+    "display_name": "P8H67-M LE - P8H67-M LE 2.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8H67-M LE - P8H67-M LE 2.01",
+      "P8H67-M LE - P8H67-M LE 2.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8H67-M LE - P8H67-M LE 2.01T",
+    "display_name": "P8H67-M LE - P8H67-M LE 2.01T",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8H67-M LE - P8H67-M LE 2.01T",
+      "P8H67-M LE - P8H67-M LE 2.01T"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8H67-V - P8H67-V 1.04",
+    "display_name": "P8H67-V - P8H67-V 1.04",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8H67-V - P8H67-V 1.04",
+      "P8H67-V - P8H67-V 1.04"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8H67-V - P8H67-V 3.00",
+    "display_name": "P8H67-V - P8H67-V 3.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8H67-V - P8H67-V 3.00",
+      "P8H67-V - P8H67-V 3.00"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/P8H77-M PRO 1.01",
     "display_name": "P8H77-M PRO 1.01",
     "category": "Mainboard (by code)",
@@ -43722,6 +46406,50 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/P8Z77-I DELUXE - P8Z77-I DELUXE 1.00",
+    "display_name": "P8Z77-I DELUXE - P8Z77-I DELUXE 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8Z77-I DELUXE - P8Z77-I DELUXE 1.00",
+      "P8Z77-I DELUXE - P8Z77-I DELUXE 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8Z77-I DELUXE - P8Z77-I DELUXE 1.04A",
+    "display_name": "P8Z77-I DELUXE - P8Z77-I DELUXE 1.04A",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8Z77-I DELUXE - P8Z77-I DELUXE 1.04A",
+      "P8Z77-I DELUXE - P8Z77-I DELUXE 1.04A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8Z77-I DELUXE - P8Z77-I DELUXE 1.04B",
+    "display_name": "P8Z77-I DELUXE - P8Z77-I DELUXE 1.04B",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8Z77-I DELUXE - P8Z77-I DELUXE 1.04B",
+      "P8Z77-I DELUXE - P8Z77-I DELUXE 1.04B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8Z77-V DP 1.00",
+    "display_name": "P8Z77-V DP 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8Z77-V DP 1.00",
+      "P8Z77-V DP 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/P8Z77-V PREMIUM 1.02",
     "display_name": "P8Z77-V PREMIUM 1.02",
     "category": "Mainboard (by code)",
@@ -43740,6 +46468,28 @@
       "Mainboard (by code)",
       "P8Z77-V PREMIUM 1.02A",
       "P8Z77-V PREMIUM 1.02A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8Z77-V PRO - P8Z77-V PRO 1.00",
+    "display_name": "P8Z77-V PRO - P8Z77-V PRO 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8Z77-V PRO - P8Z77-V PRO 1.00",
+      "P8Z77-V PRO - P8Z77-V PRO 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P8Z77-V PRO - P8Z77-V PRO 1.02A",
+    "display_name": "P8Z77-V PRO - P8Z77-V PRO 1.02A",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P8Z77-V PRO - P8Z77-V PRO 1.02A",
+      "P8Z77-V PRO - P8Z77-V PRO 1.02A"
     ],
     "thu_tu": null
   },
@@ -43773,6 +46523,17 @@
       "Mainboard (by code)",
       "P970EN 6-71-P95N0-D02",
       "P970EN 6-71-P95N0-D02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/P9X79 DELUXE - P9X79 DELUXE 1.03",
+    "display_name": "P9X79 DELUXE - P9X79 DELUXE 1.03",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P9X79 DELUXE - P9X79 DELUXE 1.03",
+      "P9X79 DELUXE - P9X79 DELUXE 1.03"
     ],
     "thu_tu": null
   },
@@ -44217,6 +46978,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/PT10S UMA MB REV 2.1",
+    "display_name": "PT10S UMA MB REV 2.1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PT10S UMA MB REV 2.1",
+      "PT10S UMA MB REV 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/Pegatron A15HC r2 .0",
     "display_name": "Pegatrom A15HC r2 .0",
     "category": "Mainboard (by code)",
@@ -44415,6 +47187,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/QD-PS2A-MB-B",
+    "display_name": "QD-PS2A-MB-B",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "QD-PS2A-MB-B",
+      "QD-PS2A-MB-B"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/QD-R62-MB-E",
     "display_name": "QD-R62-MB-E",
     "category": "Mainboard (by code)",
@@ -44470,6 +47253,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/QUA-MB-D",
+    "display_name": "QUA-MB-D",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "QUA-MB-D",
+      "QUA-MB-D"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/R23-MB-D",
     "display_name": "R23-MB-D",
     "category": "Mainboard (by code)",
@@ -44521,6 +47315,28 @@
       "Mainboard (by code)",
       "R400 (MLB3I-A)",
       "R400 (MLB3I-A)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/R53-MB-C",
+    "display_name": "R53-MB-C",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "R53-MB-C",
+      "R53-MB-C"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/R76-MB-B",
+    "display_name": "R76-MB-B",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "R76-MB-B",
+      "R76-MB-B"
     ],
     "thu_tu": null
   },
@@ -44613,6 +47429,94 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/RPI-CMCDA-V1 1-PUBLIC",
+    "display_name": "RPI-CMCDA-V1 1-PUBLIC",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "RPI-CMCDA-V1 1-PUBLIC",
+      "RPI-CMCDA-V1 1-PUBLIC"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/RPI-CMIO-V1 2-PUBLIC",
+    "display_name": "RPI-CMIO-V1 2-PUBLIC",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "RPI-CMIO-V1 2-PUBLIC",
+      "RPI-CMIO-V1 2-PUBLIC"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/RPI-CMIO-V3 0-PUBLIC",
+    "display_name": "RPI-CMIO-V3 0-PUBLIC",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "RPI-CMIO-V3 0-PUBLIC",
+      "RPI-CMIO-V3 0-PUBLIC"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/RTX3060TI-O8G-GAMING-2I3S R1.00(CG190PI)",
+    "display_name": "RTX3060TI-O8G-GAMING-2I3S R1.00(CG190PI)",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "RTX3060TI-O8G-GAMING-2I3S R1.00(CG190PI)",
+      "RTX3060TI-O8G-GAMING-2I3S R1.00(CG190PI)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/RTX3090-24G-WB-I3S",
+    "display_name": "RTX3090-24G-WB-I3S",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "RTX3090-24G-WB-I3S",
+      "RTX3090-24G-WB-I3S"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/RTX3090-24G-WB-I3S R1.00X",
+    "display_name": "RTX3090-24G-WB-I3S R1.00X",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "RTX3090-24G-WB-I3S R1.00X",
+      "RTX3090-24G-WB-I3S R1.00X"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/RX 7900 XT Phantom Gaming 20GB OC RX7900XT PG 20GO 70 GA3X00 A01",
+    "display_name": "RX 7900 XT Phantom Gaming 20GB OC RX7900XT PG 20GO 70 GA3X00 A01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "RX 7900 XT Phantom Gaming 20GB OC RX7900XT PG 20GO 70 GA3X00 A01",
+      "RX 7900 XT Phantom Gaming 20GB OC RX7900XT PG 20GO 70 GA3X00 A01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/RX 7900 XTX Taichi White OC RX7900XTX TCW 24GO 70 GA4A00 A01 Rev",
+    "display_name": "RX 7900 XTX Taichy White OC RX7900XTX TCW 24GO 70 GA4A00 A01 Rev",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "RX 7900 XTX Taichy White OC RX7900XTX TCW 24GO 70 GA4A00 A01 Rev",
+      "RX 7900 XTX Taichy White OC RX7900XTX TCW 24GO 70 GA4A00 A01 Rev"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/S150I GL SVT MB 19705-1M 0JB03",
     "display_name": "S150I GL SVT MB 19705-1M 0JB03",
     "category": "Mainboard (by code)",
@@ -44635,6 +47539,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/SABERTOOTH 990FX - SABERTOOTH 990FX 1.01X",
+    "display_name": "SABERTOTH 990FX - SABERTOTH 990FX 1.01X",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "SABERTOTH 990FX - SABERTOTH 990FX 1.01X",
+      "SABERTOTH 990FX - SABERTOTH 990FX 1.01X"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/SABERTOOTH 990FX 1.01AX",
     "display_name": "SABERTOTH 990FX 1.01AX",
     "category": "Mainboard (by code)",
@@ -44653,6 +47568,28 @@
       "Mainboard (by code)",
       "SABERTOTH 990FX GEN3 R2.0 1.01AX",
       "SABERTOTH 990FX GEN3 R2.0 1.01AX"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/SABERTOOTH P67 - SABERTOOTH P67 1.02",
+    "display_name": "SABERTOTH P67 - SABERTOTH P67 1.02",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "SABERTOTH P67 - SABERTOTH P67 1.02",
+      "SABERTOTH P67 - SABERTOTH P67 1.02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/SABERTOOTH Z97 MARK S - SABERTOOTH Z97 MARK 2 1.01",
+    "display_name": "SABERTOTH Z97 MARK S - SABERTOTH Z97 MARK 2 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "SABERTOTH Z97 MARK S - SABERTOTH Z97 MARK 2 1.01",
+      "SABERTOTH Z97 MARK S - SABERTOTH Z97 MARK 2 1.01"
     ],
     "thu_tu": null
   },
@@ -44697,6 +47634,17 @@
       "Mainboard (by code)",
       "SNICKERS 6050A2635701-MB-A02",
       "SNICKERS 6050A2635701-MB-A02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/SPEEDY 1.0",
+    "display_name": "SPEEDY 1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "SPEEDY 1.0",
+      "SPEEDY 1.0"
     ],
     "thu_tu": null
   },
@@ -44752,6 +47700,17 @@
       "Mainboard (by code)",
       "STARLORD (15296-1 X41DX)",
       "STARLORD (15296-1 X41DX)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/STRIX GTX1080 A8G GAMING CG413P R1.00",
+    "display_name": "STRIXX GTX1080 A8G GAMING CG413P R1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "STRIXX GTX1080 A8G GAMING CG413P R1.00",
+      "STRIXX GTX1080 A8G GAMING CG413P R1.00"
     ],
     "thu_tu": null
   },
@@ -44822,6 +47781,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/T301",
+    "display_name": "T301",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "T301",
+      "T301"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/T510 W510 WISTRON LKN KENDO-1 INT 08271-SC DIS",
     "display_name": "T510 W510 WISTROM LKN KENDO-1 INT 08271-SC DIS",
     "category": "Mainboard (by code)",
@@ -44855,6 +47825,50 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/TDC SZUSB - TDC SZUSB 2.01G",
+    "display_name": "TDC SZUSB - TDC SZUSB 2.01G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "TDC SZUSB - TDC SZUSB 2.01G",
+      "TDC SZUSB - TDC SZUSB 2.01G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/TDC SZUSB - TDC SZUSB 2.04G",
+    "display_name": "TDC SZUSB - TDC SZUSB 2.04G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "TDC SZUSB - TDC SZUSB 2.04G",
+      "TDC SZUSB - TDC SZUSB 2.04G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/TDC-SATAEMU 1.01",
+    "display_name": "TDC-SATAEMU 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "TDC-SATAEMU 1.01",
+      "TDC-SATAEMU 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/TDC-SZUSB3 1.01",
+    "display_name": "TDC-SZUSB3 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "TDC-SZUSB3 1.01",
+      "TDC-SZUSB3 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/TP470EZ 2.0 60NB0S10-MB3300 TP470EZ MB. 16G I7-1165G7 AS R2.0(V4G-SAM 65993AC)",
     "display_name": "TP470EZ 2.0 60NB0S10-MB3300 TP470EZ MB. 16G I7-1165G7 AS R2.0(V4G-SAM 65993AC)",
     "category": "Mainboard (by code)",
@@ -44884,6 +47898,28 @@
       "Mainboard (by code)",
       "TP550LD 2.0",
       "TP550LD 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/TPM - TPM 1.02G",
+    "display_name": "TPM - TPM 1.02G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "TPM - TPM 1.02G",
+      "TPM - TPM 1.02G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/TPM - TPM 1.02H",
+    "display_name": "TPM - TPM 1.02H",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "TPM - TPM 1.02H",
+      "TPM - TPM 1.02H"
     ],
     "thu_tu": null
   },
@@ -44965,6 +48001,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/U36-MB-B",
+    "display_name": "U36-MB-B",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "U36-MB-B",
+      "U36-MB-B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/U36-MB-D",
+    "display_name": "U36-MB-D",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "U36-MB-D",
+      "U36-MB-D"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/U43JC R2.0",
     "display_name": "U43JC R2.0",
     "category": "Mainboard (by code)",
@@ -44972,6 +48030,17 @@
       "Mainboard (by code)",
       "U43JC R2.0",
       "U43JC R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/U82-MB-B",
+    "display_name": "U82-MB-B",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "U82-MB-B",
+      "U82-MB-B"
     ],
     "thu_tu": null
   },
@@ -45093,6 +48162,380 @@
       "Mainboard (by code)",
       "V3-551G LA-8331P REV1",
       "V3-551G LA-8331P REV1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V337 20",
+    "display_name": "V337 20",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V337 20",
+      "V337 20"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V337 40",
+    "display_name": "V337 40",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V337 40",
+      "V337 40"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V337 60",
+    "display_name": "V337 60",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V337 60",
+      "V337 60"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V337 70",
+    "display_name": "V337 70",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V337 70",
+      "V337 70"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V337 80",
+    "display_name": "V337 80",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V337 80",
+      "V337 80"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V341 11",
+    "display_name": "V341 11",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V341 11",
+      "V341 11"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V341 12",
+    "display_name": "V341 12",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V341 12",
+      "V341 12"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V341 13",
+    "display_name": "V341 13",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V341 13",
+      "V341 13"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V341 14",
+    "display_name": "V341 14",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V341 14",
+      "V341 14"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V341 20",
+    "display_name": "V341 20",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V341 20",
+      "V341 20"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V341 22",
+    "display_name": "V341 22",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V341 22",
+      "V341 22"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V341 30",
+    "display_name": "V341 30",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V341 30",
+      "V341 30"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V342 30",
+    "display_name": "V342 30",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V342 30",
+      "V342 30"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V346 10",
+    "display_name": "V346 10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V346 10",
+      "V346 10"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V353 10",
+    "display_name": "V353 10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V353 10",
+      "V353 10"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V354 10",
+    "display_name": "V354 10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V354 10",
+      "V354 10"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V368 20",
+    "display_name": "V368 20",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V368 20",
+      "V368 20"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V374 11",
+    "display_name": "V374 11",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V374 11",
+      "V374 11"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V374 12",
+    "display_name": "V374 12",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V374 12",
+      "V374 12"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V381 11",
+    "display_name": "V381 11",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V381 11",
+      "V381 11"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V381 20",
+    "display_name": "V381 20",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V381 20",
+      "V381 20"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V381 30",
+    "display_name": "V381 30",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V381 30",
+      "V381 30"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V382 11",
+    "display_name": "V382 11",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V382 11",
+      "V382 11"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V389 11",
+    "display_name": "V389 11",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V389 11",
+      "V389 11"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V389 12",
+    "display_name": "V389 12",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V389 12",
+      "V389 12"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V389 20",
+    "display_name": "V389 20",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V389 20",
+      "V389 20"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V389 21",
+    "display_name": "V389 21",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V389 21",
+      "V389 21"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V389 50",
+    "display_name": "V389 50",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V389 50",
+      "V389 50"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V389 61",
+    "display_name": "V389 61",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V389 61",
+      "V389 61"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V389 62",
+    "display_name": "V389 62",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V389 62",
+      "V389 62"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V390 10",
+    "display_name": "V390 10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V390 10",
+      "V390 10"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V390 20",
+    "display_name": "V390 20",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V390 20",
+      "V390 20"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V390 50",
+    "display_name": "V390 50",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V390 50",
+      "V390 50"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/V396 20",
+    "display_name": "V396 20",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "V396 20",
+      "V396 20"
     ],
     "thu_tu": null
   },
@@ -45812,6 +49255,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/X11A-MB-D",
+    "display_name": "X11A-MB-D",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "X11A-MB-D",
+      "X11A-MB-D"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/X1404ZA r3.0",
     "display_name": "X1404ZA r3.0",
     "category": "Mainboard (by code)",
@@ -45896,6 +49350,28 @@
       "Mainboard (by code)",
       "X450LC 2.0",
       "X450LC 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/X450LC 2.1",
+    "display_name": "X450LC 2.1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "X450LC 2.1",
+      "X450LC 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/X450LC 2.2",
+    "display_name": "X450LC 2.2",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "X450LC 2.2",
+      "X450LC 2.2"
     ],
     "thu_tu": null
   },
@@ -46164,6 +49640,50 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/Z77-A - Z77 ITX VCORE CARD 1.01",
+    "display_name": "Z77-A - Z77 ITX VCORE CARD 1.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Z77-A - Z77 ITX VCORE CARD 1.01",
+      "Z77-A - Z77 ITX VCORE CARD 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Z87-A - Z87 VCORE CARD 1.00",
+    "display_name": "Z87-A - Z87 VCORE CARD 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Z87-A - Z87 VCORE CARD 1.00",
+      "Z87-A - Z87 VCORE CARD 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Z87M-PLUS - Z87M-PLUS 1.03",
+    "display_name": "Z87M-PLUS - Z87M-PLUS 1.03",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Z87M-PLUS - Z87M-PLUS 1.03",
+      "Z87M-PLUS - Z87M-PLUS 1.03"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Z87M-PLUS - Z87M-PLUS 1.04",
+    "display_name": "Z87M-PLUS - Z87M-PLUS 1.04",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Z87M-PLUS - Z87M-PLUS 1.04",
+      "Z87M-PLUS - Z87M-PLUS 1.04"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/Z8G da0z8gmb8d0-1221",
     "display_name": "Z8G da0z8gmb8d0-1221",
     "category": "Mainboard (by code)",
@@ -46193,6 +49713,105 @@
       "Mainboard (by code)",
       "Z96FM R2.0 - pins",
       "Z96FM R2.0 - pins"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Z97-A - Z97-A 1.03B",
+    "display_name": "Z97-A - Z97-A 1.03B",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Z97-A - Z97-A 1.03B",
+      "Z97-A - Z97-A 1.03B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Z97-A - Z97-A 1.03C",
+    "display_name": "Z97-A - Z97-A 1.03C",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Z97-A - Z97-A 1.03C",
+      "Z97-A - Z97-A 1.03C"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Z97-C - Z97-C 2.01",
+    "display_name": "Z97-C - Z97-C 2.01",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Z97-C - Z97-C 2.01",
+      "Z97-C - Z97-C 2.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Z97-K R2.0 - Z97-K R2.0 2.01A",
+    "display_name": "Z97-K R2.0 - Z97-K R2.0 2.01A",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Z97-K R2.0 - Z97-K R2.0 2.01A",
+      "Z97-K R2.0 - Z97-K R2.0 2.01A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Z97-P - Z97-P 2.00",
+    "display_name": "Z97-P - Z97-P 2.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Z97-P - Z97-P 2.00",
+      "Z97-P - Z97-P 2.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Z97-PRO - Z97-PRO 1.01B",
+    "display_name": "Z97-PRO - Z97-PRO 1.01B",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Z97-PRO - Z97-PRO 1.01B",
+      "Z97-PRO - Z97-PRO 1.01B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Z97-PRO - Z97-PRO GAMER 1.00",
+    "display_name": "Z97-PRO - Z97-PRO GAMER 1.00",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Z97-PRO - Z97-PRO GAMER 1.00",
+      "Z97-PRO - Z97-PRO GAMER 1.00"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Z97M-PLUS - Z97M-PLUS 1.04W",
+    "display_name": "Z97M-PLUS - Z97M-PLUS 1.04W",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Z97M-PLUS - Z97M-PLUS 1.04W",
+      "Z97M-PLUS - Z97M-PLUS 1.04W"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Z97V - Z97V 2.0G",
+    "display_name": "Z97V - Z97V 2.0G",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Z97V - Z97V 2.0G",
+      "Z97V - Z97V 2.0G"
     ],
     "thu_tu": null
   },
@@ -46237,6 +49856,17 @@
       "Mainboard (by code)",
       "ZQA-MB-C",
       "ZQA-MB-C"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/ZQE-B",
+    "display_name": "ZQE-B",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "ZQE-B",
+      "ZQE-B"
     ],
     "thu_tu": null
   },
@@ -46318,6 +49948,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/da0zm6mb6c0-c-roger-165",
+    "display_name": "da0zm6mb6c0-c-roger-165",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "da0zm6mb6c0-c-roger-165",
+      "da0zm6mb6c0-c-roger-165"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/dag3ddmb8c0",
     "display_name": "dag3ddmb8c0",
     "category": "Mainboard (by code)",
@@ -46373,6 +50014,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/n4030",
+    "display_name": "n4030",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "n4030",
+      "n4030"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/n5010 09909-SB",
     "display_name": "n5010 09909-SB",
     "category": "Mainboard (by code)",
@@ -46406,6 +50058,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/note3 - NOTE3",
+    "display_name": "note3 - NOTE3",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "note3 - NOTE3",
+      "note3 - NOTE3"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/note3 - NOTE3-N9009",
+    "display_name": "note3 - NOTE3-N9009",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "note3 - NOTE3-N9009",
+      "note3 - NOTE3-N9009"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/sN43SL-WLAN 2.0",
     "display_name": "sN43SL-WLAN 2.0",
     "category": "Mainboard (by code)",
@@ -46413,6 +50087,17 @@
       "Mainboard (by code)",
       "sN43SL-WLAN 2.0",
       "sN43SL-WLAN 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/sa10v-a03",
+    "display_name": "sa10v-a03",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "sa10v-a03",
+      "sa10v-a03"
     ],
     "thu_tu": null
   },
@@ -46435,6 +50120,28 @@
       "Mainboard (by code)",
       "v5-122p 12281-1",
       "v5-122p 12281-1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/wk1",
+    "display_name": "wk1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "wk1",
+      "wk1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/z06-mb-c",
+    "display_name": "z06-mb-c",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "z06-mb-c",
+      "z06-mb-c"
     ],
     "thu_tu": null
   },
@@ -50437,6 +54144,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC ASRock/ASROCK FM2A58M DG3+ 70 MXGUS0 C01 70 MXGUS0 A01 70 MXGUS0 A02 - ASROCK FM2A58M-DG3+ R1.01(",
+    "display_name": "ASROK FM2A58M DG3+ 70 MXGUS0 C01 70 MXGUS0 A01 70 MXGUS0 A02 - ASROK FM2A58M-DG3+ R1.01(70-MXGUS0-A01)",
+    "category": "PC ASRok",
+    "nhanh": [
+      "PC ASRok",
+      "ASROK FM2A58M DG3+ 70 MXGUS0 C01 70 MXGUS0 A01 70 MXGUS0 A02 - ASROK FM2A58M-DG3+ R1.01(70-MXGUS0-A01)",
+      "ASROK FM2A58M DG3+ 70 MXGUS0 C01 70 MXGUS0 A01 70 MXGUS0 A02 - ASROK FM2A58M-DG3+ R1.01(70-MXGUS0-A01)"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC ASRock/ASROCK FM2A58M VG3+ R1 0170 MXGUF0 B03",
     "display_name": "ASROK FM2A58M VG3+ R1 0170 MXGUF0 B03",
     "category": "PC ASRok",
@@ -54045,6 +57763,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC ASRock/ASRock B460M Pro4 Rev 1.02 70-MXBCV0-A01",
+    "display_name": "ASRok B460M Pro4 Rev 1.02 70-MXBCV0-A01",
+    "category": "PC ASRok",
+    "nhanh": [
+      "PC ASRok",
+      "ASRok B460M Pro4 Rev 1.02 70-MXBCV0-A01",
+      "ASRok B460M Pro4 Rev 1.02 70-MXBCV0-A01"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC ASRock/AsRock B660M PRO RS r1.02",
     "display_name": "ASRok B660M PRO RS r1.02",
     "category": "PC ASRok",
@@ -54063,6 +57792,17 @@
       "PC ASRok",
       "ASRok B75M r1.02 (70-MXGLU0-A02)",
       "ASRok B75M r1.02 (70-MXGLU0-A02)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC ASRock/ASRock B760 PRO RS WIFI Rev 1",
+    "display_name": "ASRok B760 PRO RS WIFI Rev 1",
+    "category": "PC ASRok",
+    "nhanh": [
+      "PC ASRok",
+      "ASRok B760 PRO RS WIFI Rev 1",
+      "ASRok B760 PRO RS WIFI Rev 1"
     ],
     "thu_tu": null
   },
@@ -54877,6 +58617,17 @@
       "PC ASRok",
       "Asrok B365 PRO4 70-MXB9V0-A01 Rev 1.01",
       "Asrok B365 PRO4 70-MXB9V0-A01 Rev 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC ASRock/Asrock B85M-DGS Rev1.01",
+    "display_name": "Asrok B85M-DGS Rev1.01",
+    "category": "PC ASRok",
+    "nhanh": [
+      "PC ASRok",
+      "Asrok B85M-DGS Rev1.01",
+      "Asrok B85M-DGS Rev1.01"
     ],
     "thu_tu": null
   },
@@ -59930,6 +63681,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC Asus/Asus -H61-PLUS - H61-PLUS 1.01",
+    "display_name": "Asuz -H61-PLUS - H61-PLUS 1.01",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "Asuz -H61-PLUS - H61-PLUS 1.01",
+      "Asuz -H61-PLUS - H61-PLUS 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Asus/Asus -H61M-A M32AA DP - H61M-A M32AA DP MB 1.01",
+    "display_name": "Asuz -H61M-A M32AA DP - H61M-A M32AA DP MB 1.01",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "Asuz -H61M-A M32AA DP - H61M-A M32AA DP MB 1.01",
+      "Asuz -H61M-A M32AA DP - H61M-A M32AA DP MB 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC Asus/Asus A68HM-HQ 1.00",
     "display_name": "Asuz A68HM-HQ 1.00",
     "category": "PC Asuz",
@@ -60564,6 +64337,28 @@
       "PC Asuz",
       "Asuz Z87M-PLUS Rev 1.07",
       "Asuz Z87M-PLUS Rev 1.07"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Asus/Asus-B85-PRO - B85-PRO 1.01A",
+    "display_name": "Asuz-B85-PRO - B85-PRO 1.01A",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "Asuz-B85-PRO - B85-PRO 1.01A",
+      "Asuz-B85-PRO - B85-PRO 1.01A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Asus/Asus-B85M-E - B85M-E R2.0 1.01",
+    "display_name": "Asuz-B85M-E - B85M-E R2.0 1.01",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "Asuz-B85M-E - B85M-E R2.0 1.01",
+      "Asuz-B85M-E - B85M-E R2.0 1.01"
     ],
     "thu_tu": null
   },
@@ -61356,6 +65151,17 @@
       "PC Gigabite",
       "GIGABITE B360M D3H r1.0",
       "GIGABITE B360M D3H r1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Gigabyte/GIGABYTE B365 M AORUS ELITE R1.0",
+    "display_name": "GIGABITE B365 M AORUZ ELITE R1.0",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "GIGABITE B365 M AORUZ ELITE R1.0",
+      "GIGABITE B365 M AORUZ ELITE R1.0"
     ],
     "thu_tu": null
   },
@@ -63516,6 +67322,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC Gigabyte/Gigabyte B650M AORUS ELITE AX ICE r1.0-1.01",
+    "display_name": "Gigabite B650M AORUZ ELITE AX ICE r1.0-1.01",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "Gigabite B650M AORUZ ELITE AX ICE r1.0-1.01",
+      "Gigabite B650M AORUZ ELITE AX ICE r1.0-1.01"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC Gigabyte/Gigabyte GA F2A85XM D3 H4MF285M3H 00 12B 2REV1 2B",
     "display_name": "Gigabite GA F2A85XM D3 H4MF285M3H 00 12B 2REV1 2B",
     "category": "PC Gigabite",
@@ -64231,6 +68048,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC Gigabyte/Gigabyte Z490 AORUS MASTER REV1.1",
+    "display_name": "Gigabite Z490 AORUZ MASTER REV1.1",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "Gigabite Z490 AORUZ MASTER REV1.1",
+      "Gigabite Z490 AORUZ MASTER REV1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Gigabyte/Gigabyte Z490 AORUS MASTER REV1.11",
+    "display_name": "Gigabite Z490 AORUZ MASTER REV1.11",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "Gigabite Z490 AORUZ MASTER REV1.11",
+      "Gigabite Z490 AORUZ MASTER REV1.11"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC Gigabyte/Gigabyte Z590 UD AC REV1.1",
     "display_name": "Gigabite Z590 UD AC REV1.1",
     "category": "PC Gigabite",
@@ -64557,6 +68396,17 @@
       "PC MSY",
       "MS-7881 v2.0",
       "MS-7881 v2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC MSI/MS-7886-1.0",
+    "display_name": "MS-7886-1.0",
+    "category": "PC MSY",
+    "nhanh": [
+      "PC MSY",
+      "MS-7886-1.0",
+      "MS-7886-1.0"
     ],
     "thu_tu": null
   },
@@ -66200,6 +70050,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC MSI/MSI MS-7A69 1.0",
+    "display_name": "MSY MS-7A69 1.0",
+    "category": "PC MSY",
+    "nhanh": [
+      "PC MSY",
+      "MSY MS-7A69 1.0",
+      "MSY MS-7A69 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC MSI/MSI MS-7A72 REV 1.1",
     "display_name": "MSY MS-7A72 REV 1.1",
     "category": "PC MSY",
@@ -66966,6 +70827,17 @@
       "PC MSY",
       "MSY Z97 GAMING 7 MS-7916 Rev 1.0",
       "MSY Z97 GAMING 7 MS-7916 Rev 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC MSI/MSI x58 pro ms-7522 - MS-7522V31",
+    "display_name": "MSY x58 pro ms-7522 - MS-7522V31",
+    "category": "PC MSY",
+    "nhanh": [
+      "PC MSY",
+      "MSY x58 pro ms-7522 - MS-7522V31",
+      "MSY x58 pro ms-7522 - MS-7522V31"
     ],
     "thu_tu": null
   },
@@ -70451,6 +74323,105 @@
       "iMax series",
       "MAX A1419 (820-00134-A)",
       "MAX A1419 (820-00134-A)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/Macbook and iMac - 00291",
+    "display_name": "Macbuk and iMax - 00291",
+    "category": "iMax series",
+    "nhanh": [
+      "iMax series",
+      "Macbuk and iMax - 00291",
+      "Macbuk and iMax - 00291"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/Macbook and iMac - 00850",
+    "display_name": "Macbuk and iMax - 00850",
+    "category": "iMax series",
+    "nhanh": [
+      "iMax series",
+      "Macbuk and iMax - 00850",
+      "Macbuk and iMax - 00850"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/Macbook and iMac - 01041",
+    "display_name": "Macbuk and iMax - 01041",
+    "category": "iMax series",
+    "nhanh": [
+      "iMax series",
+      "Macbuk and iMax - 01041",
+      "Macbuk and iMax - 01041"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/Macbook and iMac - 01521",
+    "display_name": "Macbuk and iMax - 01521",
+    "category": "iMax series",
+    "nhanh": [
+      "iMax series",
+      "Macbuk and iMax - 01521",
+      "Macbuk and iMax - 01521"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/Macbook and iMac - 2877-B",
+    "display_name": "Macbuk and iMax - 2877-B",
+    "category": "iMax series",
+    "nhanh": [
+      "iMax series",
+      "Macbuk and iMax - 2877-B",
+      "Macbuk and iMax - 2877-B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/Macbook and iMac - 3023",
+    "display_name": "Macbuk and iMax - 3023",
+    "category": "iMax series",
+    "nhanh": [
+      "iMax series",
+      "Macbuk and iMax - 3023",
+      "Macbuk and iMax - 3023"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/Macbook and iMac - 3209-A",
+    "display_name": "Macbuk and iMax - 3209-A",
+    "category": "iMax series",
+    "nhanh": [
+      "iMax series",
+      "Macbuk and iMax - 3209-A",
+      "Macbuk and iMax - 3209-A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/Macbook and iMac - 3435-B",
+    "display_name": "Macbuk and iMax - 3435-B",
+    "category": "iMax series",
+    "nhanh": [
+      "iMax series",
+      "Macbuk and iMax - 3435-B",
+      "Macbuk and iMax - 3435-B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/Macbook and iMac - 3437-B",
+    "display_name": "Macbuk and iMax - 3437-B",
+    "category": "iMax series",
+    "nhanh": [
+      "iMax series",
+      "Macbuk and iMax - 3437-B",
+      "Macbuk and iMax - 3437-B"
     ],
     "thu_tu": null
   },
@@ -74629,6 +78600,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "macbook/820-00939 J174",
+    "display_name": "820-00939 J174",
+    "category": "macbook",
+    "nhanh": [
+      "macbuk",
+      "820-00939 J174",
+      "820-00939 J174"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "macbook/820-02009 820-02009-A",
     "display_name": "820-02009 820-02009-A",
     "category": "macbook",
@@ -74702,6 +78684,17 @@
       "macbuk",
       "820-02773",
       "820-02773"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/820-02935-05",
+    "display_name": "820-02935-05",
+    "category": "macbook",
+    "nhanh": [
+      "macbuk",
+      "820-02935-05",
+      "820-02935-05"
     ],
     "thu_tu": null
   },
@@ -75157,6 +79150,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "macbook/APPLE A1425",
+    "display_name": "APLE A1425",
+    "category": "macbook",
+    "nhanh": [
+      "macbuk",
+      "APLE A1425",
+      "APLE A1425"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "macbook/APPLE A1706 820-00239",
     "display_name": "APLE A1706 820-00239",
     "category": "macbook",
@@ -75190,6 +79194,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "macbook/Apple 820-2023 - 820-1970 LIO",
+    "display_name": "Aple 820-2023 - 820-1970 LIO",
+    "category": "macbook",
+    "nhanh": [
+      "macbuk",
+      "Aple 820-2023 - 820-1970 LIO",
+      "Aple 820-2023 - 820-1970 LIO"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/Apple 820-2023 - 820-2023",
+    "display_name": "Aple 820-2023 - 820-2023",
+    "category": "macbook",
+    "nhanh": [
+      "macbuk",
+      "Aple 820-2023 - 820-2023",
+      "Aple 820-2023 - 820-2023"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "macbook/Apple A1278 j30 820-3115-B",
     "display_name": "Aple A1278 j30 820-3115-B",
     "category": "macbook",
@@ -75197,6 +79223,17 @@
       "macbuk",
       "Aple A1278 j30 820-3115-B",
       "Aple A1278 j30 820-3115-B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/Apple K50 820-2347 K51 820-2491 - K50-DVT",
+    "display_name": "Aple K50 820-2347 K51 820-2491 - K50-DVT",
+    "category": "macbook",
+    "nhanh": [
+      "macbuk",
+      "Aple K50 820-2347 K51 820-2491 - K50-DVT",
+      "Aple K50 820-2347 K51 820-2491 - K50-DVT"
     ],
     "thu_tu": null
   },
@@ -75230,6 +79267,17 @@
       "macbuk",
       "Aple MacBuk A1342 K84 MBP 820-2567",
       "Aple MacBuk A1342 K84 MBP 820-2567"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/Apple MacBook Air 11 A1465 J11 LIO 820-3213 051-9282",
+    "display_name": "Aple MacBuk Air 11 A1465 J11 LIO 820-3213 051-9282",
+    "category": "macbook",
+    "nhanh": [
+      "macbuk",
+      "Aple MacBuk Air 11 A1465 J11 LIO 820-3213 051-9282",
+      "Aple MacBuk Air 11 A1465 J11 LIO 820-3213 051-9282"
     ],
     "thu_tu": null
   },
@@ -75296,6 +79344,17 @@
       "macbuk",
       "Aple Macbuk pro A1286 820-2330",
       "Aple Macbuk pro A1286 820-2330"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/Apple Q41B-0106",
+    "display_name": "Aple Q41B-0106",
+    "category": "macbook",
+    "nhanh": [
+      "macbuk",
+      "Aple Q41B-0106",
+      "Aple Q41B-0106"
     ],
     "thu_tu": null
   },
