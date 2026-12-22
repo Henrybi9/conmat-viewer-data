@@ -20332,6 +20332,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/Asus -F2A85-M - F2A85-M 1.02B",
+    "display_name": "Asuz -F2A85-M - F2A85-M 1.02B",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz -F2A85-M - F2A85-M 1.02B",
+      "Asuz -F2A85-M - F2A85-M 1.02B"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/Asus -F2A85-M - F2A85-M 1.03",
     "display_name": "Asuz -F2A85-M - F2A85-M 1.03",
     "category": "Laptop Asuz",
@@ -28978,6 +28989,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop MSI/MS-17K21 r1.0 03S",
+    "display_name": "MS-17K21 r1.0 03S",
+    "category": "Laptop MSY",
+    "nhanh": [
+      "Laptop MSY",
+      "MS-17K21 r1.0 03S",
+      "MS-17K21 r1.0 03S"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop MSI/MS-19812-2.1",
     "display_name": "MS-19812-2.1",
     "category": "Laptop MSY",
@@ -30261,6 +30283,17 @@
       "Laptop Toshiva",
       "TOSHIVA DABL5SMB6E0 REV E BL5S-D",
       "TOSHIVA DABL5SMB6E0 REV E BL5S-D"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Toshiba/TOSHIBA INVENTEC MW10A MILWAUKEE 10A 6050A2127101 TOSHIBA A215 A20 - MW10A-6050A2127101-MB",
+    "display_name": "TOSHIVA INVENTEK MW10A MILWAUKEE 10A 6050A2127101 TOSHIVA A215 A20 - MW10A-6050A2127101-MB-A01-NEUTRAL",
+    "category": "Laptop Toshiva",
+    "nhanh": [
+      "Laptop Toshiva",
+      "TOSHIVA INVENTEK MW10A MILWAUKEE 10A 6050A2127101 TOSHIVA A215 A20 - MW10A-6050A2127101-MB-A01-NEUTRAL",
+      "TOSHIVA INVENTEK MW10A MILWAUKEE 10A 6050A2127101 TOSHIVA A215 A20 - MW10A-6050A2127101-MB-A01-NEUTRAL"
     ],
     "thu_tu": null
   },
@@ -36942,6 +36975,17 @@
       "Mainboard (by code)",
       "Compall LA-C293P Rev.1.0 (AAWBC,AAWBD)",
       "Compall LA-C293P Rev.1.0 (AAWBC,AAWBD)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Compal LA-C571P AAL14 r1.0(A00)",
+    "display_name": "Compall LA-C571P AAL14 r1.0(A00)",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Compall LA-C571P AAL14 r1.0(A00)",
+      "Compall LA-C571P AAL14 r1.0(A00)"
     ],
     "thu_tu": null
   },
@@ -49823,6 +49867,17 @@
       "Mainboard (by code)",
       "ZAS DA0ZASMB8D0",
       "ZAS DA0ZASMB8D0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/ZHKD",
+    "display_name": "ZHKD",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "ZHKD",
+      "ZHKD"
     ],
     "thu_tu": null
   },
