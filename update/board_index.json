@@ -23236,6 +23236,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Dell/DELL INSPIRON N4020 INEL GM45 DJ1 Montevina JMA 09275 1 2MB BIOS",
+    "display_name": "DEL INSPIROM N4020 INEL GM45 DJ1 Montevina JMA 09275 1 2MB BIOS",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "DEL INSPIROM N4020 INEL GM45 DJ1 Montevina JMA 09275 1 2MB BIOS",
+      "DEL INSPIROM N4020 INEL GM45 DJ1 Montevina JMA 09275 1 2MB BIOS"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Dell/DELL Inspiron 2350 Pegatron IMPLP-MS",
     "display_name": "DEL Inspirom 2350 Pegatrom IMPLP-MS",
     "category": "Laptop Del",
@@ -79223,17 +79234,6 @@
       "macbuk",
       "APLE A1706 820-00239",
       "APLE A1706 820-00239"
-    ],
-    "thu_tu": null
-  },
-  {
-    "board_id": "macbook/APPLE MACBOOK AIR J113 820-000165",
-    "display_name": "APLE MACBUK AIR J113 820-000165",
-    "category": "macbook",
-    "nhanh": [
-      "macbuk",
-      "APLE MACBUK AIR J113 820-000165",
-      "APLE MACBUK AIR J113 820-000165"
     ],
     "thu_tu": null
   },
