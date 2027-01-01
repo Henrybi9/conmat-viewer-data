@@ -3,7 +3,7 @@
   "_ghi_chu": [
     "TẤM 'BỔ SUNG' (Trang chính) — đăng như DỮ LIỆU (D140, 27/10/2026): sửa tệp này rồi đăng dữ liệu (publish_update.py KHÔNG --build/--bump/--app; nghiệm thu trước) là app khách tự tải + đổi ngay, không cần bản app mới.",
     "Khối đầu trang: nhan / tieu_de / mo_ta / anh / lien_he (bỏ trống = không hiện) / nut / link (nút + ẢNH CHỤP cùng mở link).",
-    "Khối 'en' ghi đè khi khách chọn English (phải khai LẠI ĐỦ 'muc'). Mọi 'link' phải https:// (prep_viewer_data chặn).",
+    "Khối 'en' ghi đè khi khách chọn English (phải khai LẠI ĐỦ 'muc'). Mọi 'link' phải https:// (prep_viewer_data chặn). Khối 'es' (D477, 31/12/2026) cho khách tiếng Tây Ban Nha — thiếu khối 'es' thì app dùng khối 'en'.",
     "Mặc định trong mã (QuangCaoOverlay._MAC_DINH) chỉ dùng khi thiếu / hỏng tệp này — đổi quảng cáo thì sửa CẢ hai cho khớp."
   ],
   "bat": true,
@@ -146,6 +146,78 @@
       {
         "kieu": "nut",
         "chu": "Download free",
+        "link": "https://github.com/Henrybi9/OSClonePro/releases/latest"
+      }
+    ]
+  },
+  "es": {
+    "nhan": "BONO GRATIS PARA TI",
+    "tieu_de": "1 año del sitio web Gestor de Taller de Reparación",
+    "mo_ta": "Inventario · Órdenes de reparación · Clientes · Presupuestos",
+    "anh": "quangcao_etechfix_en.png",
+    "nut": "Pruébalo",
+    "muc": [
+      {
+        "kieu": "ngan_cach"
+      },
+      {
+        "kieu": "chu",
+        "chu": "<span style='color:#3ddc84; font-size:34px; font-weight:bold'>BONO GRATIS PARA TI</span>"
+      },
+      {
+        "kieu": "tieu_de",
+        "chu": "Revisión de panic de iPhxne, directo en tu teléfono"
+      },
+      {
+        "kieu": "chu",
+        "chu": "Toma una foto de un registro de panic (o elige el archivo <b>panic-full</b>) — mira <b>qué falló</b>, <b>qué componente sospechar</b> y <b>cómo revisarlo</b>. No hace falta copiar fotos a tu computadora.<br>Inicia sesión con <b>tu cuenta de VNboards</b>."
+      },
+      {
+        "kieu": "anh",
+        "tep": "quangcao_panic_en.png",
+        "qr_tai_khoan": [
+          638,
+          528,
+          901,
+          791
+        ]
+      },
+      {
+        "kieu": "chu",
+        "chu": "Escanea el código QR con la cámara de tu teléfono o haz clic en el botón de abajo."
+      },
+      {
+        "kieu": "nut",
+        "chu": "Abrir revisión de panic",
+        "link": "https://boardviewer-b8c80.web.app/panic",
+        "tu_dang_nhap": true
+      },
+      {
+        "kieu": "ngan_cach"
+      },
+      {
+        "kieu": "chu",
+        "chu": "<span style='color:#3ddc84; font-size:34px; font-weight:bold'>BONO GRATIS PARA TI</span>"
+      },
+      {
+        "kieu": "tieu_de",
+        "chu": "OSClonePro — Pasa Windows a un disco nuevo, sin reinstalar"
+      },
+      {
+        "kieu": "chu",
+        "chu": "Pasa <b>toda tu instalación de Windows, programas y datos</b> del disco viejo a uno nuevo. Se conserva la activación de Windows y nunca reinstalas desde cero.<br>Se ejecuta directamente desde el archivo — no hay que instalar nada."
+      },
+      {
+        "kieu": "anh",
+        "tep": "quangcao_osclonepro.png"
+      },
+      {
+        "kieu": "chu",
+        "chu": "Haz clic en el botón de abajo para abrir la página de descarga y elige <b>OSClonePro.exe</b> en <b>Assets</b>."
+      },
+      {
+        "kieu": "nut",
+        "chu": "Descargar gratis",
         "link": "https://github.com/Henrybi9/OSClonePro/releases/latest"
       }
     ]
