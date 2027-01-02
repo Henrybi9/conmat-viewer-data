@@ -11092,6 +11092,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Acer/Acer Aspire R5-431T P4HCJ MB 2.0",
+    "display_name": "Aser Aspira R5-431T P4HCJ MB 2.0",
+    "category": "Laptop Aser",
+    "nhanh": [
+      "Laptop Aser",
+      "Aser Aspira R5-431T P4HCJ MB 2.0",
+      "Aser Aspira R5-431T P4HCJ MB 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Acer/Acer Aspire R5-571TG Pegatron P5HCJ REV 1.2",
     "display_name": "Aser Aspira R5-571TG Pegatrom P5HCJ REV 1.2",
     "category": "Laptop Aser",
@@ -11440,6 +11451,17 @@
       "Laptop Aser",
       "Aser Nitr0 V 16 ANV16 41 Compall JH6FH LA L99DP Rev 1.0",
       "Aser Nitr0 V 16 ANV16 41 Compall JH6FH LA L99DP Rev 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Acer/Acer Predator 15 (G9-591G) P5NCN P7NCN 2.0",
+    "display_name": "Aser Predatur 15 (G9-591G) P5NCN P7NCN 2.0",
+    "category": "Laptop Aser",
+    "nhanh": [
+      "Laptop Aser",
+      "Aser Predatur 15 (G9-591G) P5NCN P7NCN 2.0",
+      "Aser Predatur 15 (G9-591G) P5NCN P7NCN 2.0"
     ],
     "thu_tu": null
   },
@@ -12265,6 +12287,50 @@
       "Laptop Asuz",
       "A4SMOTHERBOARD 2.1",
       "A4SMOTHERBOARD 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/A7D 2.0",
+    "display_name": "A7D 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "A7D 2.0",
+      "A7D 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/A7M A7T 3.0",
+    "display_name": "A7M A7T 3.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "A7M A7T 3.0",
+      "A7M A7T 3.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/A8 ATI-M VA 2.0",
+    "display_name": "A8 ATI-M VA 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "A8 ATI-M VA 2.0",
+      "A8 ATI-M VA 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/A80L 1.0",
+    "display_name": "A80L 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "A80L 1.0",
+      "A80L 1.0"
     ],
     "thu_tu": null
   },
@@ -21718,6 +21784,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/ASUS T32E 60-NQVMB1000-A01P",
+    "display_name": "ASUZ T32E 60-NQVMB1000-A01P",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ T32E 60-NQVMB1000-A01P",
+      "ASUZ T32E 60-NQVMB1000-A01P"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/ASUS TAICHI31 MB 2.1 60NB0080-MB7020 - TAICHI31 MB 2.1 60NB0080-MB7020",
     "display_name": "ASUZ TAICHY31 MB 2.1 60NB0080-MB7020 - TAICHY31 MB 2.1 60NB0080-MB7020",
     "category": "Laptop Asuz",
@@ -22884,6 +22961,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/ASUS X101CH MB Rev.3.2",
+    "display_name": "ASUZ X101CH MB Rev.3.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ X101CH MB Rev.3.2",
+      "ASUZ X101CH MB Rev.3.2"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/ASUS X102BA (60NB0360-MB2040) Rev2.0",
     "display_name": "ASUZ X102BA (60NB0360-MB2040) Rev2.0",
     "category": "Laptop Asuz",
@@ -23551,6 +23639,17 @@
       "Laptop Asuz",
       "ASUZ X512FF Rev 3.1 - Asuz VivoBuk 15 X512 X512FJ X512F F512F X512FB X512F X512FJ X512FF Rev 3.1",
       "ASUZ X512FF Rev 3.1 - Asuz VivoBuk 15 X512 X512FJ X512F F512F X512FB X512F X512FJ X512FF Rev 3.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS X512FF-2.1 X512FF",
+    "display_name": "ASUZ X512FF-2.1 X512FF",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ X512FF-2.1 X512FF",
+      "ASUZ X512FF-2.1 X512FF"
     ],
     "thu_tu": null
   },
@@ -25359,6 +25458,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/Asus F5X r1.0",
+    "display_name": "Asuz F5X r1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz F5X r1.0",
+      "Asuz F5X r1.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/Asus F6V 2.0",
     "display_name": "Asuz F6V 2.0",
     "category": "Laptop Asuz",
@@ -25465,6 +25575,17 @@
       "Laptop Asuz",
       "Asuz G53JW r2.1",
       "Asuz G53JW r2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus G53SX 2.0",
+    "display_name": "Asuz G53SX 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz G53SX 2.0",
+      "Asuz G53SX 2.0"
     ],
     "thu_tu": null
   },
@@ -27009,6 +27130,50 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/Asus V1JP",
+    "display_name": "Asuz V1JP",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz V1JP",
+      "Asuz V1JP"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus V1JP (2)",
+    "display_name": "Asuz V1JP (2)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz V1JP (2)",
+      "Asuz V1JP (2)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus V1JP (3)",
+    "display_name": "Asuz V1JP (3)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz V1JP (3)",
+      "Asuz V1JP (3)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Asus V1SN 60-NMDMB1000-A01P",
+    "display_name": "Asuz V1SN 60-NMDMB1000-A01P",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Asuz V1SN 60-NMDMB1000-A01P",
+      "Asuz V1SN 60-NMDMB1000-A01P"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/Asus V230IC (2)",
     "display_name": "Asuz V230IC (2)",
     "category": "Laptop Asuz",
@@ -27823,6 +27988,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/B43S 2.0",
+    "display_name": "B43S 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "B43S 2.0",
+      "B43S 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/B43S r10",
     "display_name": "B43S r10",
     "category": "Laptop Asuz",
@@ -27845,6 +28021,39 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/B50A 2.0",
+    "display_name": "B50A 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "B50A 2.0",
+      "B50A 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/B53 MAIN BOARD 2.0",
+    "display_name": "B53 MAIN BOARD 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "B53 MAIN BOARD 2.0",
+      "B53 MAIN BOARD 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/B53A R2.0",
+    "display_name": "B53A R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "B53A R2.0",
+      "B53A R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/B53V MB 2.0 60-NB5MB1001-C02",
     "display_name": "B53V MB 2.0 60-NB5MB1001-C02",
     "category": "Laptop Asuz",
@@ -27856,6 +28065,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/B53V R2.0",
+    "display_name": "B53V R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "B53V R2.0",
+      "B53V R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/B53V R2.0 (2)",
+    "display_name": "B53V R2.0 (2)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "B53V R2.0 (2)",
+      "B53V R2.0 (2)"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/B551LG 2.0 60NB03L0-MB1320",
     "display_name": "B551LG 2.0 60NB03L0-MB1320",
     "category": "Laptop Asuz",
@@ -27863,6 +28094,17 @@
       "Laptop Asuz",
       "B551LG 2.0 60NB03L0-MB1320",
       "B551LG 2.0 60NB03L0-MB1320"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/B80A MB 1.0",
+    "display_name": "B80A MB 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "B80A MB 1.0",
+      "B80A MB 1.0"
     ],
     "thu_tu": null
   },
@@ -27900,6 +28142,72 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/C14D",
+    "display_name": "C14D",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "C14D",
+      "C14D"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/C14D pcb",
+    "display_name": "C14D pcb",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "C14D pcb",
+      "C14D pcb"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/C14K R2.0",
+    "display_name": "C14K R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "C14K R2.0",
+      "C14K R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/C14S",
+    "display_name": "C14S",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "C14S",
+      "C14S"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/C15B",
+    "display_name": "C15B",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "C15B",
+      "C15B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/C15M",
+    "display_name": "C15M",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "C15M",
+      "C15M"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/C201PA 2.0 60NL0910-MB1401",
     "display_name": "C201PA 2.0 60NL0910-MB1401",
     "category": "Laptop Asuz",
@@ -27907,6 +28215,17 @@
       "Laptop Asuz",
       "C201PA 2.0 60NL0910-MB1401",
       "C201PA 2.0 60NL0910-MB1401"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/C223NA R2.0",
+    "display_name": "C223NA R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "C223NA R2.0",
+      "C223NA R2.0"
     ],
     "thu_tu": null
   },
@@ -27944,6 +28263,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/C90 1.0",
+    "display_name": "C90 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "C90 1.0",
+      "C90 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/C90S 3.1g",
+    "display_name": "C90S 3.1g",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "C90S 3.1g",
+      "C90S 3.1g"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/CG139PB 1 02X 60YV0IE0 VG0A02 TUF RTX4090 O24G GAMING 2I3S R1 02XCG139PB",
     "display_name": "CG139PB 1 02X 60YV0IE0 VG0A02 TUFF RTX4090 O24G GAMING 2I3S R1 02XCG139PB",
     "category": "Laptop Asuz",
@@ -27955,6 +28296,61 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/CORONA 1.1A",
+    "display_name": "CORONA 1.1A",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "CORONA 1.1A",
+      "CORONA 1.1A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/D15R",
+    "display_name": "D15R",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "D15R",
+      "D15R"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/D17B",
+    "display_name": "D17B",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "D17B",
+      "D17B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/D17S",
+    "display_name": "D17S",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "D17S",
+      "D17S"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/DEEPCAM R2.0",
+    "display_name": "DEEPCAM R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "DEEPCAM R2.0",
+      "DEEPCAM R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/E15K N17PR2.0",
     "display_name": "E15K N17PR2.0",
     "category": "Laptop Asuz",
@@ -27962,6 +28358,17 @@
       "Laptop Asuz",
       "E15K N17PR2.0",
       "E15K N17PR2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/E15S",
+    "display_name": "E15S",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "E15S",
+      "E15S"
     ],
     "thu_tu": null
   },
@@ -27999,6 +28406,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/E403",
+    "display_name": "E403",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "E403",
+      "E403"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/E403NA R2.0",
     "display_name": "E403NA R2.0",
     "category": "Laptop Asuz",
@@ -28032,6 +28450,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/E502NA",
+    "display_name": "E502NA",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "E502NA",
+      "E502NA"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/E502SA",
     "display_name": "E502SA",
     "category": "Laptop Asuz",
@@ -28039,6 +28468,39 @@
       "Laptop Asuz",
       "E502SA",
       "E502SA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ELSA MB NV",
+    "display_name": "ELSA MB NV",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ELSA MB NV",
+      "ELSA MB NV"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ESACL 2.1",
+    "display_name": "ESACL 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ESACL 2.1",
+      "ESACL 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ESACL 2.1 (2)",
+    "display_name": "ESACL 2.1 (2)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ESACL 2.1 (2)",
+      "ESACL 2.1 (2)"
     ],
     "thu_tu": null
   },
@@ -28296,6 +28758,50 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/EeeBook E402SA 2.0",
+    "display_name": "EeeBook E402SA 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "EeeBook E402SA 2.0",
+      "EeeBook E402SA 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F13K",
+    "display_name": "F13K",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F13K",
+      "F13K"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F15K DSC R2.0",
+    "display_name": "F15K DSC R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F15K DSC R2.0",
+      "F15K DSC R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F15K UMA",
+    "display_name": "F15K UMA",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F15K UMA",
+      "F15K UMA"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/F15KR DSC",
     "display_name": "F15KR DSC",
     "category": "Laptop Asuz",
@@ -28340,6 +28846,171 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/F2E",
+    "display_name": "F2E",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F2E",
+      "F2E"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F2E 1.0",
+    "display_name": "F2E 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F2E 1.0",
+      "F2E 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F2F R3.1",
+    "display_name": "F2F R3.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F2F R3.1",
+      "F2F R3.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F2F r3.0",
+    "display_name": "F2F r3.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F2F r3.0",
+      "F2F r3.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F3E 1.0",
+    "display_name": "F3E 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F3E 1.0",
+      "F3E 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F3E 2.0",
+    "display_name": "F3E 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F3E 2.0",
+      "F3E 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F3E R2.1",
+    "display_name": "F3E R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F3E R2.1",
+      "F3E R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F3E R2.3",
+    "display_name": "F3E R2.3",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F3E R2.3",
+      "F3E R2.3"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F3JM r20",
+    "display_name": "F3JM r20",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F3JM r20",
+      "F3JM r20"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F3JR 2.0",
+    "display_name": "F3JR 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F3JR 2.0",
+      "F3JR 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F3JR R2.0",
+    "display_name": "F3JR R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F3JR R2.0",
+      "F3JR R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F3K 2.1",
+    "display_name": "F3K 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F3K 2.1",
+      "F3K 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F3KR 2.0",
+    "display_name": "F3KR 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F3KR 2.0",
+      "F3KR 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F3S 2.0",
+    "display_name": "F3S 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F3S 2.0",
+      "F3S 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F3T",
+    "display_name": "F3T",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F3T",
+      "F3T"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/F50GX R1.1",
     "display_name": "F50GX R1.1",
     "category": "Laptop Asuz",
@@ -28362,6 +29033,50 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/F50N",
+    "display_name": "F50N",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F50N",
+      "F50N"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F50N 2.0",
+    "display_name": "F50N 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F50N 2.0",
+      "F50N 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F50SL R2.1",
+    "display_name": "F50SL R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F50SL R2.1",
+      "F50SL R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F50SL r2.0",
+    "display_name": "F50SL r2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F50SL r2.0",
+      "F50SL r2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/F50SV R2.0",
     "display_name": "F50SV R2.0",
     "category": "Laptop Asuz",
@@ -28373,6 +29088,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/F52 2.0",
+    "display_name": "F52 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F52 2.0",
+      "F52 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F52 VGA CARD",
+    "display_name": "F52 VGA CARD",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F52 VGA CARD",
+      "F52 VGA CARD"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/F52-3 10",
     "display_name": "F52-3 10",
     "category": "Laptop Asuz",
@@ -28380,6 +29117,94 @@
       "Laptop Asuz",
       "F52-3 10",
       "F52-3 10"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F5C 2.0",
+    "display_name": "F5C 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F5C 2.0",
+      "F5C 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F5SL 2.2",
+    "display_name": "F5SL 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F5SL 2.2",
+      "F5SL 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F5SL R2.1",
+    "display_name": "F5SL R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F5SL R2.1",
+      "F5SL R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F6S 2.0",
+    "display_name": "F6S 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F6S 2.0",
+      "F6S 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F70Q R2.0 69N0E9M11B01P-NP-01",
+    "display_name": "F70Q R2.0 69N0E9M11B01P-NP-01",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F70Q R2.0 69N0E9M11B01P-NP-01",
+      "F70Q R2.0 69N0E9M11B01P-NP-01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F7Z R2.0",
+    "display_name": "F7Z R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F7Z R2.0",
+      "F7Z R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F7Z R2.1",
+    "display_name": "F7Z R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F7Z R2.1",
+      "F7Z R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F80Q 2.0",
+    "display_name": "F80Q 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F80Q 2.0",
+      "F80Q 2.0"
     ],
     "thu_tu": null
   },
@@ -28406,6 +29231,171 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/F82Q R2.0",
+    "display_name": "F82Q R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F82Q R2.0",
+      "F82Q R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F8J 1.0",
+    "display_name": "F8J 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F8J 1.0",
+      "F8J 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F8SN R2.5",
+    "display_name": "F8SN R2.5",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F8SN R2.5",
+      "F8SN R2.5"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F8V 2.1",
+    "display_name": "F8V 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F8V 2.1",
+      "F8V 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F9E 2.1",
+    "display_name": "F9E 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F9E 2.1",
+      "F9E 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F9F 2.2",
+    "display_name": "F9F 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F9F 2.2",
+      "F9F 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F9J 2.1",
+    "display_name": "F9J 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F9J 2.1",
+      "F9J 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F9S 2.1",
+    "display_name": "F9S 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F9S 2.1",
+      "F9S 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/F9SG R2.2",
+    "display_name": "F9SG R2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "F9SG R2.2",
+      "F9SG R2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/FLORA210 1.0",
+    "display_name": "FLORA210 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "FLORA210 1.0",
+      "FLORA210 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/FLORA210 2.0",
+    "display_name": "FLORA210 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "FLORA210 2.0",
+      "FLORA210 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/FX502VD VE R2.0",
+    "display_name": "FX502VD VE R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "FX502VD VE R2.0",
+      "FX502VD VE R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G1 1.0",
+    "display_name": "G1 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G1 1.0",
+      "G1 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G1 2.0",
+    "display_name": "G1 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G1 2.0",
+      "G1 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G15F",
+    "display_name": "G15F",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G15F",
+      "G15F"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/G15FR R2.0",
     "display_name": "G15FR R2.0",
     "category": "Laptop Asuz",
@@ -28413,6 +29403,50 @@
       "Laptop Asuz",
       "G15FR R2.0",
       "G15FR R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G15G",
+    "display_name": "G15G",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G15G",
+      "G15G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G15G N17E G1 R2.0",
+    "display_name": "G15G N17E G1 R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G15G N17E G1 R2.0",
+      "G15G N17E G1 R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G2S",
+    "display_name": "G2S",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G2S",
+      "G2S"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G3S 1.0",
+    "display_name": "G3S 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G3S 1.0",
+      "G3S 1.0"
     ],
     "thu_tu": null
   },
@@ -28428,6 +29462,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/G46V R2.0",
+    "display_name": "G46V R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G46V R2.0",
+      "G46V R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/G46VW MB 2.0 60-NMMMB1201-A02",
     "display_name": "G46VW MB 2.0 60-NMMMB1201-A02",
     "category": "Laptop Asuz",
@@ -28439,6 +29484,61 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/G50G R1.0G",
+    "display_name": "G50G R1.0G",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G50G R1.0G",
+      "G50G R1.0G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G50G R1.1T",
+    "display_name": "G50G R1.1T",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G50G R1.1T",
+      "G50G R1.1T"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G50G R2.0",
+    "display_name": "G50G R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G50G R2.0",
+      "G50G R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G50V R2.0",
+    "display_name": "G50V R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G50V R2.0",
+      "G50V R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G53JW R2.1",
+    "display_name": "G53JW R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G53JW R2.1",
+      "G53JW R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/G53SW R2.0",
     "display_name": "G53SW R2.0",
     "category": "Laptop Asuz",
@@ -28446,6 +29546,39 @@
       "Laptop Asuz",
       "G53SW R2.0",
       "G53SW R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G53SX R2.0",
+    "display_name": "G53SX R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G53SX R2.0",
+      "G53SX R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G55VW R2.0",
+    "display_name": "G55VW R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G55VW R2.0",
+      "G55VW R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G60J R2.1",
+    "display_name": "G60J R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G60J R2.1",
+      "G60J R2.1"
     ],
     "thu_tu": null
   },
@@ -28483,6 +29616,127 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/G70G 1.0",
+    "display_name": "G70G 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G70G 1.0",
+      "G70G 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G70G 1.1",
+    "display_name": "G70G 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G70G 1.1",
+      "G70G 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G70G 2.0",
+    "display_name": "G70G 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G70G 2.0",
+      "G70G 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G70G r1.2",
+    "display_name": "G70G r1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G70G r1.2",
+      "G70G r1.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G70G r1.3",
+    "display_name": "G70G r1.3",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G70G r1.3",
+      "G70G r1.3"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G70S 1.1",
+    "display_name": "G70S 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G70S 1.1",
+      "G70S 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G70S 1.2",
+    "display_name": "G70S 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G70S 1.2",
+      "G70S 1.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G70S 1.3",
+    "display_name": "G70S 1.3",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G70S 1.3",
+      "G70S 1.3"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G70S MXM CARD NB8E-SE",
+    "display_name": "G70S MXM CARD NB8E-SE",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G70S MXM CARD NB8E-SE",
+      "G70S MXM CARD NB8E-SE"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G70S R2.0",
+    "display_name": "G70S R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G70S R2.0",
+      "G70S R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G70S R2.1",
+    "display_name": "G70S R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G70S R2.1",
+      "G70S R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/G713P G713P-MP-VGT 6050A3468901-MB-A01 (ASUS ROG Strix G17 G713PI G713PV)",
     "display_name": "G713P G713P-MP-VGT 6050A3468901-MB-A01 (ASUZ R0G Strixx G17 G713PI G713PV)",
     "category": "Laptop Asuz",
@@ -28490,6 +29744,39 @@
       "Laptop Asuz",
       "G713P G713P-MP-VGT 6050A3468901-MB-A01 (ASUZ R0G Strixx G17 G713PI G713PV)",
       "G713P G713P-MP-VGT 6050A3468901-MB-A01 (ASUZ R0G Strixx G17 G713PI G713PV)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G71G 1.0",
+    "display_name": "G71G 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G71G 1.0",
+      "G71G 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G71G 1.1",
+    "display_name": "G71G 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G71G 1.1",
+      "G71G 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G71G R2.0",
+    "display_name": "G71G R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G71G R2.0",
+      "G71G R2.0"
     ],
     "thu_tu": null
   },
@@ -28523,6 +29810,61 @@
       "Laptop Asuz",
       "G71GX R2.3",
       "G71GX R2.3"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G71V 1.0",
+    "display_name": "G71V 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G71V 1.0",
+      "G71V 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G71V 2.1",
+    "display_name": "G71V 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G71V 2.1",
+      "G71V 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G71V R2.0",
+    "display_name": "G71V R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G71V R2.0",
+      "G71V R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G72GX R2.0",
+    "display_name": "G72GX R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G72GX R2.0",
+      "G72GX R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/G73 1.0",
+    "display_name": "G73 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G73 1.0",
+      "G73 1.0"
     ],
     "thu_tu": null
   },
@@ -28670,6 +30012,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/G750SQG",
+    "display_name": "G750SQG",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G750SQG",
+      "G750SQG"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/G75VX MB 2.0 60-NLEMB1101-C04",
     "display_name": "G75VX MB 2.0 60-NLEMB1101-C04",
     "category": "Laptop Asuz",
@@ -28681,6 +30034,83 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/G75VX MXM 192BIT 2.0",
+    "display_name": "G75VX MXM 192BIT 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "G75VX MXM 192BIT 2.0",
+      "G75VX MXM 192BIT 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/GL502VM R2.0",
+    "display_name": "GL502VM R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL502VM R2.0",
+      "GL502VM R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/GL502VS R2.1",
+    "display_name": "GL502VS R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL502VS R2.1",
+      "GL502VS R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/GL502VT 2.0",
+    "display_name": "GL502VT 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL502VT 2.0",
+      "GL502VT 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/GL504GM",
+    "display_name": "GL504GM",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL504GM",
+      "GL504GM"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/GL552JX",
+    "display_name": "GL552JX",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL552JX",
+      "GL552JX"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/GL552VW 2.0",
+    "display_name": "GL552VW 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL552VW 2.0",
+      "GL552VW 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/GL552VX",
     "display_name": "GL552VX",
     "category": "Laptop Asuz",
@@ -28688,6 +30118,83 @@
       "Laptop Asuz",
       "GL552VX",
       "GL552VX"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/GL552VXK",
+    "display_name": "GL552VXK",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL552VXK",
+      "GL552VXK"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/GL552VXK R2.0",
+    "display_name": "GL552VXK R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL552VXK R2.0",
+      "GL552VXK R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/GL553VD",
+    "display_name": "GL553VD",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL553VD",
+      "GL553VD"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/GL553VW R2.0",
+    "display_name": "GL553VW R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL553VW R2.0",
+      "GL553VW R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/GL553VW R20",
+    "display_name": "GL553VW R20",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL553VW R20",
+      "GL553VW R20"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/GL702VM",
+    "display_name": "GL702VM",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL702VM",
+      "GL702VM"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/GL702VSK",
+    "display_name": "GL702VSK",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL702VSK",
+      "GL702VSK"
     ],
     "thu_tu": null
   },
@@ -28725,6 +30232,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/GL752VW 2.0",
+    "display_name": "GL752VW 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "GL752VW 2.0",
+      "GL752VW 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/GU501GM",
     "display_name": "GU501GM",
     "category": "Laptop Asuz",
@@ -28747,6 +30265,105 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/H1M6A R3.0",
+    "display_name": "H1M6A R3.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "H1M6A R3.0",
+      "H1M6A R3.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/H1M6A Rev 2.0",
+    "display_name": "H1M6A Rev 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "H1M6A Rev 2.0",
+      "H1M6A Rev 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/H24X",
+    "display_name": "H24X",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "H24X",
+      "H24X"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/H24Z R2.0",
+    "display_name": "H24Z R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "H24Z R2.0",
+      "H24Z R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/H34A R2.0",
+    "display_name": "H34A R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "H34A R2.0",
+      "H34A R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/H34Y R2.3",
+    "display_name": "H34Y R2.3",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "H34Y R2.3",
+      "H34Y R2.3"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/H46Y",
+    "display_name": "H46Y",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "H46Y",
+      "H46Y"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/H90MB R2.0",
+    "display_name": "H90MB R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "H90MB R2.0",
+      "H90MB R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/J2N 2.2",
+    "display_name": "J2N 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "J2N 2.2",
+      "J2N 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/K3402ZA 2 1 60NB0WD0 MB1020 S5602ZA MB 8G I7 12700H R2 1 FTPM",
     "display_name": "K3402ZA 2 1 60NB0WD0 MB1020 S5602ZA MB 8G I7 12700H R2 1 FTPM",
     "category": "Laptop Asuz",
@@ -28754,6 +30371,50 @@
       "Laptop Asuz",
       "K3402ZA 2 1 60NB0WD0 MB1020 S5602ZA MB 8G I7 12700H R2 1 FTPM",
       "K3402ZA 2 1 60NB0WD0 MB1020 S5602ZA MB 8G I7 12700H R2 1 FTPM"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K40AB 2.1",
+    "display_name": "K40AB 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K40AB 2.1",
+      "K40AB 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K40C 1.1",
+    "display_name": "K40C 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K40C 1.1",
+      "K40C 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K40C 2.0",
+    "display_name": "K40C 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K40C 2.0",
+      "K40C 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K40C R2.0",
+    "display_name": "K40C R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K40C R2.0",
+      "K40C R2.0"
     ],
     "thu_tu": null
   },
@@ -28787,6 +30448,17 @@
       "Laptop Asuz",
       "K40ID MB 3.2",
       "K40ID MB 3.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K40ID MB2 2.0",
+    "display_name": "K40ID MB2 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K40ID MB2 2.0",
+      "K40ID MB2 2.0"
     ],
     "thu_tu": null
   },
@@ -28846,6 +30518,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/K42F MB 3.0",
+    "display_name": "K42F MB 3.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K42F MB 3.0",
+      "K42F MB 3.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/K42JA MB 2.0",
     "display_name": "K42JA MB 2.0",
     "category": "Laptop Asuz",
@@ -28857,6 +30540,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/K42JC 2.2",
+    "display_name": "K42JC 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K42JC 2.2",
+      "K42JC 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/K42JK R3.2",
     "display_name": "K42JK R3.2",
     "category": "Laptop Asuz",
@@ -28864,6 +30558,39 @@
       "Laptop Asuz",
       "K42JK R3.2",
       "K42JK R3.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K42JR 2.0",
+    "display_name": "K42JR 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K42JR 2.0",
+      "K42JR 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K42JR MB 3.0",
+    "display_name": "K42JR MB 3.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K42JR MB 3.0",
+      "K42JR MB 3.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K42JV R2.2",
+    "display_name": "K42JV R2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K42JV R2.2",
+      "K42JV R2.2"
     ],
     "thu_tu": null
   },
@@ -28901,6 +30628,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/K43S 1.1",
+    "display_name": "K43S 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K43S 1.1",
+      "K43S 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/K43SD MAIN BOARD 1.1",
     "display_name": "K43SD MAIN BOARD 1.1",
     "category": "Laptop Asuz",
@@ -28930,6 +30668,17 @@
       "Laptop Asuz",
       "K43SR MB 1.1",
       "K43SR MB 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K43SV 2.0",
+    "display_name": "K43SV 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K43SV 2.0",
+      "K43SV 2.0"
     ],
     "thu_tu": null
   },
@@ -28989,6 +30738,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/K51AC R2.1",
+    "display_name": "K51AC R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K51AC R2.1",
+      "K51AC R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K51AC R2.3",
+    "display_name": "K51AC R2.3",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K51AC R2.3",
+      "K51AC R2.3"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/K51IO-R21",
     "display_name": "K51IO-R21",
     "category": "Laptop Asuz",
@@ -29040,6 +30811,72 @@
       "Laptop Asuz",
       "K52JB V20",
       "K52JB V20"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K52JR 1.0",
+    "display_name": "K52JR 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K52JR 1.0",
+      "K52JR 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K52JR 2.2",
+    "display_name": "K52JR 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K52JR 2.2",
+      "K52JR 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K52JR MAIN BOARD 2.0",
+    "display_name": "K52JR MAIN BOARD 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K52JR MAIN BOARD 2.0",
+      "K52JR MAIN BOARD 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K52JV 2.2",
+    "display_name": "K52JV 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K52JV 2.2",
+      "K52JV 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K53E 2.2",
+    "display_name": "K53E 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K53E 2.2",
+      "K53E 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K53SC 1.0",
+    "display_name": "K53SC 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K53SC 1.0",
+      "K53SC 1.0"
     ],
     "thu_tu": null
   },
@@ -29121,6 +30958,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/K55A R3.0",
+    "display_name": "K55A R3.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K55A R3.0",
+      "K55A R3.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K55VD 3.1",
+    "display_name": "K55VD 3.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K55VD 3.1",
+      "K55VD 3.1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/K55VJ VGA BD AS",
     "display_name": "K55VJ VGA BD AS",
     "category": "Laptop Asuz",
@@ -29128,6 +30987,28 @@
       "Laptop Asuz",
       "K55VJ VGA BD AS",
       "K55VJ VGA BD AS"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K55VM 2.0",
+    "display_name": "K55VM 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K55VM 2.0",
+      "K55VM 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K56CM R2.0",
+    "display_name": "K56CM R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K56CM R2.0",
+      "K56CM R2.0"
     ],
     "thu_tu": null
   },
@@ -29242,6 +31123,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/K72F 2.0",
+    "display_name": "K72F 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K72F 2.0",
+      "K72F 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K72F R2.1",
+    "display_name": "K72F R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K72F R2.1",
+      "K72F R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/K72JK R2.0",
     "display_name": "K72JK R2.0",
     "category": "Laptop Asuz",
@@ -29275,6 +31178,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/K73SD R2.4",
+    "display_name": "K73SD R2.4",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K73SD R2.4",
+      "K73SD R2.4"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/K84L R2.0",
+    "display_name": "K84L R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "K84L R2.0",
+      "K84L R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/K95VB 1.0 60NB0390-MB1000",
     "display_name": "K95VB 1.0 60NB0390-MB1000",
     "category": "Laptop Asuz",
@@ -29286,6 +31211,39 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/L3C 3.3",
+    "display_name": "L3C 3.3",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "L3C 3.3",
+      "L3C 3.3"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/L5G 2.2",
+    "display_name": "L5G 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "L5G 2.2",
+      "L5G 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/L5GX VGA M11P",
+    "display_name": "L5GX VGA M11P",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "L5GX VGA M11P",
+      "L5GX VGA M11P"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/LA-7323 PR10 10",
     "display_name": "LA-7323 PR10 10",
     "category": "Laptop Asuz",
@@ -29293,6 +31251,50 @@
       "Laptop Asuz",
       "LA-7323 PR10 10",
       "LA-7323 PR10 10"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/LEXUS3 1.0",
+    "display_name": "LEXUS3 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "LEXUS3 1.0",
+      "LEXUS3 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/LEXUS3 1.1",
+    "display_name": "LEXUS3 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "LEXUS3 1.1",
+      "LEXUS3 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/LEXUS3 2.0",
+    "display_name": "LEXUS3 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "LEXUS3 2.0",
+      "LEXUS3 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/M50S 2.0",
+    "display_name": "M50S 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M50S 2.0",
+      "M50S 2.0"
     ],
     "thu_tu": null
   },
@@ -29385,6 +31387,127 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/M5A 2.4",
+    "display_name": "M5A 2.4",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M5A 2.4",
+      "M5A 2.4"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/M5N 2.1",
+    "display_name": "M5N 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M5N 2.1",
+      "M5N 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/M6G 1.0",
+    "display_name": "M6G 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M6G 1.0",
+      "M6G 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/M6G-VGA-M26X",
+    "display_name": "M6G-VGA-M26X",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M6G-VGA-M26X",
+      "M6G-VGA-M26X"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/M6N 2.2",
+    "display_name": "M6N 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M6N 2.2",
+      "M6N 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/M70S 2.0",
+    "display_name": "M70S 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M70S 2.0",
+      "M70S 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/M70SA ATIM88LP DDR3 BD",
+    "display_name": "M70SA ATIM88LP DDR3 BD",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M70SA ATIM88LP DDR3 BD",
+      "M70SA ATIM88LP DDR3 BD"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/M70T 2.0",
+    "display_name": "M70T 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M70T 2.0",
+      "M70T 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/M70V 2.0",
+    "display_name": "M70V 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M70V 2.0",
+      "M70V 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/M70V 2.1",
+    "display_name": "M70V 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M70V 2.1",
+      "M70V 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/M70V 2.2",
+    "display_name": "M70V 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M70V 2.2",
+      "M70V 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/M70VA 1.1",
     "display_name": "M70VA 1.1",
     "category": "Laptop Asuz",
@@ -29440,6 +31563,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/M80TA R2.0",
+    "display_name": "M80TA R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M80TA R2.0",
+      "M80TA R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/M90GN MXM N10P-GS 2.0",
     "display_name": "M90GN MXM N10P-GS 2.0",
     "category": "Laptop Asuz",
@@ -29451,6 +31585,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/M9A 2.0",
+    "display_name": "M9A 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "M9A 2.0",
+      "M9A 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/MA70VA 1.0",
     "display_name": "MA70VA 1.0",
     "category": "Laptop Asuz",
@@ -29458,6 +31603,61 @@
       "Laptop Asuz",
       "MA70VA 1.0",
       "MA70VA 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/MGM 6730 2.0",
+    "display_name": "MGM 6730 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "MGM 6730 2.0",
+      "MGM 6730 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/MGM N12E 2P 2.0",
+    "display_name": "MGM N12E 2P 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "MGM N12E 2P 2.0",
+      "MGM N12E 2P 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N12L 1.0G",
+    "display_name": "N12L 1.0G",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N12L 1.0G",
+      "N12L 1.0G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N43J 2.0",
+    "display_name": "N43J 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N43J 2.0",
+      "N43J 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N43J 2.3",
+    "display_name": "N43J 2.3",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N43J 2.3",
+      "N43J 2.3"
     ],
     "thu_tu": null
   },
@@ -29502,6 +31702,28 @@
       "Laptop Asuz",
       "N46JV MB 2.0 60NB01C0-MB7020",
       "N46JV MB 2.0 60NB01C0-MB7020"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N50A 2.0",
+    "display_name": "N50A 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N50A 2.0",
+      "N50A 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N50VM 1.1",
+    "display_name": "N50VM 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N50VM 1.1",
+      "N50VM 1.1"
     ],
     "thu_tu": null
   },
@@ -29583,6 +31805,39 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/N53SV MB 2.0",
+    "display_name": "N53SV MB 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N53SV MB 2.0",
+      "N53SV MB 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N53SV MB 2.2",
+    "display_name": "N53SV MB 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N53SV MB 2.2",
+      "N53SV MB 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N53TA 1.2",
+    "display_name": "N53TA 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N53TA 1.2",
+      "N53TA 1.2"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/N550JA R2.0",
     "display_name": "N550JA R2.0",
     "category": "Laptop Asuz",
@@ -29590,6 +31845,50 @@
       "Laptop Asuz",
       "N550JA R2.0",
       "N550JA R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N55SF MB 1.0",
+    "display_name": "N55SF MB 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N55SF MB 1.0",
+      "N55SF MB 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N55SF MB 1.1",
+    "display_name": "N55SF MB 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N55SF MB 1.1",
+      "N55SF MB 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N55SF MB 2.1",
+    "display_name": "N55SF MB 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N55SF MB 2.1",
+      "N55SF MB 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N56DP 2.1",
+    "display_name": "N56DP 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N56DP 2.1",
+      "N56DP 2.1"
     ],
     "thu_tu": null
   },
@@ -29634,6 +31933,28 @@
       "Laptop Asuz",
       "N56JR 2.0 60NB03Z0-MB1040",
       "N56JR 2.0 60NB03Z0-MB1040"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N60DP 2.0",
+    "display_name": "N60DP 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N60DP 2.0",
+      "N60DP 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N60DP r2.0",
+    "display_name": "N60DP r2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N60DP r2.0",
+      "N60DP r2.0"
     ],
     "thu_tu": null
   },
@@ -29726,6 +32047,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/N71JV rev.2.0",
+    "display_name": "N71JV rev.2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N71JV rev.2.0",
+      "N71JV rev.2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/N71VG 2.0",
     "display_name": "N71VG 2.0",
     "category": "Laptop Asuz",
@@ -29744,6 +32076,17 @@
       "Laptop Asuz",
       "N71VG R2.1",
       "N71VG R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N71VN Rev 2.0",
+    "display_name": "N71VN Rev 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N71VN Rev 2.0",
+      "N71VN Rev 2.0"
     ],
     "thu_tu": null
   },
@@ -29781,6 +32124,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/N750JK rev.2.1",
+    "display_name": "N750JK rev.2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N750JK rev.2.1",
+      "N750JK rev.2.1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/N76V 2.1 60-NAJMB1000-C01",
     "display_name": "N76V 2.1 60-NAJMB1000-C01",
     "category": "Laptop Asuz",
@@ -29788,6 +32142,17 @@
       "Laptop Asuz",
       "N76V 2.1 60-NAJMB1000-C01",
       "N76V 2.1 60-NAJMB1000-C01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/N76VB rev.2.0",
+    "display_name": "N76VB rev.2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "N76VB rev.2.0",
+      "N76VB rev.2.0"
     ],
     "thu_tu": null
   },
@@ -29902,6 +32267,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/NX90SN 2.0",
+    "display_name": "NX90SN 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "NX90SN 2.0",
+      "NX90SN 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/NX90SN 2.0 (2)",
+    "display_name": "NX90SN 2.0 (2)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "NX90SN 2.0 (2)",
+      "NX90SN 2.0 (2)"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/P017C R2.0",
     "display_name": "P017C R2.0",
     "category": "Laptop Asuz",
@@ -29990,6 +32377,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/P2440UQ",
+    "display_name": "P2440UQ",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "P2440UQ",
+      "P2440UQ"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/P2440UQ R2.0",
+    "display_name": "P2440UQ R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "P2440UQ R2.0",
+      "P2440UQ R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/P2451FB REV 2.0",
     "display_name": "P2451FB REV 2.0",
     "category": "Laptop Asuz",
@@ -30019,6 +32428,39 @@
       "Laptop Asuz",
       "P2540UB",
       "P2540UB"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/P452LJ R2.1",
+    "display_name": "P452LJ R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "P452LJ R2.1",
+      "P452LJ R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/P452SJ",
+    "display_name": "P452SJ",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "P452SJ",
+      "P452SJ"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/P453UA",
+    "display_name": "P453UA",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "P453UA",
+      "P453UA"
     ],
     "thu_tu": null
   },
@@ -30096,6 +32538,17 @@
       "Laptop Asuz",
       "P552SJ.SA (2)",
       "P552SJ.SA (2)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/P553UJ",
+    "display_name": "P553UJ",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "P553UJ",
+      "P553UJ"
     ],
     "thu_tu": null
   },
@@ -30265,6 +32718,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/Q501LA r2.0",
+    "display_name": "Q501LA r2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Q501LA r2.0",
+      "Q501LA r2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/Q503UA 2.0 60NB09W0-MB1030",
     "display_name": "Q503UA 2.0 60NB09W0-MB1030",
     "category": "Laptop Asuz",
@@ -30298,6 +32762,226 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/R50A 1.2",
+    "display_name": "R50A 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "R50A 1.2",
+      "R50A 1.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/R50A R1.1",
+    "display_name": "R50A R1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "R50A R1.1",
+      "R50A R1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/R70A 1.0",
+    "display_name": "R70A 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "R70A 1.0",
+      "R70A 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/R70A 1.1",
+    "display_name": "R70A 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "R70A 1.1",
+      "R70A 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/R70A 1.2",
+    "display_name": "R70A 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "R70A 1.2",
+      "R70A 1.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/READY 1.0",
+    "display_name": "READY 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "READY 1.0",
+      "READY 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/READY 1.1",
+    "display_name": "READY 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "READY 1.1",
+      "READY 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ROCKY4050 DDR2 DISCRETE 1.1",
+    "display_name": "ROCKY4050 DDR2 DISCRETE 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ROCKY4050 DDR2 DISCRETE 1.1",
+      "ROCKY4050 DDR2 DISCRETE 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ROCKY4050 DDR2 DISCRETE 2.2",
+    "display_name": "ROCKY4050 DDR2 DISCRETE 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ROCKY4050 DDR2 DISCRETE 2.2",
+      "ROCKY4050 DDR2 DISCRETE 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ROCKY4050 DDR2 UMA 2.0",
+    "display_name": "ROCKY4050 DDR2 UMA 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ROCKY4050 DDR2 UMA 2.0",
+      "ROCKY4050 DDR2 UMA 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ROCKY4050 DDR2 UMA 2.2",
+    "display_name": "ROCKY4050 DDR2 UMA 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ROCKY4050 DDR2 UMA 2.2",
+      "ROCKY4050 DDR2 UMA 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ROCKY4050 UMA 1.0",
+    "display_name": "ROCKY4050 UMA 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ROCKY4050 UMA 1.0",
+      "ROCKY4050 UMA 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/RS 1.0",
+    "display_name": "RS 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "RS 1.0",
+      "RS 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/RS 2.0",
+    "display_name": "RS 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "RS 2.0",
+      "RS 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/RSA 1.0",
+    "display_name": "RSA 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "RSA 1.0",
+      "RSA 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/S121 2.0",
+    "display_name": "S121 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "S121 2.0",
+      "S121 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/S121 R2.0",
+    "display_name": "S121 R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "S121 R2.0",
+      "S121 R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/S300",
+    "display_name": "S300",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "S300",
+      "S300"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/S300CA-R2.1",
+    "display_name": "S300CA-R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "S300CA-R2.1",
+      "S300CA-R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/S300CA-R2.1 (2)",
+    "display_name": "S300CA-R2.1 (2)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "S300CA-R2.1 (2)",
+      "S300CA-R2.1 (2)"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/S500CA",
     "display_name": "S500CA",
     "category": "Laptop Asuz",
@@ -30327,6 +33011,94 @@
       "Laptop Asuz",
       "S500CA R3.1",
       "S500CA R3.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/S550 2.0",
+    "display_name": "S550 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "S550 2.0",
+      "S550 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/S5A 2.0",
+    "display_name": "S5A 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "S5A 2.0",
+      "S5A 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/SE210 1.1",
+    "display_name": "SE210 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "SE210 1.1",
+      "SE210 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/SE210 1.2",
+    "display_name": "SE210 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "SE210 1.2",
+      "SE210 1.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/SE210 2.0",
+    "display_name": "SE210 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "SE210 2.0",
+      "SE210 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/SF6 1.0",
+    "display_name": "SF6 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "SF6 1.0",
+      "SF6 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/SPEEDY 2.2",
+    "display_name": "SPEEDY 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "SPEEDY 2.2",
+      "SPEEDY 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/SPEEDY VGA NB8P-GS GDDR3 1.0",
+    "display_name": "SPEEDY VGA NB8P-GS GDDR3 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "SPEEDY VGA NB8P-GS GDDR3 1.0",
+      "SPEEDY VGA NB8P-GS GDDR3 1.0"
     ],
     "thu_tu": null
   },
@@ -30408,6 +33180,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/T11S R2.0",
+    "display_name": "T11S R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T11S R2.0",
+      "T11S R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/T12AG 2.0",
     "display_name": "T12AG 2.0",
     "category": "Laptop Asuz",
@@ -30415,6 +33198,50 @@
       "Laptop Asuz",
       "T12AG 2.0",
       "T12AG 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12AG PR",
+    "display_name": "T12AG PR",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12AG PR",
+      "T12AG PR"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12C 1.0",
+    "display_name": "T12C 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12C 1.0",
+      "T12C 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12EG R1.1",
+    "display_name": "T12EG R1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12EG R1.1",
+      "T12EG R1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12EG R2.0",
+    "display_name": "T12EG R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12EG R2.0",
+      "T12EG R2.0"
     ],
     "thu_tu": null
   },
@@ -30474,6 +33301,94 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/T12ER R2.0",
+    "display_name": "T12ER R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12ER R2.0",
+      "T12ER R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12F MAIN BOARD",
+    "display_name": "T12F MAIN BOARD",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12F MAIN BOARD",
+      "T12F MAIN BOARD"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12F MAIN BOARD 1.0",
+    "display_name": "T12F MAIN BOARD 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12F MAIN BOARD 1.0",
+      "T12F MAIN BOARD 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12F MAIN BOARD 1.1",
+    "display_name": "T12F MAIN BOARD 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12F MAIN BOARD 1.1",
+      "T12F MAIN BOARD 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12F MAIN BOARD 2.3",
+    "display_name": "T12F MAIN BOARD 2.3",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12F MAIN BOARD 2.3",
+      "T12F MAIN BOARD 2.3"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12J 1.0",
+    "display_name": "T12J 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12J 1.0",
+      "T12J 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12J 1.2",
+    "display_name": "T12J 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12J 1.2",
+      "T12J 1.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12J 1.2 (2)",
+    "display_name": "T12J 1.2 (2)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12J 1.2 (2)",
+      "T12J 1.2 (2)"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/T12J1.1",
     "display_name": "T12J1.1",
     "category": "Laptop Asuz",
@@ -30485,6 +33400,50 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/T12J3",
+    "display_name": "T12J3",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12J3",
+      "T12J3"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12K 1.0",
+    "display_name": "T12K 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12K 1.0",
+      "T12K 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12K 1.1",
+    "display_name": "T12K 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12K 1.1",
+      "T12K 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12K 2.0",
+    "display_name": "T12K 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12K 2.0",
+      "T12K 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/T12LG 2.0",
     "display_name": "T12LG 2.0",
     "category": "Laptop Asuz",
@@ -30492,6 +33451,171 @@
       "Laptop Asuz",
       "T12LG 2.0",
       "T12LG 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12M 1.0",
+    "display_name": "T12M 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12M 1.0",
+      "T12M 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12M 1.1",
+    "display_name": "T12M 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12M 1.1",
+      "T12M 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12U MAIN BOARD 1.0",
+    "display_name": "T12U MAIN BOARD 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12U MAIN BOARD 1.0",
+      "T12U MAIN BOARD 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T12U MAIN BOARD 2.0",
+    "display_name": "T12U MAIN BOARD 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T12U MAIN BOARD 2.0",
+      "T12U MAIN BOARD 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T13F 1.0",
+    "display_name": "T13F 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T13F 1.0",
+      "T13F 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T13F 1.1",
+    "display_name": "T13F 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T13F 1.1",
+      "T13F 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T13F 2.1",
+    "display_name": "T13F 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T13F 2.1",
+      "T13F 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T13M 1.0",
+    "display_name": "T13M 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T13M 1.0",
+      "T13M 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T13M 1.1",
+    "display_name": "T13M 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T13M 1.1",
+      "T13M 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T14C MLB 1.0",
+    "display_name": "T14C MLB 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T14C MLB 1.0",
+      "T14C MLB 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T14R 1.0",
+    "display_name": "T14R 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T14R 1.0",
+      "T14R 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T14S",
+    "display_name": "T14S",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T14S",
+      "T14S"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T19 1.0",
+    "display_name": "T19 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T19 1.0",
+      "T19 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T19R 1.0",
+    "display_name": "T19R 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T19R 1.0",
+      "T19R 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T19R 2.0",
+    "display_name": "T19R 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T19R 2.0",
+      "T19R 2.0"
     ],
     "thu_tu": null
   },
@@ -30529,6 +33653,171 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/T32A 1.0",
+    "display_name": "T32A 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T32A 1.0",
+      "T32A 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T32A 1.1",
+    "display_name": "T32A 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T32A 1.1",
+      "T32A 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T32E 1.0",
+    "display_name": "T32E 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T32E 1.0",
+      "T32E 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T32E 1.1",
+    "display_name": "T32E 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T32E 1.1",
+      "T32E 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T49J 1.0",
+    "display_name": "T49J 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T49J 1.0",
+      "T49J 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T49J 2.0",
+    "display_name": "T49J 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T49J 2.0",
+      "T49J 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T49J MB 2.0",
+    "display_name": "T49J MB 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T49J MB 2.0",
+      "T49J MB 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T49J MB 2.1",
+    "display_name": "T49J MB 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T49J MB 2.1",
+      "T49J MB 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T49J MB 3.0",
+    "display_name": "T49J MB 3.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T49J MB 3.0",
+      "T49J MB 3.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T49J MB 3.1",
+    "display_name": "T49J MB 3.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T49J MB 3.1",
+      "T49J MB 3.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T53S 1.0",
+    "display_name": "T53S 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T53S 1.0",
+      "T53S 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T53S MB 2.1",
+    "display_name": "T53S MB 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T53S MB 2.1",
+      "T53S MB 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T76J",
+    "display_name": "T76J",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T76J",
+      "T76J"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T76J 2.0",
+    "display_name": "T76J 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T76J 2.0",
+      "T76J 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/T76S 2.0",
+    "display_name": "T76S 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "T76S 2.0",
+      "T76S 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/TD300LA 1.3",
     "display_name": "TD300LA 1.3",
     "category": "Laptop Asuz",
@@ -30536,6 +33825,61 @@
       "Laptop Asuz",
       "TD300LA 1.3",
       "TD300LA 1.3"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/TERESA MB 1.0",
+    "display_name": "TERESA MB 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "TERESA MB 1.0",
+      "TERESA MB 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/TERESA MB 1.1",
+    "display_name": "TERESA MB 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "TERESA MB 1.1",
+      "TERESA MB 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/TIPPY2 1.0",
+    "display_name": "TIPPY2 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "TIPPY2 1.0",
+      "TIPPY2 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/TJ12 2.0",
+    "display_name": "TJ12 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "TJ12 2.0",
+      "TJ12 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/TJ12 2.1",
+    "display_name": "TJ12 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "TJ12 2.1",
+      "TJ12 2.1"
     ],
     "thu_tu": null
   },
@@ -30569,6 +33913,17 @@
       "Laptop Asuz",
       "TP401CAE",
       "TP401CAE"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/TP401MA",
+    "display_name": "TP401MA",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "TP401MA",
+      "TP401MA"
     ],
     "thu_tu": null
   },
@@ -30639,6 +33994,94 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/U1E",
+    "display_name": "U1E",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U1E",
+      "U1E"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U1E 1.1",
+    "display_name": "U1E 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U1E 1.1",
+      "U1E 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U1E 2.0",
+    "display_name": "U1E 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U1E 2.0",
+      "U1E 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U1F",
+    "display_name": "U1F",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U1F",
+      "U1F"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U1F (2)",
+    "display_name": "U1F (2)",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U1F (2)",
+      "U1F (2)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U1F 1.1",
+    "display_name": "U1F 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U1F 1.1",
+      "U1F 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U1F 2.0",
+    "display_name": "U1F 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U1F 2.0",
+      "U1F 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U20A 2.0",
+    "display_name": "U20A 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U20A 2.0",
+      "U20A 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/U24A 2.0 60-NTEMB1000-B02",
     "display_name": "U24A 2.0 60-NTEMB1000-B02",
     "category": "Laptop Asuz",
@@ -30646,6 +34089,105 @@
       "Laptop Asuz",
       "U24A 2.0 60-NTEMB1000-B02",
       "U24A 2.0 60-NTEMB1000-B02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U24E 1.0",
+    "display_name": "U24E 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U24E 1.0",
+      "U24E 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U2A 1.0",
+    "display_name": "U2A 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U2A 1.0",
+      "U2A 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U2E",
+    "display_name": "U2E",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U2E",
+      "U2E"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U2E MAIN BOARD 1.0",
+    "display_name": "U2E MAIN BOARD 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U2E MAIN BOARD 1.0",
+      "U2E MAIN BOARD 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U2H 1.1",
+    "display_name": "U2H 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U2H 1.1",
+      "U2H 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U2H 1.2",
+    "display_name": "U2H 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U2H 1.2",
+      "U2H 1.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U2H 1.3",
+    "display_name": "U2H 1.3",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U2H 1.3",
+      "U2H 1.3"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U2H 2.0",
+    "display_name": "U2H 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U2H 2.0",
+      "U2H 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U30JC R2.1",
+    "display_name": "U30JC R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U30JC R2.1",
+      "U30JC R2.1"
     ],
     "thu_tu": null
   },
@@ -30683,6 +34225,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/U3S 2.0",
+    "display_name": "U3S 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U3S 2.0",
+      "U3S 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U43JC MAIN BOARD 2.0",
+    "display_name": "U43JC MAIN BOARD 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U43JC MAIN BOARD 2.0",
+      "U43JC MAIN BOARD 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/U45JC R2.0",
     "display_name": "U45JC R2.0",
     "category": "Laptop Asuz",
@@ -30705,6 +34269,39 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/U50A R2.1",
+    "display_name": "U50A R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U50A R2.1",
+      "U50A R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U50F r2.0",
+    "display_name": "U50F r2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U50F r2.0",
+      "U50F r2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U53F R2.1",
+    "display_name": "U53F R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U53F R2.1",
+      "U53F R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/U53JC 2.0",
     "display_name": "U53JC 2.0",
     "category": "Laptop Asuz",
@@ -30712,6 +34309,17 @@
       "Laptop Asuz",
       "U53JC 2.0",
       "U53JC 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U53S 1.2",
+    "display_name": "U53S 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U53S 1.2",
+      "U53S 1.2"
     ],
     "thu_tu": null
   },
@@ -30727,6 +34335,50 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/U5A 1.1",
+    "display_name": "U5A 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U5A 1.1",
+      "U5A 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U80V",
+    "display_name": "U80V",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U80V",
+      "U80V"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U80V 2.0",
+    "display_name": "U80V 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U80V 2.0",
+      "U80V 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/U80V 2.2",
+    "display_name": "U80V 2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "U80V 2.2",
+      "U80V 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/UL20A MB 2.0",
     "display_name": "UL20A MB 2.0",
     "category": "Laptop Asuz",
@@ -30734,6 +34386,17 @@
       "Laptop Asuz",
       "UL20A MB 2.0",
       "UL20A MB 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/UL30A 1.1",
+    "display_name": "UL30A 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "UL30A 1.1",
+      "UL30A 1.1"
     ],
     "thu_tu": null
   },
@@ -30892,6 +34555,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/UX30",
+    "display_name": "UX30",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "UX30",
+      "UX30"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/UX30 MB 2.0 60-NVSMB1300-C11",
     "display_name": "UX30 MB 2.0 60-NVSMB1300-C11",
     "category": "Laptop Asuz",
@@ -30936,6 +34610,39 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/UX310UV",
+    "display_name": "UX310UV",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "UX310UV",
+      "UX310UV"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/UX330UA R2.0",
+    "display_name": "UX330UA R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "UX330UA R2.0",
+      "UX330UA R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/UX331UN",
+    "display_name": "UX331UN",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "UX331UN",
+      "UX331UN"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/UX3405MA 2.0 UX3405MA MB. 32G U7-155H",
     "display_name": "UX3405MA 2.0 UX3405MA MB. 32G U7-155H",
     "category": "Laptop Asuz",
@@ -30969,6 +34676,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/UX430UQ",
+    "display_name": "UX430UQ",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "UX430UQ",
+      "UX430UQ"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/UX461UN.21",
     "display_name": "UX461UN.21",
     "category": "Laptop Asuz",
@@ -30991,6 +34709,61 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/V1SA 1.0",
+    "display_name": "V1SA 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "V1SA 1.0",
+      "V1SA 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/V1SA VGA BOARD",
+    "display_name": "V1SA VGA BOARD",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "V1SA VGA BOARD",
+      "V1SA VGA BOARD"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/V1VM 1.0",
+    "display_name": "V1VM 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "V1VM 1.0",
+      "V1VM 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/V2J MB 1.0",
+    "display_name": "V2J MB 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "V2J MB 1.0",
+      "V2J MB 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/VG20SQG",
+    "display_name": "VG20SQG",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "VG20SQG",
+      "VG20SQG"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/VM62N 1.02A 60MS00E0-MB0A04",
     "display_name": "VM62N 1.02A 60MS00E0-MB0A04",
     "category": "Laptop Asuz",
@@ -31002,6 +34775,61 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/VPX 2.0",
+    "display_name": "VPX 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "VPX 2.0",
+      "VPX 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/VPX2 2.1",
+    "display_name": "VPX2 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "VPX2 2.1",
+      "VPX2 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/VPX3 MAIN BOARD 1.0",
+    "display_name": "VPX3 MAIN BOARD 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "VPX3 MAIN BOARD 1.0",
+      "VPX3 MAIN BOARD 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/VX3",
+    "display_name": "VX3",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "VX3",
+      "VX3"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/VX3V",
+    "display_name": "VX3V",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "VX3V",
+      "VX3V"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/VX7 MB 2.1 60-N1NMB1200-D03",
     "display_name": "VX7 MB 2.1 60-N1NMB1200-D03",
     "category": "Laptop Asuz",
@@ -31009,6 +34837,105 @@
       "Laptop Asuz",
       "VX7 MB 2.1 60-N1NMB1200-D03",
       "VX7 MB 2.1 60-N1NMB1200-D03"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/W2W",
+    "display_name": "W2W",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "W2W",
+      "W2W"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/W3J R2.0",
+    "display_name": "W3J R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "W3J R2.0",
+      "W3J R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/W3VP 1.0",
+    "display_name": "W3VP 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "W3VP 1.0",
+      "W3VP 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/W5M 1.0",
+    "display_name": "W5M 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "W5M 1.0",
+      "W5M 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/W7J 1.1",
+    "display_name": "W7J 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "W7J 1.1",
+      "W7J 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/W7J 3.0",
+    "display_name": "W7J 3.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "W7J 3.0",
+      "W7J 3.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/W7S 1.0",
+    "display_name": "W7S 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "W7S 1.0",
+      "W7S 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/W7S 1.1",
+    "display_name": "W7S 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "W7S 1.1",
+      "W7S 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/W90V R1.0",
+    "display_name": "W90V R1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "W90V R1.0",
+      "W90V R1.0"
     ],
     "thu_tu": null
   },
@@ -31035,6 +34962,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X101 1.2",
+    "display_name": "X101 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X101 1.2",
+      "X101 1.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X101H 1.2",
+    "display_name": "X101H 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X101H 1.2",
+      "X101H 1.2"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X200LA 2.0",
     "display_name": "X200LA 2.0",
     "category": "Laptop Asuz",
@@ -31046,6 +34995,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X205TA 2.0",
+    "display_name": "X205TA 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X205TA 2.0",
+      "X205TA 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X302LA",
     "display_name": "X302LA",
     "category": "Laptop Asuz",
@@ -31053,6 +35013,28 @@
       "Laptop Asuz",
       "X302LA",
       "X302LA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X302UA",
+    "display_name": "X302UA",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X302UA",
+      "X302UA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X302UA X302UJ",
+    "display_name": "X302UA X302UJ",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X302UA X302UJ",
+      "X302UA X302UJ"
     ],
     "thu_tu": null
   },
@@ -31086,6 +35068,17 @@
       "Laptop Asuz",
       "X401U-M3 2.1",
       "X401U-M3 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X402CA MB 2.0",
+    "display_name": "X402CA MB 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X402CA MB 2.0",
+      "X402CA MB 2.0"
     ],
     "thu_tu": null
   },
@@ -31134,6 +35127,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X441BA R2.0",
+    "display_name": "X441BA R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X441BA R2.0",
+      "X441BA R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X441MA R2.0",
     "display_name": "X441MA R2.0",
     "category": "Laptop Asuz",
@@ -31141,6 +35145,28 @@
       "Laptop Asuz",
       "X441MA R2.0",
       "X441MA R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X441NC R2.2",
+    "display_name": "X441NC R2.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X441NC R2.2",
+      "X441NC R2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X441UA UV",
+    "display_name": "X441UA UV",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X441UA UV",
+      "X441UA UV"
     ],
     "thu_tu": null
   },
@@ -31167,6 +35193,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X442UF R2.0 X442UQ R2.1",
+    "display_name": "X442UF R2.0 X442UQ R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X442UF R2.0 X442UQ R2.1",
+      "X442UF R2.0 X442UQ R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X450CC 2.2",
     "display_name": "X450CC 2.2",
     "category": "Laptop Asuz",
@@ -31174,6 +35211,17 @@
       "Laptop Asuz",
       "X450CC 2.2",
       "X450CC 2.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X450EP 1.2",
+    "display_name": "X450EP 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X450EP 1.2",
+      "X450EP 1.2"
     ],
     "thu_tu": null
   },
@@ -31244,6 +35292,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X455LJ",
+    "display_name": "X455LJ",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X455LJ",
+      "X455LJ"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X455LJ 3.1",
+    "display_name": "X455LJ 3.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X455LJ 3.1",
+      "X455LJ 3.1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X455YI",
     "display_name": "X455YI",
     "category": "Laptop Asuz",
@@ -31251,6 +35321,17 @@
       "Laptop Asuz",
       "X455YI",
       "X455YI"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X45U 1.2",
+    "display_name": "X45U 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X45U 1.2",
+      "X45U 1.2"
     ],
     "thu_tu": null
   },
@@ -31288,6 +35369,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X45VD 2.0",
+    "display_name": "X45VD 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X45VD 2.0",
+      "X45VD 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X45VD 3.0",
+    "display_name": "X45VD 3.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X45VD 3.0",
+      "X45VD 3.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X45VD r11",
     "display_name": "X45VD r11",
     "category": "Laptop Asuz",
@@ -31295,6 +35398,17 @@
       "Laptop Asuz",
       "X45VD r11",
       "X45VD r11"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X502",
+    "display_name": "X502",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X502",
+      "X502"
     ],
     "thu_tu": null
   },
@@ -31310,6 +35424,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X507MA",
+    "display_name": "X507MA",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X507MA",
+      "X507MA"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X507UB",
     "display_name": "X507UB",
     "category": "Laptop Asuz",
@@ -31317,6 +35442,17 @@
       "Laptop Asuz",
       "X507UB",
       "X507UB"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X507UBR R2.0",
+    "display_name": "X507UBR R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X507UBR R2.0",
+      "X507UBR R2.0"
     ],
     "thu_tu": null
   },
@@ -31332,6 +35468,83 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X51 2.1",
+    "display_name": "X51 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X51 2.1",
+      "X51 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X51C 2.0",
+    "display_name": "X51C 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X51C 2.0",
+      "X51C 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X51C 2.1",
+    "display_name": "X51C 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X51C 2.1",
+      "X51C 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X51L 2.0",
+    "display_name": "X51L 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X51L 2.0",
+      "X51L 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X51RL 1.0",
+    "display_name": "X51RL 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X51RL 1.0",
+      "X51RL 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X51RL 2.0",
+    "display_name": "X51RL 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X51RL 2.0",
+      "X51RL 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X541NA",
+    "display_name": "X541NA",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X541NA",
+      "X541NA"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X541NC",
     "display_name": "X541NC",
     "category": "Laptop Asuz",
@@ -31343,6 +35556,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X541SC R2.0",
+    "display_name": "X541SC R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X541SC R2.0",
+      "X541SC R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X542BA&BP",
     "display_name": "X542BA&BP",
     "category": "Laptop Asuz",
@@ -31350,6 +35574,50 @@
       "Laptop Asuz",
       "X542BA&BP",
       "X542BA&BP"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X542UN URV R2.1",
+    "display_name": "X542UN URV R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X542UN URV R2.1",
+      "X542UN URV R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X542UQ R2.1",
+    "display_name": "X542UQ R2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X542UQ R2.1",
+      "X542UQ R2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X542UQ UR UQ R2.0",
+    "display_name": "X542UQ UR UQ R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X542UQ UR UQ R2.0",
+      "X542UQ UR UQ R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X550CC",
+    "display_name": "X550CC",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X550CC",
+      "X550CC"
     ],
     "thu_tu": null
   },
@@ -31398,6 +35666,83 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X550JD",
+    "display_name": "X550JD",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X550JD",
+      "X550JD"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X550JX 2.1",
+    "display_name": "X550JX 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X550JX 2.1",
+      "X550JX 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X550LC 2.0",
+    "display_name": "X550LC 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X550LC 2.0",
+      "X550LC 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X550LD 2.0",
+    "display_name": "X550LD 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X550LD 2.0",
+      "X550LD 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X550MD",
+    "display_name": "X550MD",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X550MD",
+      "X550MD"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X550VC 3.0",
+    "display_name": "X550VC 3.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X550VC 3.0",
+      "X550VC 3.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X550VX",
+    "display_name": "X550VX",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X550VX",
+      "X550VX"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X550VXK R2.0",
     "display_name": "X550VXK R2.0",
     "category": "Laptop Asuz",
@@ -31409,6 +35754,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X550WE",
+    "display_name": "X550WE",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X550WE",
+      "X550WE"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X550ZA",
     "display_name": "X550ZA",
     "category": "Laptop Asuz",
@@ -31416,6 +35772,28 @@
       "Laptop Asuz",
       "X550ZA",
       "X550ZA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X553MA",
+    "display_name": "X553MA",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X553MA",
+      "X553MA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X553MA R3.0",
+    "display_name": "X553MA R3.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X553MA R3.0",
+      "X553MA R3.0"
     ],
     "thu_tu": null
   },
@@ -31442,6 +35820,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X555DG",
+    "display_name": "X555DG",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X555DG",
+      "X555DG"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X555LA",
     "display_name": "X555LA",
     "category": "Laptop Asuz",
@@ -31453,6 +35842,61 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X555LD 3.1",
+    "display_name": "X555LD 3.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X555LD 3.1",
+      "X555LD 3.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X555LD 3.6",
+    "display_name": "X555LD 3.6",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X555LD 3.6",
+      "X555LD 3.6"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X555LP",
+    "display_name": "X555LP",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X555LP",
+      "X555LP"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X555QG",
+    "display_name": "X555QG",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X555QG",
+      "X555QG"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X555UJ",
+    "display_name": "X555UJ",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X555UJ",
+      "X555UJ"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X555UJ 1.1 60NB0AQ0-MB2610",
     "display_name": "X555UJ 1.1 60NB0AQ0-MB2610",
     "category": "Laptop Asuz",
@@ -31460,6 +35904,28 @@
       "Laptop Asuz",
       "X555UJ 1.1 60NB0AQ0-MB2610",
       "X555UJ 1.1 60NB0AQ0-MB2610"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X556UJ",
+    "display_name": "X556UJ",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X556UJ",
+      "X556UJ"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X556UV R3.1",
+    "display_name": "X556UV R3.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X556UV R3.1",
+      "X556UV R3.1"
     ],
     "thu_tu": null
   },
@@ -31596,6 +36062,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X750DP 2.0",
+    "display_name": "X750DP 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X750DP 2.0",
+      "X750DP 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X750JA",
     "display_name": "X750JA",
     "category": "Laptop Asuz",
@@ -31629,6 +36106,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/X750LB R2.0",
+    "display_name": "X750LB R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X750LB R2.0",
+      "X750LB R2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X750LN",
+    "display_name": "X750LN",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X750LN",
+      "X750LN"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/X751BP",
     "display_name": "X751BP",
     "category": "Laptop Asuz",
@@ -31647,6 +36146,17 @@
       "Laptop Asuz",
       "X751L X751LAB-X751LB-X751LJ",
       "X751L X751LAB-X751LB-X751LJ"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/X751SA R2.0",
+    "display_name": "X751SA R2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "X751SA R2.0",
+      "X751SA R2.0"
     ],
     "thu_tu": null
   },
@@ -31695,6 +36205,116 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/Z37S 1.0g",
+    "display_name": "Z37S 1.0g",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z37S 1.0g",
+      "Z37S 1.0g"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z37S 1.1G",
+    "display_name": "Z37S 1.1G",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z37S 1.1G",
+      "Z37S 1.1G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z37S 2.0G",
+    "display_name": "Z37S 2.0G",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z37S 2.0G",
+      "Z37S 2.0G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z37V 1.0G",
+    "display_name": "Z37V 1.0G",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z37V 1.0G",
+      "Z37V 1.0G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z37V 2.0G",
+    "display_name": "Z37V 2.0G",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z37V 2.0G",
+      "Z37V 2.0G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z450LA",
+    "display_name": "Z450LA",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z450LA",
+      "Z450LA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z550MA",
+    "display_name": "Z550MA",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z550MA",
+      "Z550MA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z61A 1.0",
+    "display_name": "Z61A 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z61A 1.0",
+      "Z61A 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z61A 1.1",
+    "display_name": "Z61A 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z61A 1.1",
+      "Z61A 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z61A 2.0",
+    "display_name": "Z61A 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z61A 2.0",
+      "Z61A 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/Z61AE 1.1",
     "display_name": "Z61AE 1.1",
     "category": "Laptop Asuz",
@@ -31717,6 +36337,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/Z62E",
+    "display_name": "Z62E",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z62E",
+      "Z62E"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/Z62HA 1.0G",
     "display_name": "Z62HA 1.0G",
     "category": "Laptop Asuz",
@@ -31724,6 +36355,61 @@
       "Laptop Asuz",
       "Z62HA 1.0G",
       "Z62HA 1.0G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z62J 1.0",
+    "display_name": "Z62J 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z62J 1.0",
+      "Z62J 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z62J 1.1",
+    "display_name": "Z62J 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z62J 1.1",
+      "Z62J 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z62J 1.2",
+    "display_name": "Z62J 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z62J 1.2",
+      "Z62J 1.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z62J 2.0",
+    "display_name": "Z62J 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z62J 2.0",
+      "Z62J 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z62J 2.1",
+    "display_name": "Z62J 2.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z62J 2.1",
+      "Z62J 2.1"
     ],
     "thu_tu": null
   },
@@ -31739,6 +36425,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/Z65",
+    "display_name": "Z65",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z65",
+      "Z65"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z84F 2.00G",
+    "display_name": "Z84F 2.00G",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z84F 2.00G",
+      "Z84F 2.00G"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/Z84FM 2.0G",
     "display_name": "Z84FM 2.0G",
     "category": "Laptop Asuz",
@@ -31746,6 +36454,50 @@
       "Laptop Asuz",
       "Z84FM 2.0G",
       "Z84FM 2.0G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z84J 1.0G",
+    "display_name": "Z84J 1.0G",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z84J 1.0G",
+      "Z84J 1.0G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z84J 1.1G",
+    "display_name": "Z84J 1.1G",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z84J 1.1G",
+      "Z84J 1.1G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z84J 1.2G",
+    "display_name": "Z84J 1.2G",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z84J 1.2G",
+      "Z84J 1.2G"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/Z94A VGA BOARD 1.0",
+    "display_name": "Z94A VGA BOARD 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "Z94A VGA BOARD 1.0",
+      "Z94A VGA BOARD 1.0"
     ],
     "thu_tu": null
   },
@@ -32296,6 +37048,17 @@
       "Laptop Del",
       "DEL E7240 VAZ50 LA-9431P R10-0516",
       "DEL E7240 VAZ50 LA-9431P R10-0516"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Dell/DELL FLEX M11Z H320DI-AB4800-X03-0224",
+    "display_name": "DEL FLEX M11Z H320DI-AB4800-X03-0224",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "DEL FLEX M11Z H320DI-AB4800-X03-0224",
+      "DEL FLEX M11Z H320DI-AB4800-X03-0224"
     ],
     "thu_tu": null
   },
@@ -34929,6 +39692,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop HP/CHICAGO HP HPC MV MB V1 HP 431",
+    "display_name": "CHICAGO H-P HPC MV MB V1 H-P 431",
+    "category": "Laptop H-P",
+    "nhanh": [
+      "Laptop H-P",
+      "CHICAGO H-P HPC MV MB V1 H-P 431",
+      "CHICAGO H-P HPC MV MB V1 H-P 431"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop HP/COMPAL COMPAQ LA-4101P",
     "display_name": "COMPALL COMPAK LA-4101P",
     "category": "Laptop H-P",
@@ -35398,6 +40172,17 @@
       "Laptop H-P",
       "H-P EliteBuk 8560W VANHALEN HR HPB MV MB1 V2",
       "H-P EliteBuk 8560W VANHALEN HR HPB MV MB1 V2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop HP/HP EliteBook 8560W VANHALEN HR HPB MV MB1 V2 (2)",
+    "display_name": "H-P EliteBuk 8560W VANHALEN HR HPB MV MB1 V2 (2)",
+    "category": "Laptop H-P",
+    "nhanh": [
+      "Laptop H-P",
+      "H-P EliteBuk 8560W VANHALEN HR HPB MV MB1 V2",
+      "H-P EliteBuk 8560W VANHALEN HR HPB MV MB1 V2 (2)"
     ],
     "thu_tu": null
   },
@@ -36190,6 +40975,17 @@
       "Laptop H-P",
       "Kuanta Y23A (H-P Pavilium 15-P) REV B",
       "Kuanta Y23A (H-P Pavilium 15-P) REV B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop HP/RAINS-DIS HR HPC Pavilion DV4 (Foxconn)",
+    "display_name": "RAINS-DIS HR HPC Pavilium DV4 (Foxcon)",
+    "category": "Laptop H-P",
+    "nhanh": [
+      "Laptop H-P",
+      "RAINS-DIS HR HPC Pavilium DV4 (Foxcon)",
+      "RAINS-DIS HR HPC Pavilium DV4 (Foxcon)"
     ],
     "thu_tu": null
   },
@@ -40634,6 +45430,17 @@
       "Laptop Microsft",
       "SURFASE PRO 7 JALAMA ICL 0628 V74 WO - PINS",
       "SURFASE PRO 7 JALAMA ICL 0628 V74 WO - PINS"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Microsoft/Surface pro5 1796 Calgary MB U DV",
+    "display_name": "Surfase pro5 1796 Calgary MB U DV",
+    "category": "Laptop Microsft",
+    "nhanh": [
+      "Laptop Microsft",
+      "Surfase pro5 1796 Calgary MB U DV",
+      "Surfase pro5 1796 Calgary MB U DV"
     ],
     "thu_tu": null
   },
@@ -46626,6 +51433,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/15283-SD.0302WHQ1223",
+    "display_name": "15283-SD.0302WHQ1223",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "15283-SD.0302WHQ1223",
+      "15283-SD.0302WHQ1223"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/15296-1 - Starlord A00 20160226",
     "display_name": "15296-1 - Starlord A00 20160226",
     "category": "Mainboard (by code)",
@@ -48210,6 +53028,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/ALD",
+    "display_name": "ALD",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "ALD",
+      "ALD"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/AM9B",
     "display_name": "AM9B",
     "category": "Mainboard (by code)",
@@ -48261,6 +53090,17 @@
       "Mainboard (by code)",
       "APUS2-6050A3084501-MB-A01",
       "APUS2-6050A3084501-MB-A01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/AQ5EB",
+    "display_name": "AQ5EB",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "AQ5EB",
+      "AQ5EB"
     ],
     "thu_tu": null
   },
@@ -48646,6 +53486,28 @@
       "Mainboard (by code)",
       "BA41-01433A",
       "BA41-01433A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/BA50",
+    "display_name": "BA50",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "BA50",
+      "BA50"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/BA50 2.0",
+    "display_name": "BA50 2.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "BA50 2.0",
+      "BA50 2.0"
     ],
     "thu_tu": null
   },
@@ -49387,6 +54249,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/CABM",
+    "display_name": "CABM",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "CABM",
+      "CABM"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/CAL50 DAL10 LA-F115P (REV 1.0) (A00)",
     "display_name": "CAL50 DAL10 LA-F115P (REV 1.0) (A00)",
     "category": "Mainboard (by code)",
@@ -49405,6 +54278,17 @@
       "Mainboard (by code)",
       "CARRIZO AIO 14050-1 14050-1.0226WZS1939",
       "CARRIZO AIO 14050-1 14050-1.0226WZS1939"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/CASUG",
+    "display_name": "CASUG",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "CASUG",
+      "CASUG"
     ],
     "thu_tu": null
   },
@@ -50311,6 +55195,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/CORE L A00 PCB (2)",
+    "display_name": "CORE L A00 PCB (2)",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "CORE L A00 PCB (2)",
+      "CORE L A00 PCB (2)"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/CP2A (08220-2 4K901)",
     "display_name": "CP2A (08220-2 4K901)",
     "category": "Mainboard (by code)",
@@ -50340,6 +55235,17 @@
       "Mainboard (by code)",
       "CS10G-6050A2338701-MB-A01",
       "CS10G-6050A2338701-MB-A01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/CSF",
+    "display_name": "CSF",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "CSF",
+      "CSF"
     ],
     "thu_tu": null
   },
@@ -52885,6 +57791,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/EA70HW R 2.0",
+    "display_name": "EA70HW R 2.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "EA70HW R 2.0",
+      "EA70HW R 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/EA70HW-20",
     "display_name": "EA70HW-20",
     "category": "Mainboard (by code)",
@@ -53002,6 +57919,17 @@
       "Mainboard (by code)",
       "EG70BZ R21",
       "EG70BZ R21"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/EG70KB",
+    "display_name": "EG70KB",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "EG70KB",
+      "EG70KB"
     ],
     "thu_tu": null
   },
@@ -53189,6 +58117,17 @@
       "Mainboard (by code)",
       "EPW50 LA-H323P (REV 1.0)",
       "EPW50 LA-H323P (REV 1.0)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/ER5EA R2.1",
+    "display_name": "ER5EA R2.1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "ER5EA R2.1",
+      "ER5EA R2.1"
     ],
     "thu_tu": null
   },
@@ -54249,6 +59188,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/GH5KNX1 MB REV10",
+    "display_name": "GH5KNX1 MB REV10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GH5KNX1 MB REV10",
+      "GH5KNX1 MB REV10"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/GH5KNX1 MB REVB",
     "display_name": "GH5KNX1 MB REVB",
     "category": "Mainboard (by code)",
@@ -54278,6 +59228,28 @@
       "Mainboard (by code)",
       "GH5SN66-MB-REVA-0531",
       "GH5SN66-MB-REVA-0531"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GI5CNXA MB V10",
+    "display_name": "GI5CNXA MB V10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GI5CNXA MB V10",
+      "GI5CNXA MB V10"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GI5CNXA MB VA",
+    "display_name": "GI5CNXA MB VA",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GI5CNXA MB VA",
+      "GI5CNXA MB VA"
     ],
     "thu_tu": null
   },
@@ -54447,6 +59419,50 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/GK5CN5Z MB V11",
+    "display_name": "GK5CN5Z MB V11",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GK5CN5Z MB V11",
+      "GK5CN5Z MB V11"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GK5CN5Z MB V12",
+    "display_name": "GK5CN5Z MB V12",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GK5CN5Z MB V12",
+      "GK5CN5Z MB V12"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GK5CN5Z MB VA",
+    "display_name": "GK5CN5Z MB VA",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GK5CN5Z MB VA",
+      "GK5CN5Z MB VA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GK5CN6X MB V10 Final",
+    "display_name": "GK5CN6X MB V10 Final",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GK5CN6X MB V10 Final",
+      "GK5CN6X MB V10 Final"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/GK5CN6X R11",
     "display_name": "GK5CN6X R11",
     "category": "Mainboard (by code)",
@@ -54491,6 +59507,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/GK5CP5Z MB REVB-1220",
+    "display_name": "GK5CP5Z MB REVB-1220",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GK5CP5Z MB REVB-1220",
+      "GK5CP5Z MB REVB-1220"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/GK5CU1X MB VA",
     "display_name": "GK5CU1X MB VA",
     "category": "Mainboard (by code)",
@@ -54509,6 +59536,28 @@
       "Mainboard (by code)",
       "GK5CXXT",
       "GK5CXXT"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GK5CxxT MB V10",
+    "display_name": "GK5CxxT MB V10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GK5CxxT MB V10",
+      "GK5CxxT MB V10"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GK5MP5X MB V11",
+    "display_name": "GK5MP5X MB V11",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GK5MP5X MB V11",
+      "GK5MP5X MB V11"
     ],
     "thu_tu": null
   },
@@ -54542,6 +59591,39 @@
       "Mainboard (by code)",
       "GK7CP6S (2)",
       "GK7CP6S (2)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GK7CP6S MB VA1",
+    "display_name": "GK7CP6S MB VA1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GK7CP6S MB VA1",
+      "GK7CP6S MB VA1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GK7CP6S V10",
+    "display_name": "GK7CP6S V10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GK7CP6S V10",
+      "GK7CP6S V10"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GK7MGHP MB VA",
+    "display_name": "GK7MGHP MB VA",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GK7MGHP MB VA",
+      "GK7MGHP MB VA"
     ],
     "thu_tu": null
   },
@@ -56042,6 +61124,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/HuaQin Tiger TL NB2629 - NB2950 MB V3",
+    "display_name": "HuaQin Tiger TL NB2629 - NB2950 MB V3",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "HuaQin Tiger TL NB2629 - NB2950 MB V3",
+      "HuaQin Tiger TL NB2629 - NB2950 MB V3"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/Huaqin OEM NX8308 SNOW KL MB",
     "display_name": "Huaqin OEM NX8308 SNOW KL MB",
     "category": "Mainboard (by code)",
@@ -56159,6 +61252,17 @@
       "Mainboard (by code)",
       "IPIMB-PV",
       "IPIMB-PV"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/IPISB-AG",
+    "display_name": "IPISB-AG",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "IPISB-AG",
+      "IPISB-AG"
     ],
     "thu_tu": null
   },
@@ -56698,6 +61802,17 @@
       "Mainboard (by code)",
       "KL3A-MB-D",
       "KL3A-MB-D"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/KOLLUR",
+    "display_name": "KOLLUR",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "KOLLUR",
+      "KOLLUR"
     ],
     "thu_tu": null
   },
@@ -58869,6 +63984,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/LA-H32AP Rev1.0",
+    "display_name": "LA-H32AP Rev1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "LA-H32AP Rev1.0",
+      "LA-H32AP Rev1.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/LA-H672P R10",
     "display_name": "LA-H672P R10",
     "category": "Mainboard (by code)",
@@ -60431,6 +65557,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/M1 PM R2.1 final",
+    "display_name": "M1 PM R2.1 final",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "M1 PM R2.1 final",
+      "M1 PM R2.1 final"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/M10 M10W DaVinci-2 Magi-10W 42T5478",
     "display_name": "M10 M10W DaVinci-2 Magi-10W 42T5478",
     "category": "Mainboard (by code)",
@@ -60900,6 +66037,28 @@
       "Mainboard (by code)",
       "M9F-J 1.0",
       "M9F-J 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/MA20",
+    "display_name": "MA20",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "MA20",
+      "MA20"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/MA30",
+    "display_name": "MA30",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "MA30",
+      "MA30"
     ],
     "thu_tu": null
   },
@@ -61619,6 +66778,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/NB8513 MB V3 (3)",
+    "display_name": "NB8513 MB V3 (3)",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "NB8513 MB V3",
+      "NB8513 MB V3 (3)"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/NBL N15 MB",
     "display_name": "NBL N15 MB",
     "category": "Mainboard (by code)",
@@ -61641,6 +66811,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/NCBT411 MB Ver2.0",
+    "display_name": "NCBT411 MB Ver2.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "NCBT411 MB Ver2.0",
+      "NCBT411 MB Ver2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/NCKB114-MB-VERA",
     "display_name": "NCKB114-MB-VERA",
     "category": "Mainboard (by code)",
@@ -61659,6 +66840,17 @@
       "Mainboard (by code)",
       "NCSU411-MB-VER10",
       "NCSU411-MB-VER10"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/NDBT140X MB V11",
+    "display_name": "NDBT140X MB V11",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "NDBT140X MB V11",
+      "NDBT140X MB V11"
     ],
     "thu_tu": null
   },
@@ -61758,6 +66950,17 @@
       "Mainboard (by code)",
       "NIKE-TAB(XE700)",
       "NIKE-TAB(XE700)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/NL6C",
+    "display_name": "NL6C",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "NL6C",
+      "NL6C"
     ],
     "thu_tu": null
   },
@@ -62565,6 +67768,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/NSBW140X MB V10",
+    "display_name": "NSBW140X MB V10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "NSBW140X MB V10",
+      "NSBW140X MB V10"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/NSBW140X MB VB1",
+    "display_name": "NSBW140X MB VB1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "NSBW140X MB VB1",
+      "NSBW140X MB VB1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/NSBW140X MB VB1 0812 1030",
     "display_name": "NSBW140X MB VB1 0812 1030",
     "category": "Mainboard (by code)",
@@ -63170,6 +68395,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/P7RCR",
+    "display_name": "P7RCR",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "P7RCR",
+      "P7RCR"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/P8B75-M LE - P8B75-M LE 1.01",
     "display_name": "P8B75-M LE - P8B75-M LE 1.01",
     "category": "Mainboard (by code)",
@@ -63621,6 +68857,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/PAREB 2.0",
+    "display_name": "PAREB 2.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PAREB 2.0",
+      "PAREB 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/PBL60 LA-7322P (REV 1A)",
     "display_name": "PBL60 LA-7322P (REV 1A)",
     "category": "Mainboard (by code)",
@@ -63863,6 +69110,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/PF4PN2F MB RA",
+    "display_name": "PF4PN2F MB RA",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PF4PN2F MB RA",
+      "PF4PN2F MB RA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/PF4PN2F MB V10",
+    "display_name": "PF4PN2F MB V10",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PF4PN2F MB V10",
+      "PF4PN2F MB V10"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/PF4PU1F MB V10",
     "display_name": "PF4PU1F MB V10",
     "category": "Mainboard (by code)",
@@ -64083,6 +69352,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/PIP8 MB V1P0 20130827 FINAL",
+    "display_name": "PIP8 MB V1P0 20130827 FINAL",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PIP8 MB V1P0 20130827 FINAL",
+      "PIP8 MB V1P0 20130827 FINAL"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/PIQY1 LA-6882P (REV 10)",
     "display_name": "PIQY1 LA-6882P (REV 10)",
     "category": "Mainboard (by code)",
@@ -64105,6 +69385,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/PL5TU1B MB VA",
+    "display_name": "PL5TU1B MB VA",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PL5TU1B MB VA",
+      "PL5TU1B MB VA"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/PL5TU1B MB VB1 2",
+    "display_name": "PL5TU1B MB VB1 2",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PL5TU1B MB VB1 2",
+      "PL5TU1B MB VB1 2"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/PLABX",
     "display_name": "PLABX",
     "category": "Mainboard (by code)",
@@ -64112,6 +69414,39 @@
       "Mainboard (by code)",
       "PLABX",
       "PLABX"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/PLAC",
+    "display_name": "PLAC",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PLAC",
+      "PLAC"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/PLACG MB2.1",
+    "display_name": "PLACG MB2.1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PLACG MB2.1",
+      "PLACG MB2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/PLCS F UMA R2.1",
+    "display_name": "PLCS F UMA R2.1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PLCS F UMA R2.1",
+      "PLCS F UMA R2.1"
     ],
     "thu_tu": null
   },
@@ -64134,6 +69469,17 @@
       "Mainboard (by code)",
       "PLF-45W",
       "PLF-45W"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/PLFG 2.1",
+    "display_name": "PLFG 2.1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PLFG 2.1",
+      "PLFG 2.1"
     ],
     "thu_tu": null
   },
@@ -64314,6 +69660,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/PT10F",
+    "display_name": "PT10F",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PT10F",
+      "PT10F"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/PT10F UMA (REV 2.1)",
     "display_name": "PT10F UMA (REV 2.1)",
     "category": "Mainboard (by code)",
@@ -64321,6 +69678,17 @@
       "Mainboard (by code)",
       "PT10F UMA (REV 2.1)",
       "PT10F UMA (REV 2.1)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/PT10FG",
+    "display_name": "PT10FG",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PT10FG",
+      "PT10FG"
     ],
     "thu_tu": null
   },
@@ -64336,6 +69704,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/PT10S",
+    "display_name": "PT10S",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PT10S",
+      "PT10S"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/PT10S UMA MB REV 2.1",
     "display_name": "PT10S UMA MB REV 2.1",
     "category": "Mainboard (by code)",
@@ -64343,6 +69722,17 @@
       "Mainboard (by code)",
       "PT10S UMA MB REV 2.1",
       "PT10S UMA MB REV 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/PT10SG",
+    "display_name": "PT10SG",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "PT10SG",
+      "PT10SG"
     ],
     "thu_tu": null
   },
@@ -65084,6 +70474,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/ROCKET BSW MB 0SP A00 (2)",
+    "display_name": "ROCKET BSW MB 0SP A00 (2)",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "ROCKET BSW MB 0SP A00 (2)",
+      "ROCKET BSW MB 0SP A00 (2)"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/ROCKET BSW MB 1SP A00",
     "display_name": "ROCKET BSW MB 1SP A00",
     "category": "Mainboard (by code)",
@@ -65476,6 +70877,17 @@
       "Mainboard (by code)",
       "SKB PRO LA-M611P REV 1A",
       "SKB PRO LA-M611P REV 1A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/SKI ZS8 MB v0E",
+    "display_name": "SKI ZS8 MB v0E",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "SKI ZS8 MB v0E",
+      "SKI ZS8 MB v0E"
     ],
     "thu_tu": null
   },
@@ -66004,6 +71416,17 @@
       "Mainboard (by code)",
       "TT3-MB-C",
       "TT3-MB-C"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Tiger MAIN PCB V1.03 final",
+    "display_name": "Tiger MAIN PCB V1.03 final",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Tiger MAIN PCB V1.03 final",
+      "Tiger MAIN PCB V1.03 final"
     ],
     "thu_tu": null
   },
@@ -66822,6 +72245,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/VA70",
+    "display_name": "VA70",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "VA70",
+      "VA70"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/VA70 HW R20",
     "display_name": "VA70 HW R20",
     "category": "Mainboard (by code)",
@@ -66954,6 +72388,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/VFFG",
+    "display_name": "VFFG",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "VFFG",
+      "VFFG"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/VG20SQ",
     "display_name": "VG20SQ",
     "category": "Mainboard (by code)",
@@ -66983,6 +72428,72 @@
       "Mainboard (by code)",
       "VGA Boards - Inventek Absolut (6050A2191201) Nvidea NB9E-GLM2",
       "VGA Boards - Inventek Absolut (6050A2191201) Nvidea NB9E-GLM2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/VGADT",
+    "display_name": "VGADT",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "VGADT",
+      "VGADT"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/VGADTG",
+    "display_name": "VGADTG",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "VGADTG",
+      "VGADTG"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/VGFT",
+    "display_name": "VGFT",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "VGFT",
+      "VGFT"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/VGFTG",
+    "display_name": "VGFTG",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "VGFTG",
+      "VGFTG"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/VGSGS",
+    "display_name": "VGSGS",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "VGSGS",
+      "VGSGS"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/VGSTG",
+    "display_name": "VGSTG",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "VGSTG",
+      "VGSTG"
     ],
     "thu_tu": null
   },
@@ -67764,6 +73275,17 @@
       "Mainboard (by code)",
       "Wistrom DV15 HR 10316-1",
       "Wistrom DV15 HR 10316-1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Wistron FLAVIA Rev SA",
+    "display_name": "Wistrom FLAVIA Rev SA",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Wistrom FLAVIA Rev SA",
+      "Wistrom FLAVIA Rev SA"
     ],
     "thu_tu": null
   },
@@ -68846,6 +74368,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/bd1",
+    "display_name": "bd1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "bd1",
+      "bd1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/bv1-f",
     "display_name": "bv1-f",
     "category": "Mainboard (by code)",
@@ -68864,6 +74397,17 @@
       "Mainboard (by code)",
       "c5pdv 42x6828 0618",
       "c5pdv 42x6828 0618"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/cartier",
+    "display_name": "cartier",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "cartier",
+      "cartier"
     ],
     "thu_tu": null
   },
@@ -73141,6 +78685,17 @@
     "thu_tu": 3234
   },
   {
+    "board_id": "PC (other)/DELL IPCML-GZ UMA",
+    "display_name": "DEL IPCML-GZ UMA",
+    "category": "PC (other)",
+    "nhanh": [
+      "PC (other)",
+      "DEL IPCML-GZ UMA",
+      "DEL IPCML-GZ UMA"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC (other)/Pegatron IPMSB H61 Rev 1.01A 69M222UK0A05",
     "display_name": "Pegatrom IPMSB H61 Rev 1.01A 69M222UK0A05",
     "category": "PC (other)",
@@ -73610,6 +79165,17 @@
       "PC ASRok",
       "ASROK B550M Steel Legend (70-MXBCU0-A01) Rev 1.02",
       "ASROK B550M Steel Legend (70-MXBCU0-A01) Rev 1.02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC ASRock/ASROCK B560 PRO4 1.02",
+    "display_name": "ASROK B560 PRO4 1.02",
+    "category": "PC ASRok",
+    "nhanh": [
+      "PC ASRok",
+      "ASROK B560 PRO4 1.02",
+      "ASROK B560 PRO4 1.02"
     ],
     "thu_tu": null
   },
@@ -77794,6 +83360,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC ASRock/ASRock B560M-HDV 70-MXBLC0-A01 Rev 3.00",
+    "display_name": "ASRok B560M-HDV 70-MXBLC0-A01 Rev 3.00",
+    "category": "PC ASRok",
+    "nhanh": [
+      "PC ASRok",
+      "ASRok B560M-HDV 70-MXBLC0-A01 Rev 3.00",
+      "ASRok B560M-HDV 70-MXBLC0-A01 Rev 3.00"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC ASRock/AsRock B660M PRO RS r1.02",
     "display_name": "ASRok B660M PRO RS r1.02",
     "category": "PC ASRok",
@@ -79785,6 +85362,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC Asus/ASUS B150M-C REV1.03",
+    "display_name": "ASUZ B150M-C REV1.03",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "ASUZ B150M-C REV1.03",
+      "ASUZ B150M-C REV1.03"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC Asus/ASUS B150M-CD3 REV 1.02A",
     "display_name": "ASUZ B150M-CD3 REV 1.02A",
     "category": "PC Asuz",
@@ -80375,6 +85963,17 @@
       "PC Asuz",
       "ASUZ H110M-CS 1.02",
       "ASUZ H110M-CS 1.02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Asus/ASUS H110M-D D3 REV1.01",
+    "display_name": "ASUZ H110M-D D3 REV1.01",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "ASUZ H110M-D D3 REV1.01",
+      "ASUZ H110M-D D3 REV1.01"
     ],
     "thu_tu": null
   },
@@ -81105,6 +86704,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC Asus/ASUS M4A785-M",
+    "display_name": "ASUZ M4A785-M",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "ASUZ M4A785-M",
+      "ASUZ M4A785-M"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC Asus/ASUS M4A78LT-M LE",
     "display_name": "ASUZ M4A78LT-M LE",
     "category": "PC Asuz",
@@ -81574,6 +87184,17 @@
       "PC Asuz",
       "ASUZ Motherboard H81M-E 1.03D",
       "ASUZ Motherboard H81M-E 1.03D"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Asus/ASUS P5K31-VM",
+    "display_name": "ASUZ P5K31-VM",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "ASUZ P5K31-VM",
+      "ASUZ P5K31-VM"
     ],
     "thu_tu": null
   },
@@ -83767,6 +89388,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC Asus/ASUS Z170M-PLUS REV1.04",
+    "display_name": "ASUZ Z170M-PLUS REV1.04",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "ASUZ Z170M-PLUS REV1.04",
+      "ASUZ Z170M-PLUS REV1.04"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC Asus/ASUS Z270-K r1.04A",
     "display_name": "ASUZ Z270-K r1.04A",
     "category": "PC Asuz",
@@ -83906,6 +89538,17 @@
       "PC Asuz",
       "ASUZ Z87M DP REV 1.01",
       "ASUZ Z87M DP REV 1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Asus/ASUS Z87M-PLUS 1.01",
+    "display_name": "ASUZ Z87M-PLUS 1.01",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "ASUZ Z87M-PLUS 1.01",
+      "ASUZ Z87M-PLUS 1.01"
     ],
     "thu_tu": null
   },
@@ -84588,6 +90231,17 @@
       "PC Asuz",
       "Asuz TUFF GAMING A520M PLUS WIFI R1 02X60MB17F0 MB0B02",
       "Asuz TUFF GAMING A520M PLUS WIFI R1 02X60MB17F0 MB0B02"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Asus/Asus TUF GAMING B450M-PRO S Rev101",
+    "display_name": "Asuz TUFF GAMING B450M-PRO S Rev101",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "Asuz TUFF GAMING B450M-PRO S Rev101",
+      "Asuz TUFF GAMING B450M-PRO S Rev101"
     ],
     "thu_tu": null
   },
@@ -85538,6 +91192,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC Asus/ROG MAXIMUS Z690 FORMULA 1.02A",
+    "display_name": "R0G MAXIMUZ Z690 FORMULA 1.02A",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "R0G MAXIMUZ Z690 FORMULA 1.02A",
+      "R0G MAXIMUZ Z690 FORMULA 1.02A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Asus/ROG STRIX B550-A GAMING 60MB15J0-MB0A0H r1.00X",
+    "display_name": "R0G STRIXX B550-A GAMING 60MB15J0-MB0A0H r1.00X",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "R0G STRIXX B550-A GAMING 60MB15J0-MB0A0H r1.00X",
+      "R0G STRIXX B550-A GAMING 60MB15J0-MB0A0H r1.00X"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC Asus/SABERTOOTH 55I 1.02GAX",
     "display_name": "SABERTOTH 55I 1.02GAX",
     "category": "PC Asuz",
@@ -85611,6 +91287,17 @@
       "PC Asuz",
       "X99-DELUXE 1.03B",
       "X99-DELUXE 1.03B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Asus/Z220IC",
+    "display_name": "Z220IC",
+    "category": "PC Asuz",
+    "nhanh": [
+      "PC Asuz",
+      "Z220IC",
+      "Z220IC"
     ],
     "thu_tu": null
   },
@@ -85857,6 +91544,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC Gigabyte/B550 AORUS ELITE AX REV1.0",
+    "display_name": "B550 AORUZ ELITE AX REV1.0",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "B550 AORUZ ELITE AX REV1.0",
+      "B550 AORUZ ELITE AX REV1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Gigabyte/B550 GAMING X REV1.0",
+    "display_name": "B550 GAMING X REV1.0",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "B550 GAMING X REV1.0",
+      "B550 GAMING X REV1.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC Gigabyte/B550M AORUS ELITE REV1.01",
     "display_name": "B550M AORUZ ELITE REV1.01",
     "category": "PC Gigabite",
@@ -85864,6 +91573,28 @@
       "PC Gigabite",
       "B550M AORUZ ELITE REV1.01",
       "B550M AORUZ ELITE REV1.01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Gigabyte/B550M AORUS PRO-P REV1.0",
+    "display_name": "B550M AORUZ PRO-P REV1.0",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "B550M AORUZ PRO-P REV1.0",
+      "B550M AORUZ PRO-P REV1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Gigabyte/B560M DS3H V2 REV1.0",
+    "display_name": "B560M DS3H V2 REV1.0",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "B560M DS3H V2 REV1.0",
+      "B560M DS3H V2 REV1.0"
     ],
     "thu_tu": null
   },
@@ -85934,6 +91665,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC Gigabyte/GA-990FXA-UD3 5.0",
+    "display_name": "GA-990FXA-UD3 5.0",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "GA-990FXA-UD3 5.0",
+      "GA-990FXA-UD3 5.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC Gigabyte/GA-990XA-UD3 R5 REV1.0",
     "display_name": "GA-990XA-UD3 R5 REV1.0",
     "category": "PC Gigabite",
@@ -85941,6 +91683,61 @@
       "PC Gigabite",
       "GA-990XA-UD3 R5 REV1.0",
       "GA-990XA-UD3 R5 REV1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Gigabyte/GA-A320M-S2H REV1.2B",
+    "display_name": "GA-A320M-S2H REV1.2B",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "GA-A320M-S2H REV1.2B",
+      "GA-A320M-S2H REV1.2B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Gigabyte/GA-A320M-S2H REV2.0",
+    "display_name": "GA-A320M-S2H REV2.0",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "GA-A320M-S2H REV2.0",
+      "GA-A320M-S2H REV2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Gigabyte/GA-A320M-S2H REV3.0B",
+    "display_name": "GA-A320M-S2H REV3.0B",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "GA-A320M-S2H REV3.0B",
+      "GA-A320M-S2H REV3.0B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Gigabyte/GA-A320M-S2H REV3.1B",
+    "display_name": "GA-A320M-S2H REV3.1B",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "GA-A320M-S2H REV3.1B",
+      "GA-A320M-S2H REV3.1B"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Gigabyte/GA-B75M-D3H r1.0",
+    "display_name": "GA-B75M-D3H r1.0",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "GA-B75M-D3H r1.0",
+      "GA-B75M-D3H r1.0"
     ],
     "thu_tu": null
   },
@@ -89289,6 +95086,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC Gigabyte/X470 AORUS GAMING 5 WIFI 1.0",
+    "display_name": "X470 AORUZ GAMING 5 WIFI 1.0",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "X470 AORUZ GAMING 5 WIFI 1.0",
+      "X470 AORUZ GAMING 5 WIFI 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Gigabyte/Z370 AORUS GAMING 3 REV1.01",
+    "display_name": "Z370 AORUZ GAMING 3 REV1.01",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "Z370 AORUZ GAMING 3 REV1.01",
+      "Z370 AORUZ GAMING 3 REV1.01"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC Gigabyte/Z370 AORUS Ultra Gaming (Rev. 1.0)",
     "display_name": "Z370 AORUZ Ultra Gaming (Rev. 1.0)",
     "category": "PC Gigabite",
@@ -89329,6 +95148,17 @@
       "PC Lenova",
       "Lenova B250 - IB250MH",
       "Lenova B250 - IB250MH"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "PC Lenovo/Lenovo I3X0MS MS-7C50 1.1",
+    "display_name": "Lenova I3X0MS MS-7C50 1.1",
+    "category": "PC Lenova",
+    "nhanh": [
+      "PC Lenova",
+      "Lenova I3X0MS MS-7C50 1.1",
+      "Lenova I3X0MS MS-7C50 1.1"
     ],
     "thu_tu": null
   },
