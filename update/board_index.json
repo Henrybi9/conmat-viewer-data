@@ -3663,6 +3663,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "GPU NVIDIA/Gigabyte GV-N2060IXOC-6GD 1.0",
+    "display_name": "Gigabite GV-N2060IXOC-6GD 1.0",
+    "category": "GPU NVIDEA",
+    "nhanh": [
+      "GPU NVIDEA",
+      "Gigabite GV-N2060IXOC-6GD 1.0",
+      "Gigabite GV-N2060IXOC-6GD 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "GPU NVIDIA/Gigabyte GV-N2070GAMING-8GC Rev 1.0",
     "display_name": "Gigabite GV-N2070GAMING-8GC Rev 1.0",
     "category": "GPU NVIDEA",
@@ -4077,6 +4088,17 @@
       "GPU NVIDEA",
       "MSY MS-V189-0A",
       "MSY MS-V189-0A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "GPU NVIDIA/MSI MS-V287 Rev 1.1",
+    "display_name": "MSY MS-V287 Rev 1.1",
+    "category": "GPU NVIDEA",
+    "nhanh": [
+      "GPU NVIDEA",
+      "MSY MS-V287 Rev 1.1",
+      "MSY MS-V287 Rev 1.1"
     ],
     "thu_tu": null
   },
@@ -10905,6 +10927,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Acer/Acer Aspire 5235 5535 5735 Wistron Cathedral Peak II 08219-SB",
+    "display_name": "Aser Aspira 5235 5535 5735 Wistrom Cathedral Peak II 08219-SB",
+    "category": "Laptop Aser",
+    "nhanh": [
+      "Laptop Aser",
+      "Aser Aspira 5235 5535 5735 Wistrom Cathedral Peak II 08219-SB",
+      "Aser Aspira 5235 5535 5735 Wistrom Cathedral Peak II 08219-SB"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Acer/Acer Aspire 5349 5749 QUANTA ZRL DA0ZRLMB6D0",
     "display_name": "Aser Aspira 5349 5749 KUANTA ZRL DA0ZRLMB6D0",
     "category": "Laptop Aser",
@@ -11407,6 +11440,17 @@
       "Laptop Aser",
       "Aser Ferrari 1200 F7-GT (08225-1M 4BA01)",
       "Aser Ferrari 1200 F7-GT (08225-1M 4BA01)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Acer/Acer Huaqin NX8102 Alien GL v1.0",
+    "display_name": "Aser Huaqin NX8102 Alien GL v1.0",
+    "category": "Laptop Aser",
+    "nhanh": [
+      "Laptop Aser",
+      "Aser Huaqin NX8102 Alien GL v1.0",
+      "Aser Huaqin NX8102 Alien GL v1.0"
     ],
     "thu_tu": null
   },
@@ -14832,6 +14876,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/ASUS F50Q 1.0",
+    "display_name": "ASUZ F50Q 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ F50Q 1.0",
+      "ASUZ F50Q 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS F50Q 2.0",
+    "display_name": "ASUZ F50Q 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ F50Q 2.0",
+      "ASUZ F50Q 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/ASUS F50SL R1.1",
     "display_name": "ASUZ F50SL R1.1",
     "category": "Laptop Asuz",
@@ -14861,6 +14927,17 @@
       "Laptop Asuz",
       "ASUZ F50SL R2.1 - pins",
       "ASUZ F50SL R2.1 - pins"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS F5M 2.3",
+    "display_name": "ASUZ F5M 2.3",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ F5M 2.3",
+      "ASUZ F5M 2.3"
     ],
     "thu_tu": null
   },
@@ -14916,6 +14993,28 @@
       "Laptop Asuz",
       "ASUZ F751G 60NB0NL0 MB1201 Kuanta XKT DA0XKTMB8C0 Rev 2.0",
       "ASUZ F751G 60NB0NL0 MB1201 Kuanta XKT DA0XKTMB8C0 Rev 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS F7KR 1.0",
+    "display_name": "ASUZ F7KR 1.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ F7KR 1.0",
+      "ASUZ F7KR 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS F7KR 2.0",
+    "display_name": "ASUZ F7KR 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ F7KR 2.0",
+      "ASUZ F7KR 2.0"
     ],
     "thu_tu": null
   },
@@ -17505,6 +17604,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/ASUS M60J 2.0",
+    "display_name": "ASUZ M60J 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ M60J 2.0",
+      "ASUZ M60J 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/ASUS Motherboard P5K DELUXE - pins",
     "display_name": "ASUZ Motherboard P5K DELUXE - pins",
     "category": "Laptop Asuz",
@@ -17633,6 +17743,17 @@
       "Laptop Asuz",
       "ASUZ Motherboard T72AL-MB 4.02 - pins",
       "ASUZ Motherboard T72AL-MB 4.02 - pins"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS N20H 2.0",
+    "display_name": "ASUZ N20H 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ N20H 2.0",
+      "ASUZ N20H 2.0"
     ],
     "thu_tu": null
   },
@@ -21586,6 +21707,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Asus/ASUS R1E 2.0",
+    "display_name": "ASUZ R1E 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ R1E 2.0",
+      "ASUZ R1E 2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Asus/ASUS R3A 1.0",
     "display_name": "ASUZ R3A 1.0",
     "category": "Laptop Asuz",
@@ -21835,6 +21967,17 @@
       "Laptop Asuz",
       "ASUZ TP300LA MB 1.2",
       "ASUZ TP300LA MB 1.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS TP300LA MB 60NB05Y0-MB1400",
+    "display_name": "ASUZ TP300LA MB 60NB05Y0-MB1400",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ TP300LA MB 60NB05Y0-MB1400",
+      "ASUZ TP300LA MB 60NB05Y0-MB1400"
     ],
     "thu_tu": null
   },
@@ -22902,6 +23045,39 @@
       "Laptop Asuz",
       "ASUZ Vivobuk S510 MB X510UQ 60NB0FM0 MB11220",
       "ASUZ Vivobuk S510 MB X510UQ 60NB0FM0 MB11220"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS W2S 1.1",
+    "display_name": "ASUZ W2S 1.1",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ W2S 1.1",
+      "ASUZ W2S 1.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS W2S 1.2",
+    "display_name": "ASUZ W2S 1.2",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ W2S 1.2",
+      "ASUZ W2S 1.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Asus/ASUS W2S 2.0",
+    "display_name": "ASUZ W2S 2.0",
+    "category": "Laptop Asuz",
+    "nhanh": [
+      "Laptop Asuz",
+      "ASUZ W2S 2.0",
+      "ASUZ W2S 2.0"
     ],
     "thu_tu": null
   },
@@ -37162,6 +37338,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Dell/DELL Inspiron 5420 Wistron 213264 213269 A00 DDR4",
+    "display_name": "DEL Inspirom 5420 Wistrom 213264 213269 A00 DDR4",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "DEL Inspirom 5420 Wistrom 213264 213269 A00 DDR4",
+      "DEL Inspirom 5420 Wistrom 213264 213269 A00 DDR4"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Dell/DELL Inspiron Inspiron 7380 7580 17945 1 KYLOREN13MLKMB 20180719",
     "display_name": "DEL Inspirom Inspirom 7380 7580 17945 1 KYLOREN13MLKMB 20180719",
     "category": "Laptop Del",
@@ -37411,6 +37598,17 @@
       "Laptop Del",
       "DEL M1220",
       "DEL M1220"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Dell/DELL Maple SKL X Build A00",
+    "display_name": "DEL Maple SKL X Build A00",
+    "category": "Laptop Del",
+    "nhanh": [
+      "Laptop Del",
+      "DEL Maple SKL X Build A00",
+      "DEL Maple SKL X Build A00"
     ],
     "thu_tu": null
   },
@@ -40055,6 +40253,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop HP/HP Compaq NC6220 - INVENTEC ASPEN DIS & UMA",
+    "display_name": "H-P Compak NC6220 - INVENTEK ASPEN DIS & UMA",
+    "category": "Laptop H-P",
+    "nhanh": [
+      "Laptop H-P",
+      "H-P Compak NC6220 - INVENTEK ASPEN DIS & UMA",
+      "H-P Compak NC6220 - INVENTEK ASPEN DIS & UMA"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop HP/HP Compaq NC6400 Compal LA-2951P",
     "display_name": "H-P Compak NC6400 Compall LA-2951P",
     "category": "Laptop H-P",
@@ -40337,6 +40546,39 @@
       "Laptop H-P",
       "H-P Mini 210 Edwards1.1 and Nano1.0 UMA MV",
       "H-P Mini 210 Edwards1.1 and Nano1.0 UMA MV"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop HP/HP NX5000 INVENTEC CRYSTAL 1.0",
+    "display_name": "H-P NX5000 INVENTEK CRYSTAL 1.0",
+    "category": "Laptop H-P",
+    "nhanh": [
+      "Laptop H-P",
+      "H-P NX5000 INVENTEK CRYSTAL 1.0",
+      "H-P NX5000 INVENTEK CRYSTAL 1.0"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop HP/HP NX5000 INVENTEC CRYSTAL 1.0 A01",
+    "display_name": "H-P NX5000 INVENTEK CRYSTAL 1.0 A01",
+    "category": "Laptop H-P",
+    "nhanh": [
+      "Laptop H-P",
+      "H-P NX5000 INVENTEK CRYSTAL 1.0 A01",
+      "H-P NX5000 INVENTEK CRYSTAL 1.0 A01"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop HP/HP NX5000 INVENTEC CRYSTAL 1.0 SI",
+    "display_name": "H-P NX5000 INVENTEK CRYSTAL 1.0 SI",
+    "category": "Laptop H-P",
+    "nhanh": [
+      "Laptop H-P",
+      "H-P NX5000 INVENTEK CRYSTAL 1.0 SI",
+      "H-P NX5000 INVENTEK CRYSTAL 1.0 SI"
     ],
     "thu_tu": null
   },
@@ -41019,6 +41261,17 @@
       "Laptop Klevo",
       "KLEVO V250RND D02 (6-71-V2500-D02)",
       "KLEVO V250RND D02 (6-71-V2500-D02)"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Clevo/Clevo N650DU",
+    "display_name": "Klevo N650DU",
+    "category": "Laptop Klevo",
+    "nhanh": [
+      "Laptop Klevo",
+      "Klevo N650DU",
+      "Klevo N650DU"
     ],
     "thu_tu": null
   },
@@ -45434,6 +45687,39 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Microsoft/Surface Laptop 1 1769 M1029273-001 U-DV 1.2",
+    "display_name": "Surfase Laptop 1 1769 M1029273-001 U-DV 1.2",
+    "category": "Laptop Microsft",
+    "nhanh": [
+      "Laptop Microsft",
+      "Surfase Laptop 1 1769 M1029273-001 U-DV 1.2",
+      "Surfase Laptop 1 1769 M1029273-001 U-DV 1.2"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Microsoft/Surface Laptop 1 1769 M1029273-001 Y PV",
+    "display_name": "Surfase Laptop 1 1769 M1029273-001 Y PV",
+    "category": "Laptop Microsft",
+    "nhanh": [
+      "Laptop Microsft",
+      "Surfase Laptop 1 1769 M1029273-001 Y PV",
+      "Surfase Laptop 1 1769 M1029273-001 Y PV"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Microsoft/Surface Pro 4 i7 8g x911788-009",
+    "display_name": "Surfase Pro 4 i7 8g x911788-009",
+    "category": "Laptop Microsft",
+    "nhanh": [
+      "Laptop Microsft",
+      "Surfase Pro 4 i7 8g x911788-009",
+      "Surfase Pro 4 i7 8g x911788-009"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Microsoft/Surface pro5 1796 Calgary MB U DV",
     "display_name": "Surfase pro5 1796 Calgary MB U DV",
     "category": "Laptop Microsft",
@@ -45793,6 +46079,17 @@
       "Laptop Samsun",
       "SCALA 14L MP1 0 0830BA41 01334A BA41 01335A BA41 01334A",
       "SCALA 14L MP1 0 0830BA41 01334A BA41 01335A BA41 01334A"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Samsung/Samsung 300V3A 300V4A BA92-08589B BA41-01680A",
+    "display_name": "Samsun 300V3A 300V4A BA92-08589B BA41-01680A",
+    "category": "Laptop Samsun",
+    "nhanh": [
+      "Laptop Samsun",
+      "Samsun 300V3A 300V4A BA92-08589B BA41-01680A",
+      "Samsun 300V3A 300V4A BA92-08589B BA41-01680A"
     ],
     "thu_tu": null
   },
@@ -46523,6 +46820,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Toshiba/Toshiba CA10AN CA10AB UMA",
+    "display_name": "Toshiva CA10AN CA10AB UMA",
+    "category": "Laptop Toshiva",
+    "nhanh": [
+      "Laptop Toshiva",
+      "Toshiva CA10AN CA10AB UMA",
+      "Toshiva CA10AN CA10AB UMA"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Toshiba/Toshiba Inventec CR10SG-6050A2556201-MB-A02",
     "display_name": "Toshiva Inventek CR10SG-6050A2556201-MB-A02",
     "category": "Laptop Toshiva",
@@ -46622,6 +46930,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Laptop Toshiba/Toshiba S55T - Pegatron VGS REV2.0",
+    "display_name": "Toshiva S55T - Pegatrom VGS REV2.0",
+    "category": "Laptop Toshiva",
+    "nhanh": [
+      "Laptop Toshiva",
+      "Toshiva S55T - Pegatrom VGS REV2.0",
+      "Toshiva S55T - Pegatrom VGS REV2.0"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Laptop Toshiba/Toshiba Satellite A200 A205 INVENTEC MILWAUKEE 10M MW10M - MW10M-6050A2120801-MB-A02",
     "display_name": "Toshiva Satelite A200 A205 INVENTEK MILWAUKEE 10M MW10M - MW10M-6050A2120801-MB-A02",
     "category": "Laptop Toshiva",
@@ -46706,6 +47025,28 @@
       "Laptop Toshiva",
       "Toshiva Satelite E45T S40T CA10SU CU MB 2.1",
       "Toshiva Satelite E45T S40T CA10SU CU MB 2.1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Toshiba/Toshiba Satellite L750 L755 Quanta - QD-BLG-MB",
+    "display_name": "Toshiva Satelite L750 L755 Kuanta - QD-BLG-MB",
+    "category": "Laptop Toshiva",
+    "nhanh": [
+      "Laptop Toshiva",
+      "Toshiva Satelite L750 L755 Kuanta - QD-BLG-MB",
+      "Toshiva Satelite L750 L755 Kuanta - QD-BLG-MB"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Laptop Toshiba/Toshiba Satellite L750 L755 Quanta - QD-BLG-MB-C",
+    "display_name": "Toshiva Satelite L750 L755 Kuanta - QD-BLG-MB-C",
+    "category": "Laptop Toshiva",
+    "nhanh": [
+      "Laptop Toshiva",
+      "Toshiva Satelite L750 L755 Kuanta - QD-BLG-MB-C",
+      "Toshiva Satelite L750 L755 Kuanta - QD-BLG-MB-C"
     ],
     "thu_tu": null
   },
@@ -57351,6 +57692,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/DB1 MB",
+    "display_name": "DB1 MB",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "DB1 MB",
+      "DB1 MB"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/DB10FG 6050A2557401-MB-A02",
     "display_name": "DB10FG 6050A2557401-MB-A02",
     "category": "Mainboard (by code)",
@@ -59085,6 +59437,17 @@
       "Mainboard (by code)",
       "GC2A-MB-F",
       "GC2A-MB-F"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/GC6RR7U 1.0",
+    "display_name": "GC6RR7U 1.0",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "GC6RR7U 1.0",
+      "GC6RR7U 1.0"
     ],
     "thu_tu": null
   },
@@ -62246,6 +62609,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/QUANTA X9K",
+    "display_name": "KUANTA X9K",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "KUANTA X9K",
+      "KUANTA X9K"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/QUANTA XW2 DA0XW2MBAG0 XW2 Vortex I+N TLD2 0413 Final",
     "display_name": "KUANTA XW2 DA0XW2MBAG0 XW2 Vortex I+N TLD2 0413 Final",
     "category": "Mainboard (by code)",
@@ -62796,6 +63170,28 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/Quanta H98N",
+    "display_name": "Kuanta H98N",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Kuanta H98N",
+      "Kuanta H98N"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Quanta IM3 DIS",
+    "display_name": "Kuanta IM3 DIS",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Kuanta IM3 DIS",
+      "Kuanta IM3 DIS"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/Quanta LVAC DALVACMB8D0 DA0LVAMB8F0 Rev D",
     "display_name": "Kuanta LVAC DALVACMB8D0 DA0LVAMB8F0 Rev D",
     "category": "Mainboard (by code)",
@@ -62968,6 +63364,17 @@
       "Mainboard (by code)",
       "Kuanta SX7",
       "Kuanta SX7"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Quanta TE7 MB-D",
+    "display_name": "Kuanta TE7 MB-D",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Kuanta TE7 MB-D",
+      "Kuanta TE7 MB-D"
     ],
     "thu_tu": null
   },
@@ -73114,6 +73521,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "Mainboard (by code)/Wistron 213080-1",
+    "display_name": "Wistrom 213080-1",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Wistrom 213080-1",
+      "Wistrom 213080-1"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "Mainboard (by code)/Wistron A-note 2.0 (A-note 2.0 MB)",
     "display_name": "Wistrom A-note 2.0 (A-note 2.0 MB)",
     "category": "Mainboard (by code)",
@@ -73253,6 +73671,17 @@
       "Mainboard (by code)",
       "Wistrom Cottonwood 8X6G1 13321-1",
       "Wistrom Cottonwood 8X6G1 13321-1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Wistron DIS MB-SB",
+    "display_name": "Wistrom DIS MB-SB",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Wistrom DIS MB-SB",
+      "Wistrom DIS MB-SB"
     ],
     "thu_tu": null
   },
@@ -73484,6 +73913,17 @@
       "Mainboard (by code)",
       "Wistrom Spyder CML 19813-1",
       "Wistrom Spyder CML 19813-1"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "Mainboard (by code)/Wistron UMA MB-2",
+    "display_name": "Wistrom UMA MB-2",
+    "category": "Mainboard (by code)",
+    "nhanh": [
+      "Mainboard (by code)",
+      "Wistrom UMA MB-2",
+      "Wistrom UMA MB-2"
     ],
     "thu_tu": null
   },
@@ -92589,6 +93029,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "PC Gigabyte/GIGABYTE GA-B75M-D3H r1.2",
+    "display_name": "GIGABITE GA-B75M-D3H r1.2",
+    "category": "PC Gigabite",
+    "nhanh": [
+      "PC Gigabite",
+      "GIGABITE GA-B75M-D3H r1.2",
+      "GIGABITE GA-B75M-D3H r1.2"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "PC Gigabyte/GIGABYTE GA-B75M-D3P 4MB75MD3P-00-20A REV 2.0A",
     "display_name": "GIGABITE GA-B75M-D3P 4MB75MD3P-00-20A REV 2.0A",
     "category": "PC Gigabite",
@@ -108091,6 +108542,17 @@
     "thu_tu": null
   },
   {
+    "board_id": "macbook/APPLE PW3 PVT MLB",
+    "display_name": "APLE PW3 PVT MLB",
+    "category": "macbook",
+    "nhanh": [
+      "macbuk",
+      "APLE PW3 PVT MLB",
+      "APLE PW3 PVT MLB"
+    ],
+    "thu_tu": null
+  },
+  {
     "board_id": "macbook/APPLE PowerBook G4 A1025 P88 051-6403",
     "display_name": "APLE PowerBook G4 A1025 P88 051-6403",
     "category": "macbook",
@@ -108098,6 +108560,39 @@
       "macbuk",
       "APLE PowerBook G4 A1025 P88 051-6403",
       "APLE PowerBook G4 A1025 P88 051-6403"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/APPLE PowerBook G4 Q16A PVT",
+    "display_name": "APLE PowerBook G4 Q16A PVT",
+    "category": "macbook",
+    "nhanh": [
+      "macbuk",
+      "APLE PowerBook G4 Q16A PVT",
+      "APLE PowerBook G4 Q16A PVT"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/APPLE PowerBook G4 Q16C EVT",
+    "display_name": "APLE PowerBook G4 Q16C EVT",
+    "category": "macbook",
+    "nhanh": [
+      "macbuk",
+      "APLE PowerBook G4 Q16C EVT",
+      "APLE PowerBook G4 Q16C EVT"
+    ],
+    "thu_tu": null
+  },
+  {
+    "board_id": "macbook/APPLE iMac G4 Q59",
+    "display_name": "APLE iMax G4 Q59",
+    "category": "macbook",
+    "nhanh": [
+      "macbuk",
+      "APLE iMax G4 Q59",
+      "APLE iMax G4 Q59"
     ],
     "thu_tu": null
   },
